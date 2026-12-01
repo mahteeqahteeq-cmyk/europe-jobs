@@ -1,32 +1,104 @@
 {
-  "lastUpdated": "2026-11-30T02:10:14.498832Z",
+  "lastUpdated": "2026-12-01T03:02:16.452480Z",
   "jobs": [
     {
-      "title": "Senior People Business Partner",
-      "company": "Playson",
-      "location": "Europe",
+      "title": "Senior Legal Counsel",
+      "company": "Masabi",
+      "location": "UK",
+      "category": "Legal & Compliance",
+      "type": [
+        "Full-Time"
+      ],
+      "salary": "",
+      "url": "https://jobicy.com/jobs/165088-senior-legal-counsel-5",
+      "date": "2026-11-30"
+    },
+    {
+      "title": "Compliance EDD & High Risk Client Team Lead",
+      "company": "Binance",
+      "location": "UAE,  UK",
+      "category": "Legal & Compliance",
+      "type": [
+        "Full-Time"
+      ],
+      "salary": "",
+      "url": "https://jobicy.com/jobs/165085-compliance-edd-high-risk-client-team-lead-2",
+      "date": "2026-11-30"
+    },
+    {
+      "title": "Senior Threat Research Engineer, Security Factory: Threat Research",
+      "company": "GitLab",
+      "location": "Israel,  Poland,  UK",
+      "category": "Cybersecurity",
+      "type": [
+        "Full-Time"
+      ],
+      "salary": "",
+      "url": "https://jobicy.com/jobs/165086-senior-threat-research-engineer-security-factory-threat-research",
+      "date": "2026-11-30"
+    },
+    {
+      "title": "Candidate Experience Specialist, Contractor (EMEA)",
+      "company": "GitLab",
+      "location": "Ireland,  Poland,  UK",
       "category": "HR & Recruiting",
       "type": [
-        "Full-Time"
+        "Contract"
       ],
       "salary": "",
-      "url": "https://jobicy.com/jobs/164888-senior-people-business-partner-4",
-      "date": "2026-11-29"
+      "url": "https://jobicy.com/jobs/165084-candidate-experience-specialist-contractor-emea-2",
+      "date": "2026-11-30"
     },
     {
-      "title": "Manual QA Engineer (Game Client)",
-      "company": "Playson",
-      "location": "Europe",
-      "category": "QA & Testing",
+      "title": "Anaplan Support Analyst",
+      "company": "Monzo",
+      "location": "UK",
+      "category": "Technical Support",
       "type": [
         "Full-Time"
       ],
       "salary": "",
-      "url": "https://jobicy.com/jobs/164887-manual-qa-engineer-game-client-3",
-      "date": "2026-11-29"
+      "url": "https://jobicy.com/jobs/165081-anaplan-support-analyst-2",
+      "date": "2026-11-30"
     },
     {
-      "title": "Senior Treasury Product Control Analyst",
+      "title": "General Manager, New Business Unit",
+      "company": "Toptal",
+      "location": "Canada,  Europe",
+      "category": "Product & Operations",
+      "type": [
+        "Full-Time"
+      ],
+      "salary": "",
+      "url": "https://jobicy.com/jobs/165080-general-manager-new-business-unit",
+      "date": "2026-11-30"
+    },
+    {
+      "title": "Mid-Market Account Manager (German Speaking)",
+      "company": "Vonage",
+      "location": "Poland",
+      "category": "Sales",
+      "type": [
+        "Full-Time"
+      ],
+      "salary": "",
+      "url": "https://jobicy.com/jobs/164997-mid-market-account-manager-german-speaking",
+      "date": "2026-11-30"
+    },
+    {
+      "title": "TechOps Platform Specialist",
+      "company": "Monzo",
+      "location": "UK",
+      "category": "DevOps & Infrastructure",
+      "type": [
+        "Full-Time"
+      ],
+      "salary": "",
+      "url": "https://jobicy.com/jobs/164996-techops-platform-specialist",
+      "date": "2026-11-30"
+    },
+    {
+      "title": "Credit Analyst",
       "company": "Monzo",
       "location": "UK",
       "category": "Finance & Accounting",
@@ -34,68 +106,176 @@
         "Full-Time"
       ],
       "salary": "",
-      "url": "https://jobicy.com/jobs/164886-senior-treasury-product-control-analyst",
-      "date": "2026-11-29"
+      "url": "https://jobicy.com/jobs/164995-credit-analyst",
+      "date": "2026-11-30"
     },
     {
-      "title": "Senior Manager, Supplier Performance (Vulnerable Customers)",
-      "company": "Monzo",
-      "location": "UK",
-      "category": "Product & Operations",
+      "title": "Account Executive, Hunter (Central Eastern Europe)",
+      "company": "Stripe",
+      "location": "Poland,  Romania",
+      "category": "Sales",
       "type": [
         "Full-Time"
       ],
       "salary": "",
-      "url": "https://jobicy.com/jobs/164885-senior-manager-supplier-performance-vulnerable-customers",
-      "date": "2026-11-29"
+      "url": "https://jobicy.com/jobs/164994-account-executive-hunter-central-eastern-europe-3",
+      "date": "2026-11-30"
     },
     {
-      "title": "Senior Backend Engineer",
-      "company": "Monzo",
-      "location": "UK",
-      "category": "Software Engineering",
-      "type": [
-        "Part-Time"
-      ],
-      "salary": "",
-      "url": "https://jobicy.com/jobs/164883-senior-backend-engineer-16",
-      "date": "2026-11-29"
-    },
-    {
-      "title": "Customer Success Manager - EMEA",
-      "company": "AppSamurai",
-      "location": "Poland",
+      "title": "Account Manager - Nordics",
+      "company": "Elevenlabs",
+      "location": "Sweden",
       "category": "Customer Support & Success",
       "type": [
         "Full-Time"
       ],
       "salary": "",
-      "url": "https://jobicy.com/jobs/164882-customer-success-manager-emea-6",
-      "date": "2026-11-29"
+      "url": "https://jobicy.com/jobs/164991-account-manager-nordics-2",
+      "date": "2026-11-30"
     },
     {
-      "title": "Senior Producer",
-      "company": "Scopely",
+      "title": "Partner Sales Engineer (France)",
+      "company": "Ping Identity",
+      "location": "France",
+      "category": "Sales",
+      "type": [
+        "Full-Time"
+      ],
+      "salary": "",
+      "url": "https://jobicy.com/jobs/164969-partner-sales-engineer-france",
+      "date": "2026-11-30"
+    },
+    {
+      "title": "UI Artist",
+      "company": "Moon Active",
+      "location": "Spain",
+      "category": "Web, UI & UX Design",
+      "type": [
+        "Full-Time"
+      ],
+      "salary": "",
+      "url": "https://jobicy.com/jobs/164949-ui-artist-2",
+      "date": "2026-11-30"
+    },
+    {
+      "title": "Project Sceptrum - Multilingual AI Coding Evaluation Specialist - German",
+      "company": "Welo Global",
+      "location": "Germany",
+      "category": "Content & Editorial",
+      "type": [
+        "Contract"
+      ],
+      "salary": "",
+      "url": "https://jobicy.com/jobs/164946-project-sceptrum-multilingual-ai-coding-evaluation-specialist-german",
+      "date": "2026-11-30"
+    },
+    {
+      "title": "Project Sceptrum - Multilingual AI Coding Evaluation Specialist - French",
+      "company": "Welo Global",
+      "location": "France",
+      "category": "Content & Editorial",
+      "type": [
+        "Contract"
+      ],
+      "salary": "",
+      "url": "https://jobicy.com/jobs/164945-project-sceptrum-multilingual-ai-coding-evaluation-specialist-french",
+      "date": "2026-11-30"
+    },
+    {
+      "title": "Actuary, UK",
+      "company": "Lemonade",
       "location": "UK",
+      "category": "Finance & Accounting",
+      "type": [
+        "Full-Time"
+      ],
+      "salary": "",
+      "url": "https://jobicy.com/jobs/164944-actuary-uk-4",
+      "date": "2026-11-30"
+    },
+    {
+      "title": "Actuarial Associate, UK",
+      "company": "Lemonade",
+      "location": "UK",
+      "category": "Finance & Accounting",
+      "type": [
+        "Full-Time"
+      ],
+      "salary": "",
+      "url": "https://jobicy.com/jobs/164943-actuarial-associate-uk-5",
+      "date": "2026-11-30"
+    },
+    {
+      "title": "Technical Support Engineer",
+      "company": "Cribl",
+      "location": "UK",
+      "category": "Technical Support",
+      "type": [
+        "Full-Time"
+      ],
+      "salary": "",
+      "url": "https://jobicy.com/jobs/164942-technical-support-engineer-9",
+      "date": "2026-11-30"
+    },
+    {
+      "title": "Event Coordinator - Stuttgart",
+      "company": "Fever",
+      "location": "Germany",
       "category": "Project & Program Management",
       "type": [
-        "Full-Time"
+        "Part-Time"
       ],
       "salary": "",
-      "url": "https://jobicy.com/jobs/164881-senior-producer",
-      "date": "2026-11-29"
+      "url": "https://jobicy.com/jobs/164915-event-coordinator-stuttgart",
+      "date": "2026-11-30"
     },
     {
-      "title": "Head of Compliance Advisory - Payments and Mobile, (12 month fixed term contract)",
-      "company": "Monzo",
-      "location": "UK",
-      "category": "Legal & Compliance",
+      "title": "Event Coordinator - Nuremberg",
+      "company": "Fever",
+      "location": "Germany",
+      "category": "Project & Program Management",
+      "type": [
+        "Part-Time"
+      ],
+      "salary": "",
+      "url": "https://jobicy.com/jobs/164912-event-coordinator-nuremberg",
+      "date": "2026-11-30"
+    },
+    {
+      "title": "Digital Forensics and Incident Response (DFIR) Analyst | NDA",
+      "company": "GT",
+      "location": "Poland",
+      "category": "Cybersecurity",
       "type": [
         "Full-Time"
       ],
       "salary": "",
-      "url": "https://jobicy.com/jobs/164879-head-of-compliance-advisory-payments-and-mobile-12-month-fixed-term-contract",
-      "date": "2026-11-29"
+      "url": "https://jobicy.com/jobs/164910-digital-forensics-and-incident-response-dfir-analyst-nda",
+      "date": "2026-11-30"
+    },
+    {
+      "title": "Fullstack Engineer, Source Code: Repository Services (Ruby)",
+      "company": "GitLab",
+      "location": "UK",
+      "category": "Software Engineering",
+      "type": [
+        "Full-Time"
+      ],
+      "salary": "",
+      "url": "https://jobicy.com/jobs/164909-fullstack-engineer-source-code-repository-services-ruby",
+      "date": "2026-11-30"
+    },
+    {
+      "title": "Event Coordinator - Mannheim",
+      "company": "Fever",
+      "location": "Germany",
+      "category": "Project & Program Management",
+      "type": [
+        "Part-Time"
+      ],
+      "salary": "",
+      "url": "https://jobicy.com/jobs/164907-event-coordinator-mannheim",
+      "date": "2026-11-30"
     },
     {
       "title": "Credit Model Validation Manager",
@@ -106,260 +286,80 @@
         "Full-Time"
       ],
       "salary": "",
-      "url": "https://jobicy.com/jobs/164878-credit-model-validation-manager-2",
-      "date": "2026-11-29"
+      "url": "https://jobicy.com/jobs/157812-credit-model-validation-manager",
+      "date": "2026-11-30"
     },
     {
-      "title": "Sterrennacht Catalan - Audio Transcription Generalist",
-      "company": "Welo Global",
-      "location": "Spain",
-      "category": "Admin & Virtual Assistance",
+      "title": "Golang Software Engineer, Commercial Systems",
+      "company": "Canonical",
+      "location": "EMEA",
+      "category": "Software Engineering",
       "type": [
-        "Contract"
+        "Full-Time"
       ],
       "salary": "",
-      "url": "https://jobicy.com/jobs/164877-sterrennacht-catalan-audio-transcription-generalist",
-      "date": "2026-11-29"
+      "url": "https://jobicy.com/jobs/157772-golang-software-engineer-commercial-systems",
+      "date": "2026-11-30"
     },
     {
-      "title": "Sterrennacht Catalan - Audio Transcription Adjudicator",
-      "company": "Welo Global",
-      "location": "Spain",
-      "category": "QA & Testing",
+      "title": "Senior Software Engineer, Security Assurance | Germany | Remote",
+      "company": "Grafana Labs",
+      "location": "Germany,  Ireland,  Spain,  Sweden,  UK",
+      "category": "Cybersecurity",
       "type": [
-        "Contract"
+        "Full-Time"
       ],
       "salary": "",
-      "url": "https://jobicy.com/jobs/164876-sterrennacht-catalan-audio-transcription-adjudicator",
-      "date": "2026-11-29"
+      "url": "https://jobicy.com/jobs/157770-senior-software-engineer-security-assurance-germany-remote",
+      "date": "2026-11-30"
     },
     {
-      "title": "Senior German Patent Linguist",
-      "company": "Welo Global",
-      "location": "France,  Germany,  Greece,  Ireland,  Italy,  Romania,  Spain,  UK",
+      "title": "General Counsel",
+      "company": "Canonical",
+      "location": "EMEA",
       "category": "Legal & Compliance",
       "type": [
         "Full-Time"
       ],
       "salary": "",
-      "url": "https://jobicy.com/jobs/164875-senior-german-patent-linguist",
-      "date": "2026-11-29"
+      "url": "https://jobicy.com/jobs/157768-general-counsel-2",
+      "date": "2026-11-30"
     },
     {
-      "title": "Romanian Linguist",
-      "company": "Welo Global",
-      "location": "Romania",
-      "category": "Content & Editorial",
-      "type": [
-        "Full-Time"
-      ],
-      "salary": "",
-      "url": "https://jobicy.com/jobs/164874-romanian-linguist",
-      "date": "2026-11-29"
-    },
-    {
-      "title": "English to Spanish Latin America Automotive Linguist",
-      "company": "Welo Global",
-      "location": "LATAM,  Europe",
-      "category": "Content & Editorial",
-      "type": [
-        "Contract"
-      ],
-      "salary": "",
-      "url": "https://jobicy.com/jobs/164871-english-to-spanish-latin-america-automotive-linguist",
-      "date": "2026-11-29"
-    },
-    {
-      "title": "English to Serbian (Cyrillic) Review Lead for UI, Marketing & Product Content",
-      "company": "Welo Global",
-      "location": "Argentina,  Australia,  Austria,  Belgium,  Brazil,  Bulgaria,  Canada,  China,  Costa Rica,  Croatia,  Czechia,  Denmark,  Finland,  France,  Germany,  Greece,  Hong Kong,  Hungary,  Ireland,  Israel,  Italy,  Japan,  Lithuania,  Malaysia,  Mexico,  Netherlands,  New Zealand,  Norway,  Philippines,  Poland,  Portugal,  Romania,  Singapore,  South Korea,  Spain,  Sweden,  Switzerland,  Thailand,  T\u00fcrkiye,  UAE,  UK,  USA,  Vietnam",
-      "category": "QA & Testing",
-      "type": [
-        "Contract"
-      ],
-      "salary": "",
-      "url": "https://jobicy.com/jobs/164870-english-to-serbian-cyrillic-review-lead-for-ui-marketing-product-content-2",
-      "date": "2026-11-29"
-    },
-    {
-      "title": "Ads Quality Rater - Bulgarian (Bulgaria)",
-      "company": "Welo Global",
-      "location": "Bulgaria",
-      "category": "QA & Testing",
-      "type": [
-        "Contract"
-      ],
-      "salary": "",
-      "url": "https://jobicy.com/jobs/164869-ads-quality-rater-bulgarian-bulgaria-3",
-      "date": "2026-11-29"
-    },
-    {
-      "title": "Business Intelligence Data Architect",
-      "company": "Contentstack",
-      "location": "Netherlands,  Portugal",
-      "category": "Data Science & Analytics",
-      "type": [
-        "Full-Time"
-      ],
-      "salary": "",
-      "url": "https://jobicy.com/jobs/164861-business-intelligence-data-architect-2",
-      "date": "2026-11-29"
-    },
-    {
-      "title": "LLM Engineer \u2014 Post-Training (Remote - UK)",
-      "company": "EverAI",
-      "location": "Portugal,  UK",
-      "category": "Software Engineering",
-      "type": [
-        "Contract"
-      ],
-      "salary": "",
-      "url": "https://jobicy.com/jobs/164858-llm-engineer-post-training-remote-uk",
-      "date": "2026-11-29"
-    },
-    {
-      "title": "Affiliate Manager (Remote - Bulgaria)",
-      "company": "EverAI",
-      "location": "Bulgaria",
-      "category": "Marketing & Sales",
-      "type": [
-        "Contract"
-      ],
-      "salary": "",
-      "url": "https://jobicy.com/jobs/164856-affiliate-manager-remote-bulgaria",
-      "date": "2026-11-29"
-    },
-    {
-      "title": "Performance Marketer (Remote - Spain)",
-      "company": "EverAI",
-      "location": "Spain",
-      "category": "Marketing & Sales",
-      "type": [
-        "Full-Time"
-      ],
-      "salary": "",
-      "url": "https://jobicy.com/jobs/164855-performance-marketer-remote-spain",
-      "date": "2026-11-29"
-    },
-    {
-      "title": "Affiliate Manager (Remote - Lithuania)",
-      "company": "EverAI",
-      "location": "Lithuania",
-      "category": "Business Development",
-      "type": [
-        "Contract"
-      ],
-      "salary": "",
-      "url": "https://jobicy.com/jobs/164854-affiliate-manager-remote-lithuania",
-      "date": "2026-11-29"
-    },
-    {
-      "title": "Site Reliability Engineer in Hardware Infrastructure",
-      "company": "Nebius",
-      "location": "Europe",
+      "title": "Engineering Manager, Architecture Engineering: Async",
+      "company": "GitLab",
+      "location": "Poland,  UK",
       "category": "DevOps & Infrastructure",
       "type": [
         "Full-Time"
       ],
       "salary": "",
-      "url": "https://jobicy.com/jobs/164853-site-reliability-engineer-in-hardware-infrastructure-2",
-      "date": "2026-11-29"
+      "url": "https://jobicy.com/jobs/157766-engineering-manager-architecture-engineering-async",
+      "date": "2026-11-30"
     },
     {
-      "title": "Senior Technical Program Manager - New Data Center Launches",
-      "company": "Nebius",
-      "location": "Europe",
-      "category": "Project & Program Management",
-      "type": [
-        "Full-Time"
-      ],
-      "salary": "",
-      "url": "https://jobicy.com/jobs/164851-senior-technical-program-manager-new-data-center-launches-2",
-      "date": "2026-11-29"
-    },
-    {
-      "title": "Affiliate Manager (Remote - Serbia)",
-      "company": "EverAI",
-      "location": "Serbia",
-      "category": "Business Development",
-      "type": [
-        "Full-Time"
-      ],
-      "salary": "",
-      "url": "https://jobicy.com/jobs/164850-affiliate-manager-remote-serbia",
-      "date": "2026-11-29"
-    },
-    {
-      "title": "Senior Technical Product Manager - Inference Platform",
-      "company": "Nebius",
-      "location": "Europe",
-      "category": "Product & Operations",
-      "type": [
-        "Full-Time"
-      ],
-      "salary": "",
-      "url": "https://jobicy.com/jobs/164849-senior-technical-product-manager-inference-platform",
-      "date": "2026-11-29"
-    },
-    {
-      "title": "Affiliate Manager (Remote - Poland)",
-      "company": "EverAI",
-      "location": "Poland",
-      "category": "Business Development",
-      "type": [
-        "Contract"
-      ],
-      "salary": "",
-      "url": "https://jobicy.com/jobs/164848-affiliate-manager-remote-poland",
-      "date": "2026-11-29"
-    },
-    {
-      "title": "Senior Technical Product Manager - AI Compute Platform",
-      "company": "Nebius",
-      "location": "Europe",
-      "category": "Product & Operations",
-      "type": [
-        "Full-Time"
-      ],
-      "salary": "",
-      "url": "https://jobicy.com/jobs/164847-senior-technical-product-manager-ai-compute-platform-2",
-      "date": "2026-11-29"
-    },
-    {
-      "title": "LLM Engineer \u2014 Post-Training (Remote - Netherlands)",
-      "company": "EverAI",
-      "location": "Netherlands,  Portugal",
+      "title": "Senior Backend Engineer, Core DevOps",
+      "company": "GitLab",
+      "location": "UK",
       "category": "Software Engineering",
       "type": [
         "Full-Time"
       ],
       "salary": "",
-      "url": "https://jobicy.com/jobs/164846-llm-engineer-post-training-remote-netherlands",
-      "date": "2026-11-29"
+      "url": "https://jobicy.com/jobs/158061-senior-backend-engineer-core-devops",
+      "date": "2026-11-30"
     },
     {
-      "title": "Senior Systems HPC Engineer",
-      "company": "Nebius",
-      "location": "Europe",
-      "category": "DevOps & Infrastructure",
+      "title": "Senior Assigned Support Engineer (EMEA)",
+      "company": "GitLab",
+      "location": "UK",
+      "category": "Technical Support",
       "type": [
         "Full-Time"
       ],
       "salary": "",
-      "url": "https://jobicy.com/jobs/164845-senior-systems-hpc-engineer-2",
-      "date": "2026-11-29"
-    },
-    {
-      "title": "LLM Engineer \u2014 Post-Training (Remote - Poland)",
-      "company": "EverAI",
-      "location": "Poland,  Portugal",
-      "category": "Software Engineering",
-      "type": [
-        "Full-Time"
-      ],
-      "salary": "",
-      "url": "https://jobicy.com/jobs/164844-llm-engineer-post-training-remote-poland",
-      "date": "2026-11-29"
+      "url": "https://jobicy.com/jobs/158059-senior-assigned-support-engineer-emea",
+      "date": "2026-11-30"
     }
   ]
 }
