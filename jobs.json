@@ -1,248 +1,32 @@
 {
-  "lastUpdated": "2026-12-02T03:08:35.143786Z",
+  "lastUpdated": "2026-12-03T03:21:37.425016Z",
   "jobs": [
     {
-      "title": "Outbound Account Development Representative - BeNeLux",
-      "company": "Samsara",
-      "location": "France,  Germany,  Netherlands,  UK",
-      "category": "Business Development",
+      "title": "Engineering Manager - Platform",
+      "company": "Vonage",
+      "location": "Poland",
+      "category": "DevOps & Infrastructure",
       "type": [
         "Full-Time"
       ],
       "salary": "",
-      "url": "https://jobicy.com/jobs/165302-outbound-account-development-representative-benelux",
-      "date": "2026-12-01"
+      "url": "https://jobicy.com/jobs/165511-engineering-manager-platform-2",
+      "date": "2026-12-02"
     },
     {
-      "title": "Manager, SMB Regional Sales",
-      "company": "GitLab",
-      "location": "France,  Germany,  Spain,  UK",
-      "category": "Sales",
-      "type": [
-        "Full-Time"
-      ],
-      "salary": "",
-      "url": "https://jobicy.com/jobs/165301-manager-smb-regional-sales",
-      "date": "2026-12-01"
-    },
-    {
-      "title": "Backend Engineer (Go), Primitives: Workflow Engine",
-      "company": "GitLab",
-      "location": "UK",
-      "category": "Software Engineering",
-      "type": [
-        "Full-Time"
-      ],
-      "salary": "",
-      "url": "https://jobicy.com/jobs/165300-backend-engineer-go-primitives-workflow-engine",
-      "date": "2026-12-01"
-    },
-    {
-      "title": "Senior Data Scientist",
-      "company": "Monzo",
-      "location": "UK",
-      "category": "Data Science & Analytics",
-      "type": [
-        "Part-Time"
-      ],
-      "salary": "",
-      "url": "https://jobicy.com/jobs/165297-senior-data-scientist-10",
-      "date": "2026-12-01"
-    },
-    {
-      "title": "Global Banking & Financial Services Industry Lead",
-      "company": "Elevenlabs",
-      "location": "Ireland,  Poland,  UK,  USA",
-      "category": "Business Development",
-      "type": [
-        "Full-Time"
-      ],
-      "salary": "",
-      "url": "https://jobicy.com/jobs/165296-global-banking-financial-services-industry-lead",
-      "date": "2026-12-01"
-    },
-    {
-      "title": "Head of Travel Advisory & Community DACH",
-      "company": "TripActions",
-      "location": "Germany",
-      "category": "Business Development",
-      "type": [
-        "Full-Time"
-      ],
-      "salary": "",
-      "url": "https://jobicy.com/jobs/165293-head-of-travel-advisory-community-dach",
-      "date": "2026-12-01"
-    },
-    {
-      "title": "Community Lead",
-      "company": "Huntress",
-      "location": "UK",
-      "category": "Marketing & Sales",
-      "type": [
-        "Full-Time"
-      ],
-      "salary": "",
-      "url": "https://jobicy.com/jobs/165292-community-lead-2",
-      "date": "2026-12-01"
-    },
-    {
-      "title": "Vice President, International Enterprise",
-      "company": "Toptal",
-      "location": "APAC,  EMEA",
-      "category": "Sales",
-      "type": [
-        "Full-Time"
-      ],
-      "salary": "",
-      "url": "https://jobicy.com/jobs/165261-vice-president-international-enterprise",
-      "date": "2026-12-01"
-    },
-    {
-      "title": "Study Start-Up Specialist",
-      "company": "Alimentiv",
-      "location": "Belgium,  Brazil,  France,  Italy,  Portugal,  Romania",
+      "title": "Physiotherapist Freelance - Spain",
+      "company": "Alan",
+      "location": "Spain",
       "category": "Healthcare & Medical",
       "type": [
-        "Full-Time"
+        "Contract"
       ],
       "salary": "",
-      "url": "https://jobicy.com/jobs/165260-study-start-up-specialist",
-      "date": "2026-12-01"
+      "url": "https://jobicy.com/jobs/165495-physiotherapist-freelance-spain",
+      "date": "2026-12-02"
     },
     {
-      "title": "Affiliate Manager (Remote - Ukraine)",
-      "company": "EverAI",
-      "location": "Ukraine",
-      "category": "Business Development",
-      "type": [
-        "Full-Time"
-      ],
-      "salary": "",
-      "url": "https://jobicy.com/jobs/165226-affiliate-manager-remote-ukraine",
-      "date": "2026-12-01"
-    },
-    {
-      "title": "Performance Marketer (Remote - Poland)",
-      "company": "EverAI",
-      "location": "Poland",
-      "category": "Marketing & Sales",
-      "type": [
-        "Full-Time"
-      ],
-      "salary": "",
-      "url": "https://jobicy.com/jobs/165224-performance-marketer-remote-poland",
-      "date": "2026-12-01"
-    },
-    {
-      "title": "Affiliate Manager (Remote - Italy)",
-      "company": "EverAI",
-      "location": "Italy",
-      "category": "Business Development",
-      "type": [
-        "Full-Time"
-      ],
-      "salary": "",
-      "url": "https://jobicy.com/jobs/165222-affiliate-manager-remote-italy",
-      "date": "2026-12-01"
-    },
-    {
-      "title": "Staff Software Engineer, Windows/Enterprise",
-      "company": "Mozilla",
-      "location": "Belgium",
-      "category": "Software Engineering",
-      "type": [
-        "Full-Time"
-      ],
-      "salary": "",
-      "url": "https://jobicy.com/jobs/165221-staff-software-engineer-windows-enterprise",
-      "date": "2026-12-01"
-    },
-    {
-      "title": "Senior Software Engineer, Windows/Enterprise",
-      "company": "Mozilla",
-      "location": "Finland",
-      "category": "Software Engineering",
-      "type": [
-        "Full-Time"
-      ],
-      "salary": "",
-      "url": "https://jobicy.com/jobs/165219-senior-software-engineer-windows-enterprise",
-      "date": "2026-12-01"
-    },
-    {
-      "title": "Senior Cloud Security Engineer (f/m/d)",
-      "company": "ecosio",
-      "location": "Austria",
-      "category": "Cybersecurity",
-      "type": [
-        "Full-Time"
-      ],
-      "salary": "",
-      "url": "https://jobicy.com/jobs/165218-senior-cloud-security-engineer-f-m-d-2",
-      "date": "2026-12-01"
-    },
-    {
-      "title": "Full Stack Product Software Engineer",
-      "company": "Dropbox",
-      "location": "Poland",
-      "category": "Software Engineering",
-      "type": [
-        "Full-Time"
-      ],
-      "salary": "",
-      "url": "https://jobicy.com/jobs/165217-full-stack-product-software-engineer-2",
-      "date": "2026-12-01"
-    },
-    {
-      "title": "Commercial Counsel, EMEA",
-      "company": "Cresta",
-      "location": "UK",
-      "category": "Legal & Compliance",
-      "type": [
-        "Full-Time"
-      ],
-      "salary": "",
-      "url": "https://jobicy.com/jobs/165216-commercial-counsel-emea",
-      "date": "2026-12-01"
-    },
-    {
-      "title": "Senior Software Engineer, Installer/Updater",
-      "company": "Mozilla",
-      "location": "Spain",
-      "category": "Software Engineering",
-      "type": [
-        "Full-Time"
-      ],
-      "salary": "",
-      "url": "https://jobicy.com/jobs/165215-senior-software-engineer-installer-updater",
-      "date": "2026-12-01"
-    },
-    {
-      "title": "E-invoicing & EDI Integration Engineer (f/m/d) - with German & English",
-      "company": "ecosio",
-      "location": "Austria,  Croatia,  France,  Germany,  Hungary,  Italy,  Poland,  Portugal,  Spain,  UK",
-      "category": "Software Engineering",
-      "type": [
-        "Full-Time"
-      ],
-      "salary": "",
-      "url": "https://jobicy.com/jobs/165214-e-invoicing-edi-integration-engineer-f-m-d-with-german-english",
-      "date": "2026-12-01"
-    },
-    {
-      "title": "Product Manager, Enterprise Integrations and API",
-      "company": "XBOW",
-      "location": "Europe,  USA",
-      "category": "Product & Operations",
-      "type": [
-        "Full-Time"
-      ],
-      "salary": "",
-      "url": "https://jobicy.com/jobs/165210-product-manager-enterprise-integrations-and-api",
-      "date": "2026-12-01"
-    },
-    {
-      "title": "Technical Project Manager (Managed Kubernetes)",
+      "title": "Development Lead",
       "company": "Nebius",
       "location": "Europe",
       "category": "Project & Program Management",
@@ -250,116 +34,332 @@
         "Full-Time"
       ],
       "salary": "",
-      "url": "https://jobicy.com/jobs/165207-technical-project-manager-managed-kubernetes",
-      "date": "2026-12-01"
+      "url": "https://jobicy.com/jobs/165449-development-lead",
+      "date": "2026-12-02"
     },
     {
-      "title": "Strategic Account Executive, Defence - Nordics & Baltics",
-      "company": "Axon",
-      "location": "Norway",
-      "category": "Sales",
-      "type": [
-        "Full-Time"
-      ],
-      "salary": "",
-      "url": "https://jobicy.com/jobs/165203-strategic-account-executive-defence-nordics-baltics",
-      "date": "2026-12-01"
-    },
-    {
-      "title": "Regional Data Center Security Manager",
-      "company": "Nebius",
-      "location": "Europe",
-      "category": "Cybersecurity",
-      "type": [
-        "Full-Time"
-      ],
-      "salary": "",
-      "url": "https://jobicy.com/jobs/165202-regional-data-center-security-manager",
-      "date": "2026-12-01"
-    },
-    {
-      "title": "Senior Backend Engineer",
-      "company": "Zerion",
-      "location": "Portugal",
-      "category": "Software Engineering",
-      "type": [
-        "Full-Time"
-      ],
-      "salary": "",
-      "url": "https://jobicy.com/jobs/165197-senior-backend-engineer-17",
-      "date": "2026-12-01"
-    },
-    {
-      "title": "Claims Experience Advocate, French Market (Netherlands or France remote)",
-      "company": "Lemonade",
-      "location": "France,  Netherlands",
-      "category": "Customer Support & Success",
-      "type": [
-        "Full-Time"
-      ],
-      "salary": "",
-      "url": "https://jobicy.com/jobs/165195-claims-experience-advocate-french-market-netherlands-or-france-remote",
-      "date": "2026-12-01"
-    },
-    {
-      "title": "Product Designer, Money",
-      "company": "Consensys",
-      "location": "EMEA,  LATAM,  Canada,  USA",
-      "category": "Web, UI & UX Design",
-      "type": [
-        "Full-Time"
-      ],
-      "salary": "",
-      "url": "https://jobicy.com/jobs/165194-product-designer-money",
-      "date": "2026-12-01"
-    },
-    {
-      "title": "Regional Sales Director-Eastern Europe",
-      "company": "Jet Support Services, Inc.",
-      "location": "Austria,  Germany",
-      "category": "Sales",
-      "type": [
-        "Full-Time"
-      ],
-      "salary": "",
-      "url": "https://jobicy.com/jobs/165192-regional-sales-director-eastern-europe",
-      "date": "2026-12-01"
-    },
-    {
-      "title": "Clinical Research Associate II",
-      "company": "Precision Medicine Group",
-      "location": "Spain",
-      "category": "Healthcare & Medical",
-      "type": [
-        "Full-Time"
-      ],
-      "salary": "",
-      "url": "https://jobicy.com/jobs/165154-clinical-research-associate-ii-3",
-      "date": "2026-12-01"
-    },
-    {
-      "title": "Engineering Productivity Engineer",
-      "company": "Supabase",
-      "location": "Anywhere",
+      "title": "Professional Services Technical Architect, EMEA",
+      "company": "GitLab",
+      "location": "France,  Spain",
       "category": "DevOps & Infrastructure",
       "type": [
         "Full-Time"
       ],
       "salary": "",
-      "url": "https://jobicy.com/jobs/165136-engineering-productivity-engineer",
-      "date": "2026-12-01"
+      "url": "https://jobicy.com/jobs/165448-professional-services-technical-architect-emea",
+      "date": "2026-12-02"
     },
     {
-      "title": "Web Engineer - JS, TS, Flutter",
-      "company": "Canonical",
-      "location": "Anywhere",
+      "title": "Software Engineer - Mobile iOS (Remote Eligible in Bulgaria)",
+      "company": "Smartsheet",
+      "location": "Bulgaria",
       "category": "Software Engineering",
       "type": [
         "Full-Time"
       ],
       "salary": "",
-      "url": "https://jobicy.com/jobs/165135-web-engineer-js-ts-flutter",
-      "date": "2026-12-01"
+      "url": "https://jobicy.com/jobs/165447-software-engineer-mobile-ios-remote-eligible-in-bulgaria",
+      "date": "2026-12-02"
+    },
+    {
+      "title": "Security Lead (Remote - Slovakia)",
+      "company": "EverAI",
+      "location": "Slovakia",
+      "category": "Cybersecurity",
+      "type": [
+        "Full-Time"
+      ],
+      "salary": "",
+      "url": "https://jobicy.com/jobs/165446-security-lead-remote-slovakia",
+      "date": "2026-12-02"
+    },
+    {
+      "title": "Security Lead (Remote - Slovenia)",
+      "company": "EverAI",
+      "location": "Slovenia",
+      "category": "Cybersecurity",
+      "type": [
+        "Full-Time"
+      ],
+      "salary": "",
+      "url": "https://jobicy.com/jobs/165445-security-lead-remote-slovenia",
+      "date": "2026-12-02"
+    },
+    {
+      "title": "Korean into English Copywriter",
+      "company": "Welo Global",
+      "location": "Europe",
+      "category": "Content & Editorial",
+      "type": [
+        "Contract"
+      ],
+      "salary": "",
+      "url": "https://jobicy.com/jobs/165444-korean-into-english-copywriter-2",
+      "date": "2026-12-02"
+    },
+    {
+      "title": "Security Lead (Remote - Romania)",
+      "company": "EverAI",
+      "location": "Romania",
+      "category": "Cybersecurity",
+      "type": [
+        "Full-Time"
+      ],
+      "salary": "",
+      "url": "https://jobicy.com/jobs/165443-security-lead-remote-romania",
+      "date": "2026-12-02"
+    },
+    {
+      "title": "Security Lead (Remote - Portugal)",
+      "company": "EverAI",
+      "location": "Portugal",
+      "category": "Cybersecurity",
+      "type": [
+        "Full-Time"
+      ],
+      "salary": "",
+      "url": "https://jobicy.com/jobs/165442-security-lead-remote-portugal",
+      "date": "2026-12-02"
+    },
+    {
+      "title": "Security Lead (Remote - UK)",
+      "company": "EverAI",
+      "location": "UK",
+      "category": "Cybersecurity",
+      "type": [
+        "Contract"
+      ],
+      "salary": "",
+      "url": "https://jobicy.com/jobs/165441-security-lead-remote-uk",
+      "date": "2026-12-02"
+    },
+    {
+      "title": "Lead Product Manager-Fleet Vertical (Europe)",
+      "company": "ChargePoint",
+      "location": "Europe",
+      "category": "Product & Operations",
+      "type": [
+        "Full-Time"
+      ],
+      "salary": "",
+      "url": "https://jobicy.com/jobs/165440-lead-product-manager-fleet-vertical-europe",
+      "date": "2026-12-02"
+    },
+    {
+      "title": "Senior Software Engineer - Databases SRE | UK | Remote",
+      "company": "Grafana Labs",
+      "location": "Germany,  Ireland,  Spain,  Sweden,  UK",
+      "category": "DevOps & Infrastructure",
+      "type": [
+        "Full-Time"
+      ],
+      "salary": "",
+      "url": "https://jobicy.com/jobs/165439-senior-software-engineer-databases-sre-uk-remote",
+      "date": "2026-12-02"
+    },
+    {
+      "title": "Senior Software Engineer - Databases SRE | Sweden | Remote",
+      "company": "Grafana Labs",
+      "location": "Germany,  Ireland,  Spain,  Sweden,  UK",
+      "category": "Software Engineering",
+      "type": [
+        "Full-Time"
+      ],
+      "salary": "",
+      "url": "https://jobicy.com/jobs/165438-senior-software-engineer-databases-sre-sweden-remote",
+      "date": "2026-12-02"
+    },
+    {
+      "title": "Senior Software Engineer - Databases SRE | Spain | Remote",
+      "company": "Grafana Labs",
+      "location": "Germany,  Ireland,  Spain,  Sweden,  UK",
+      "category": "DevOps & Infrastructure",
+      "type": [
+        "Full-Time"
+      ],
+      "salary": "",
+      "url": "https://jobicy.com/jobs/165437-senior-software-engineer-databases-sre-spain-remote",
+      "date": "2026-12-02"
+    },
+    {
+      "title": "Senior Software Engineer - Databases SRE | Ireland | Remote",
+      "company": "Grafana Labs",
+      "location": "Germany,  Ireland,  Spain,  Sweden,  UK",
+      "category": "DevOps & Infrastructure",
+      "type": [
+        "Full-Time"
+      ],
+      "salary": "",
+      "url": "https://jobicy.com/jobs/165436-senior-software-engineer-databases-sre-ireland-remote",
+      "date": "2026-12-02"
+    },
+    {
+      "title": "Senior Software Engineer - Databases SRE | Gemany | Remote",
+      "company": "Grafana Labs",
+      "location": "Germany,  Ireland,  Spain,  Sweden,  UK",
+      "category": "DevOps & Infrastructure",
+      "type": [
+        "Full-Time"
+      ],
+      "salary": "",
+      "url": "https://jobicy.com/jobs/165435-senior-software-engineer-databases-sre-gemany-remote",
+      "date": "2026-12-02"
+    },
+    {
+      "title": "Dutch speaking Support Specialist",
+      "company": "Lightspeed Commerce",
+      "location": "Belgium,  Germany,  Netherlands,  UK",
+      "category": "Technical Support",
+      "type": [
+        "Full-Time"
+      ],
+      "salary": "",
+      "url": "https://jobicy.com/jobs/165434-dutch-speaking-support-specialist-2",
+      "date": "2026-12-02"
+    },
+    {
+      "title": "Social Support Contractor",
+      "company": "Eight Sleep",
+      "location": "Europe,  USA",
+      "category": "Customer Support & Success",
+      "type": [
+        "Contract"
+      ],
+      "salary": "",
+      "url": "https://jobicy.com/jobs/165432-social-support-contractor",
+      "date": "2026-12-02"
+    },
+    {
+      "title": "Enterprise Account Executive, Growth | Remote | Netherlands",
+      "company": "Grafana Labs",
+      "location": "Netherlands",
+      "category": "Sales",
+      "type": [
+        "Full-Time"
+      ],
+      "salary": "",
+      "url": "https://jobicy.com/jobs/165431-enterprise-account-executive-growth-remote-netherlands",
+      "date": "2026-12-02"
+    },
+    {
+      "title": "Hydrus - Voice Contributor - Dutch (Netherlands)",
+      "company": "Welo Global",
+      "location": "Netherlands",
+      "category": "Creative & Design",
+      "type": [
+        "Contract"
+      ],
+      "salary": "",
+      "url": "https://jobicy.com/jobs/165430-hydrus-voice-contributor-dutch-netherlands",
+      "date": "2026-12-02"
+    },
+    {
+      "title": "Security Lead (Remote - Norway)",
+      "company": "EverAI",
+      "location": "Norway",
+      "category": "Cybersecurity",
+      "type": [
+        "Full-Time"
+      ],
+      "salary": "",
+      "url": "https://jobicy.com/jobs/165429-security-lead-remote-norway",
+      "date": "2026-12-02"
+    },
+    {
+      "title": "Security Lead (Remote - Italy)",
+      "company": "EverAI",
+      "location": "Italy",
+      "category": "Cybersecurity",
+      "type": [
+        "Full-Time"
+      ],
+      "salary": "",
+      "url": "https://jobicy.com/jobs/165428-security-lead-remote-italy",
+      "date": "2026-12-02"
+    },
+    {
+      "title": "Security Lead (Remote - France)",
+      "company": "EverAI",
+      "location": "France",
+      "category": "Cybersecurity",
+      "type": [
+        "Full-Time"
+      ],
+      "salary": "",
+      "url": "https://jobicy.com/jobs/165427-security-lead-remote-france",
+      "date": "2026-12-02"
+    },
+    {
+      "title": "Security Lead (Remote - Greece)",
+      "company": "EverAI",
+      "location": "Greece",
+      "category": "Cybersecurity",
+      "type": [
+        "Contract"
+      ],
+      "salary": "",
+      "url": "https://jobicy.com/jobs/165426-security-lead-remote-greece",
+      "date": "2026-12-02"
+    },
+    {
+      "title": "Security Lead (Remote - Lithuania)",
+      "company": "EverAI",
+      "location": "Lithuania",
+      "category": "Cybersecurity",
+      "type": [
+        "Full-Time"
+      ],
+      "salary": "",
+      "url": "https://jobicy.com/jobs/165425-security-lead-remote-lithuania",
+      "date": "2026-12-02"
+    },
+    {
+      "title": "Security Lead (Remote - Sweden)",
+      "company": "EverAI",
+      "location": "Sweden",
+      "category": "Cybersecurity",
+      "type": [
+        "Full-Time"
+      ],
+      "salary": "",
+      "url": "https://jobicy.com/jobs/165424-security-lead-remote-sweden",
+      "date": "2026-12-02"
+    },
+    {
+      "title": "Security Lead (Remote - Ukraine)",
+      "company": "EverAI",
+      "location": "Ukraine",
+      "category": "Cybersecurity",
+      "type": [
+        "Full-Time"
+      ],
+      "salary": "",
+      "url": "https://jobicy.com/jobs/165423-security-lead-remote-ukraine",
+      "date": "2026-12-02"
+    },
+    {
+      "title": "Enterprise Account Executive - Central Spain",
+      "company": "Horizon3.ai",
+      "location": "Spain",
+      "category": "Sales",
+      "type": [
+        "Full-Time"
+      ],
+      "salary": "",
+      "url": "https://jobicy.com/jobs/165422-enterprise-account-executive-central-spain-2",
+      "date": "2026-12-02"
+    },
+    {
+      "title": "Fraud Analyst",
+      "company": "Pleo",
+      "location": "Denmark,  Germany,  Portugal,  Spain,  Sweden,  UK",
+      "category": "Legal & Compliance",
+      "type": [
+        "Full-Time"
+      ],
+      "salary": "",
+      "url": "https://jobicy.com/jobs/165421-fraud-analyst-2",
+      "date": "2026-12-02"
     }
   ]
 }
