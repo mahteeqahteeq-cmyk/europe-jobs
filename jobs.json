@@ -1,365 +1,365 @@
 {
-  "lastUpdated": "2026-12-03T03:21:37.425016Z",
+  "lastUpdated": "2026-12-04T02:56:32.305109Z",
   "jobs": [
     {
-      "title": "Engineering Manager - Platform",
-      "company": "Vonage",
-      "location": "Poland",
-      "category": "DevOps & Infrastructure",
+      "title": "Sales Support Specialist",
+      "company": "Belkins",
+      "location": "Europe,  USA",
+      "category": "Sales",
       "type": [
         "Full-Time"
       ],
       "salary": "",
-      "url": "https://jobicy.com/jobs/165511-engineering-manager-platform-2",
-      "date": "2026-12-02"
+      "url": "https://jobicy.com/jobs/166706-sales-support-specialist",
+      "date": "2026-12-03"
     },
     {
-      "title": "Physiotherapist Freelance - Spain",
-      "company": "Alan",
-      "location": "Spain",
-      "category": "Healthcare & Medical",
-      "type": [
-        "Contract"
-      ],
-      "salary": "",
-      "url": "https://jobicy.com/jobs/165495-physiotherapist-freelance-spain",
-      "date": "2026-12-02"
-    },
-    {
-      "title": "Development Lead",
-      "company": "Nebius",
-      "location": "Europe",
-      "category": "Project & Program Management",
-      "type": [
-        "Full-Time"
-      ],
-      "salary": "",
-      "url": "https://jobicy.com/jobs/165449-development-lead",
-      "date": "2026-12-02"
-    },
-    {
-      "title": "Professional Services Technical Architect, EMEA",
-      "company": "GitLab",
-      "location": "France,  Spain",
-      "category": "DevOps & Infrastructure",
-      "type": [
-        "Full-Time"
-      ],
-      "salary": "",
-      "url": "https://jobicy.com/jobs/165448-professional-services-technical-architect-emea",
-      "date": "2026-12-02"
-    },
-    {
-      "title": "Software Engineer - Mobile iOS (Remote Eligible in Bulgaria)",
-      "company": "Smartsheet",
-      "location": "Bulgaria",
+      "title": "Frontend Software Engineer",
+      "company": "Amplemarket",
+      "location": "EMEA,  LATAM",
       "category": "Software Engineering",
       "type": [
         "Full-Time"
       ],
       "salary": "",
-      "url": "https://jobicy.com/jobs/165447-software-engineer-mobile-ios-remote-eligible-in-bulgaria",
-      "date": "2026-12-02"
+      "url": "https://jobicy.com/jobs/166705-frontend-software-engineer-2",
+      "date": "2026-12-03"
     },
     {
-      "title": "Security Lead (Remote - Slovakia)",
-      "company": "EverAI",
-      "location": "Slovakia",
-      "category": "Cybersecurity",
-      "type": [
-        "Full-Time"
-      ],
-      "salary": "",
-      "url": "https://jobicy.com/jobs/165446-security-lead-remote-slovakia",
-      "date": "2026-12-02"
-    },
-    {
-      "title": "Security Lead (Remote - Slovenia)",
-      "company": "EverAI",
-      "location": "Slovenia",
-      "category": "Cybersecurity",
-      "type": [
-        "Full-Time"
-      ],
-      "salary": "",
-      "url": "https://jobicy.com/jobs/165445-security-lead-remote-slovenia",
-      "date": "2026-12-02"
-    },
-    {
-      "title": "Korean into English Copywriter",
-      "company": "Welo Global",
+      "title": "Offensive Security Lead",
+      "company": "Nebius",
       "location": "Europe",
-      "category": "Content & Editorial",
-      "type": [
-        "Contract"
-      ],
-      "salary": "",
-      "url": "https://jobicy.com/jobs/165444-korean-into-english-copywriter-2",
-      "date": "2026-12-02"
-    },
-    {
-      "title": "Security Lead (Remote - Romania)",
-      "company": "EverAI",
-      "location": "Romania",
       "category": "Cybersecurity",
       "type": [
         "Full-Time"
       ],
       "salary": "",
-      "url": "https://jobicy.com/jobs/165443-security-lead-remote-romania",
-      "date": "2026-12-02"
+      "url": "https://jobicy.com/jobs/166704-offensive-security-lead-2",
+      "date": "2026-12-03"
     },
     {
-      "title": "Security Lead (Remote - Portugal)",
-      "company": "EverAI",
-      "location": "Portugal",
-      "category": "Cybersecurity",
+      "title": "Middle FP&A Analyst",
+      "company": "Belkins",
+      "location": "Europe",
+      "category": "Finance & Accounting",
       "type": [
         "Full-Time"
       ],
       "salary": "",
-      "url": "https://jobicy.com/jobs/165442-security-lead-remote-portugal",
-      "date": "2026-12-02"
+      "url": "https://jobicy.com/jobs/166703-middle-fp-a-analyst",
+      "date": "2026-12-03"
     },
     {
-      "title": "Security Lead (Remote - UK)",
-      "company": "EverAI",
-      "location": "UK",
-      "category": "Cybersecurity",
+      "title": "Engineering Manager",
+      "company": "Amplemarket",
+      "location": "EMEA,  LATAM,  Canada,  USA",
+      "category": "Software Engineering",
       "type": [
-        "Contract"
+        "Full-Time"
       ],
       "salary": "",
-      "url": "https://jobicy.com/jobs/165441-security-lead-remote-uk",
-      "date": "2026-12-02"
+      "url": "https://jobicy.com/jobs/166702-engineering-manager-19",
+      "date": "2026-12-03"
     },
     {
-      "title": "Lead Product Manager-Fleet Vertical (Europe)",
-      "company": "ChargePoint",
+      "title": "Manager, ML Solutions Architecture - Token Factory",
+      "company": "Nebius",
       "location": "Europe",
       "category": "Product & Operations",
       "type": [
         "Full-Time"
       ],
       "salary": "",
-      "url": "https://jobicy.com/jobs/165440-lead-product-manager-fleet-vertical-europe",
-      "date": "2026-12-02"
+      "url": "https://jobicy.com/jobs/166701-manager-ml-solutions-architecture-token-factory-2",
+      "date": "2026-12-03"
     },
     {
-      "title": "Senior Software Engineer - Databases SRE | UK | Remote",
-      "company": "Grafana Labs",
-      "location": "Germany,  Ireland,  Spain,  Sweden,  UK",
+      "title": "Enterprise Account Executive - Germany",
+      "company": "Kong Inc.",
+      "location": "Germany",
+      "category": "Sales",
+      "type": [
+        "Full-Time"
+      ],
+      "salary": "",
+      "url": "https://jobicy.com/jobs/166700-enterprise-account-executive-germany-2",
+      "date": "2026-12-03"
+    },
+    {
+      "title": "Head of Client Onboarding",
+      "company": "Belkins",
+      "location": "Europe",
+      "category": "Product & Operations",
+      "type": [
+        "Full-Time"
+      ],
+      "salary": "",
+      "url": "https://jobicy.com/jobs/166699-head-of-client-onboarding",
+      "date": "2026-12-03"
+    },
+    {
+      "title": "Account Manager",
+      "company": "Amplemarket",
+      "location": "Europe,  USA",
+      "category": "Sales",
+      "type": [
+        "Full-Time"
+      ],
+      "salary": "",
+      "url": "https://jobicy.com/jobs/166698-account-manager-23",
+      "date": "2026-12-03"
+    },
+    {
+      "title": "AI Science Writer, Nebius Academy (Contract)",
+      "company": "Nebius",
+      "location": "Europe",
+      "category": "Content & Editorial",
+      "type": [
+        "Contract"
+      ],
+      "salary": "",
+      "url": "https://jobicy.com/jobs/166697-ai-science-writer-nebius-academy-contract-3",
+      "date": "2026-12-03"
+    },
+    {
+      "title": "Site Reliability Engineer - SWE",
+      "company": "RevenueCat",
+      "location": "APAC,  EMEA,  LATAM,  Canada,  USA",
       "category": "DevOps & Infrastructure",
       "type": [
         "Full-Time"
       ],
       "salary": "",
-      "url": "https://jobicy.com/jobs/165439-senior-software-engineer-databases-sre-uk-remote",
-      "date": "2026-12-02"
+      "url": "https://jobicy.com/jobs/166686-site-reliability-engineer-swe",
+      "date": "2026-12-03"
     },
     {
-      "title": "Senior Software Engineer - Databases SRE | Sweden | Remote",
-      "company": "Grafana Labs",
-      "location": "Germany,  Ireland,  Spain,  Sweden,  UK",
+      "title": "Account Executive (Europe)",
+      "company": "Sphere",
+      "location": "Europe",
+      "category": "Sales",
+      "type": [
+        "Full-Time"
+      ],
+      "salary": "",
+      "url": "https://jobicy.com/jobs/166677-account-executive-europe",
+      "date": "2026-12-03"
+    },
+    {
+      "title": "Navan Pro Travel Consultant",
+      "company": "TripActions",
+      "location": "Portugal",
+      "category": "Customer Support & Success",
+      "type": [
+        "Full-Time"
+      ],
+      "salary": "",
+      "url": "https://jobicy.com/jobs/166676-navan-pro-travel-consultant",
+      "date": "2026-12-03"
+    },
+    {
+      "title": "Senior Technical Success Manager - DACH & North",
+      "company": "Amplitude",
+      "location": "Germany,  Netherlands",
+      "category": "Customer Support & Success",
+      "type": [
+        "Full-Time"
+      ],
+      "salary": "",
+      "url": "https://jobicy.com/jobs/166464-senior-technical-success-manager-dach-north",
+      "date": "2026-12-03"
+    },
+    {
+      "title": "Campaign Operations Specialist",
+      "company": "Filigran",
+      "location": "Belgium,  France,  Germany,  Italy,  Spain,  Sweden,  UK",
+      "category": "Marketing & Sales",
+      "type": [
+        "Full-Time"
+      ],
+      "salary": "",
+      "url": "https://jobicy.com/jobs/166454-campaign-operations-specialist-2",
+      "date": "2026-12-03"
+    },
+    {
+      "title": "Strategic Account Executive, Southern Europe \u2014 Advertising and Video Production",
+      "company": "Higgsfield",
+      "location": "Italy,  Portugal,  Spain",
+      "category": "Sales",
+      "type": [
+        "Contract"
+      ],
+      "salary": "",
+      "url": "https://jobicy.com/jobs/166440-strategic-account-executive-southern-europe-advertising-and-video-production",
+      "date": "2026-12-03"
+    },
+    {
+      "title": "Strategic Account Executive, DACH \u2014 Advertising and Video Production",
+      "company": "Higgsfield",
+      "location": "Austria,  Poland,  Switzerland",
+      "category": "Sales",
+      "type": [
+        "Full-Time"
+      ],
+      "salary": "",
+      "url": "https://jobicy.com/jobs/166439-strategic-account-executive-dach-advertising-and-video-production",
+      "date": "2026-12-03"
+    },
+    {
+      "title": "Strategic Account Executive, France & Benelux \u2014 Advertising (Brands, Agencies, Platforms)",
+      "company": "Higgsfield",
+      "location": "Belgium,  France,  Netherlands",
+      "category": "Sales",
+      "type": [
+        "Full-Time"
+      ],
+      "salary": "",
+      "url": "https://jobicy.com/jobs/166437-strategic-account-executive-france-benelux-advertising-brands-agencies-platforms",
+      "date": "2026-12-03"
+    },
+    {
+      "title": "Senior GTM Strategy & Ops Program Manager",
+      "company": "Salsify",
+      "location": "Portugal",
+      "category": "Project & Program Management",
+      "type": [
+        "Full-Time"
+      ],
+      "salary": "",
+      "url": "https://jobicy.com/jobs/166436-senior-gtm-strategy-ops-program-manager",
+      "date": "2026-12-03"
+    },
+    {
+      "title": "Tech Lead, Backend - GraphAware Hume",
+      "company": "Neo4j",
+      "location": "Czechia,  Italy,  UK",
       "category": "Software Engineering",
       "type": [
         "Full-Time"
       ],
       "salary": "",
-      "url": "https://jobicy.com/jobs/165438-senior-software-engineer-databases-sre-sweden-remote",
-      "date": "2026-12-02"
+      "url": "https://jobicy.com/jobs/166435-tech-lead-backend-graphaware-hume",
+      "date": "2026-12-03"
     },
     {
-      "title": "Senior Software Engineer - Databases SRE | Spain | Remote",
-      "company": "Grafana Labs",
-      "location": "Germany,  Ireland,  Spain,  Sweden,  UK",
-      "category": "DevOps & Infrastructure",
-      "type": [
-        "Full-Time"
-      ],
-      "salary": "",
-      "url": "https://jobicy.com/jobs/165437-senior-software-engineer-databases-sre-spain-remote",
-      "date": "2026-12-02"
-    },
-    {
-      "title": "Senior Software Engineer - Databases SRE | Ireland | Remote",
-      "company": "Grafana Labs",
-      "location": "Germany,  Ireland,  Spain,  Sweden,  UK",
-      "category": "DevOps & Infrastructure",
-      "type": [
-        "Full-Time"
-      ],
-      "salary": "",
-      "url": "https://jobicy.com/jobs/165436-senior-software-engineer-databases-sre-ireland-remote",
-      "date": "2026-12-02"
-    },
-    {
-      "title": "Senior Software Engineer - Databases SRE | Gemany | Remote",
-      "company": "Grafana Labs",
-      "location": "Germany,  Ireland,  Spain,  Sweden,  UK",
-      "category": "DevOps & Infrastructure",
-      "type": [
-        "Full-Time"
-      ],
-      "salary": "",
-      "url": "https://jobicy.com/jobs/165435-senior-software-engineer-databases-sre-gemany-remote",
-      "date": "2026-12-02"
-    },
-    {
-      "title": "Dutch speaking Support Specialist",
-      "company": "Lightspeed Commerce",
-      "location": "Belgium,  Germany,  Netherlands,  UK",
+      "title": "Managed Services Consultant",
+      "company": "Salsify",
+      "location": "Portugal",
       "category": "Technical Support",
       "type": [
         "Full-Time"
       ],
       "salary": "",
-      "url": "https://jobicy.com/jobs/165434-dutch-speaking-support-specialist-2",
-      "date": "2026-12-02"
+      "url": "https://jobicy.com/jobs/166432-managed-services-consultant",
+      "date": "2026-12-03"
     },
     {
-      "title": "Social Support Contractor",
-      "company": "Eight Sleep",
-      "location": "Europe,  USA",
+      "title": "Senior Software Engineer - GraphAware Hume",
+      "company": "Neo4j",
+      "location": "Czechia,  Italy,  UK",
+      "category": "Software Engineering",
+      "type": [
+        "Full-Time"
+      ],
+      "salary": "",
+      "url": "https://jobicy.com/jobs/166431-senior-software-engineer-graphaware-hume",
+      "date": "2026-12-03"
+    },
+    {
+      "title": "Implementation Consultant",
+      "company": "Salsify",
+      "location": "Portugal",
+      "category": "Project & Program Management",
+      "type": [
+        "Full-Time"
+      ],
+      "salary": "",
+      "url": "https://jobicy.com/jobs/166428-implementation-consultant-5",
+      "date": "2026-12-03"
+    },
+    {
+      "title": "Product Manager for Graph Intelligence Platform Security",
+      "company": "Neo4j",
+      "location": "Germany,  Italy,  Netherlands,  Sweden,  UK",
+      "category": "Product & Operations",
+      "type": [
+        "Full-Time"
+      ],
+      "salary": "",
+      "url": "https://jobicy.com/jobs/166427-product-manager-for-graph-intelligence-platform-security",
+      "date": "2026-12-03"
+    },
+    {
+      "title": "Manager, Sales Development - EMEA",
+      "company": "Chainguard",
+      "location": "UK",
+      "category": "Sales",
+      "type": [
+        "Full-Time"
+      ],
+      "salary": "",
+      "url": "https://jobicy.com/jobs/166421-manager-sales-development-emea-2",
+      "date": "2026-12-03"
+    },
+    {
+      "title": "Director, GraphAware Engineering",
+      "company": "Neo4j",
+      "location": "Czechia,  Italy,  UK",
+      "category": "Software Engineering",
+      "type": [
+        "Full-Time"
+      ],
+      "salary": "",
+      "url": "https://jobicy.com/jobs/166420-director-graphaware-engineering",
+      "date": "2026-12-03"
+    },
+    {
+      "title": "Implementation Specialist",
+      "company": "Rithum",
+      "location": "UK",
+      "category": "Technical Support",
+      "type": [
+        "Full-Time"
+      ],
+      "salary": "",
+      "url": "https://jobicy.com/jobs/166419-implementation-specialist-6",
+      "date": "2026-12-03"
+    },
+    {
+      "title": "Strategic Account Executive, UK & Ireland \u2014 Advertising (Brands, Agencies, Platforms)",
+      "company": "Higgsfield",
+      "location": "Ireland,  UK",
+      "category": "Sales",
+      "type": [
+        "Full-Time"
+      ],
+      "salary": "",
+      "url": "https://jobicy.com/jobs/166413-strategic-account-executive-uk-ireland-advertising-brands-agencies-platforms",
+      "date": "2026-12-03"
+    },
+    {
+      "title": "Customer Success Manager",
+      "company": "Salsify",
+      "location": "Portugal",
       "category": "Customer Support & Success",
       "type": [
-        "Contract"
+        "Full-Time"
       ],
       "salary": "",
-      "url": "https://jobicy.com/jobs/165432-social-support-contractor",
-      "date": "2026-12-02"
+      "url": "https://jobicy.com/jobs/166411-customer-success-manager-71",
+      "date": "2026-12-03"
     },
     {
-      "title": "Enterprise Account Executive, Growth | Remote | Netherlands",
-      "company": "Grafana Labs",
-      "location": "Netherlands",
+      "title": "Relationship Manager - Glasgow",
+      "company": "Allica Bank",
+      "location": "UK",
       "category": "Sales",
       "type": [
         "Full-Time"
       ],
       "salary": "",
-      "url": "https://jobicy.com/jobs/165431-enterprise-account-executive-growth-remote-netherlands",
-      "date": "2026-12-02"
-    },
-    {
-      "title": "Hydrus - Voice Contributor - Dutch (Netherlands)",
-      "company": "Welo Global",
-      "location": "Netherlands",
-      "category": "Creative & Design",
-      "type": [
-        "Contract"
-      ],
-      "salary": "",
-      "url": "https://jobicy.com/jobs/165430-hydrus-voice-contributor-dutch-netherlands",
-      "date": "2026-12-02"
-    },
-    {
-      "title": "Security Lead (Remote - Norway)",
-      "company": "EverAI",
-      "location": "Norway",
-      "category": "Cybersecurity",
-      "type": [
-        "Full-Time"
-      ],
-      "salary": "",
-      "url": "https://jobicy.com/jobs/165429-security-lead-remote-norway",
-      "date": "2026-12-02"
-    },
-    {
-      "title": "Security Lead (Remote - Italy)",
-      "company": "EverAI",
-      "location": "Italy",
-      "category": "Cybersecurity",
-      "type": [
-        "Full-Time"
-      ],
-      "salary": "",
-      "url": "https://jobicy.com/jobs/165428-security-lead-remote-italy",
-      "date": "2026-12-02"
-    },
-    {
-      "title": "Security Lead (Remote - France)",
-      "company": "EverAI",
-      "location": "France",
-      "category": "Cybersecurity",
-      "type": [
-        "Full-Time"
-      ],
-      "salary": "",
-      "url": "https://jobicy.com/jobs/165427-security-lead-remote-france",
-      "date": "2026-12-02"
-    },
-    {
-      "title": "Security Lead (Remote - Greece)",
-      "company": "EverAI",
-      "location": "Greece",
-      "category": "Cybersecurity",
-      "type": [
-        "Contract"
-      ],
-      "salary": "",
-      "url": "https://jobicy.com/jobs/165426-security-lead-remote-greece",
-      "date": "2026-12-02"
-    },
-    {
-      "title": "Security Lead (Remote - Lithuania)",
-      "company": "EverAI",
-      "location": "Lithuania",
-      "category": "Cybersecurity",
-      "type": [
-        "Full-Time"
-      ],
-      "salary": "",
-      "url": "https://jobicy.com/jobs/165425-security-lead-remote-lithuania",
-      "date": "2026-12-02"
-    },
-    {
-      "title": "Security Lead (Remote - Sweden)",
-      "company": "EverAI",
-      "location": "Sweden",
-      "category": "Cybersecurity",
-      "type": [
-        "Full-Time"
-      ],
-      "salary": "",
-      "url": "https://jobicy.com/jobs/165424-security-lead-remote-sweden",
-      "date": "2026-12-02"
-    },
-    {
-      "title": "Security Lead (Remote - Ukraine)",
-      "company": "EverAI",
-      "location": "Ukraine",
-      "category": "Cybersecurity",
-      "type": [
-        "Full-Time"
-      ],
-      "salary": "",
-      "url": "https://jobicy.com/jobs/165423-security-lead-remote-ukraine",
-      "date": "2026-12-02"
-    },
-    {
-      "title": "Enterprise Account Executive - Central Spain",
-      "company": "Horizon3.ai",
-      "location": "Spain",
-      "category": "Sales",
-      "type": [
-        "Full-Time"
-      ],
-      "salary": "",
-      "url": "https://jobicy.com/jobs/165422-enterprise-account-executive-central-spain-2",
-      "date": "2026-12-02"
-    },
-    {
-      "title": "Fraud Analyst",
-      "company": "Pleo",
-      "location": "Denmark,  Germany,  Portugal,  Spain,  Sweden,  UK",
-      "category": "Legal & Compliance",
-      "type": [
-        "Full-Time"
-      ],
-      "salary": "",
-      "url": "https://jobicy.com/jobs/165421-fraud-analyst-2",
-      "date": "2026-12-02"
+      "url": "https://jobicy.com/jobs/166331-relationship-manager-glasgow",
+      "date": "2026-12-03"
     }
   ]
 }
