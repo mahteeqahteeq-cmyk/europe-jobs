@@ -1,365 +1,365 @@
 {
-  "lastUpdated": "2026-12-04T02:56:32.305109Z",
+  "lastUpdated": "2026-12-05T08:34:05.370114Z",
   "jobs": [
     {
-      "title": "Sales Support Specialist",
-      "company": "Belkins",
-      "location": "Europe,  USA",
-      "category": "Sales",
+      "title": "AI Trainers Network - Swahili",
+      "company": "Welo Global",
+      "location": "Anywhere",
+      "category": "Data Science & Analytics",
       "type": [
         "Full-Time"
       ],
       "salary": "",
-      "url": "https://jobicy.com/jobs/166706-sales-support-specialist",
-      "date": "2026-12-03"
+      "url": "https://jobicy.com/jobs/158800-ai-trainers-network-swahili",
+      "date": "2026-12-05"
     },
     {
-      "title": "Frontend Software Engineer",
-      "company": "Amplemarket",
-      "location": "EMEA,  LATAM",
+      "title": "AI Trainers Network - Somali",
+      "company": "Welo Global",
+      "location": "Anywhere",
+      "category": "Data Science & Analytics",
+      "type": [
+        "Contract"
+      ],
+      "salary": "",
+      "url": "https://jobicy.com/jobs/158798-ai-trainers-network-somali",
+      "date": "2026-12-05"
+    },
+    {
+      "title": "AI Trainers Network - Romanian",
+      "company": "Welo Global",
+      "location": "Anywhere",
+      "category": "Data Science & Analytics",
+      "type": [
+        "Full-Time"
+      ],
+      "salary": "",
+      "url": "https://jobicy.com/jobs/158794-ai-trainers-network-romanian",
+      "date": "2026-12-05"
+    },
+    {
+      "title": "AI Trainers Network - Irish",
+      "company": "Welo Global",
+      "location": "Anywhere",
+      "category": "Data Science & Analytics",
+      "type": [
+        "Full-Time"
+      ],
+      "salary": "",
+      "url": "https://jobicy.com/jobs/158734-ai-trainers-network-irish",
+      "date": "2026-12-05"
+    },
+    {
+      "title": "Head of MarTech & Growth",
+      "company": "Banyan Software",
+      "location": "Germany",
+      "category": "Marketing & Sales",
+      "type": [
+        "Part-Time"
+      ],
+      "salary": "",
+      "url": "https://jobicy.com/jobs/159011-head-of-martech-growth",
+      "date": "2026-12-05"
+    },
+    {
+      "title": "Global Head of Cloud Alliances",
+      "company": "Canonical",
+      "location": "EMEA,  LATAM,  Canada,  USA",
+      "category": "Business Development",
+      "type": [
+        "Full-Time"
+      ],
+      "salary": "",
+      "url": "https://jobicy.com/jobs/159003-global-head-of-cloud-alliances",
+      "date": "2026-12-05"
+    },
+    {
+      "title": "Staff Software Engineer, Tools & Systems",
+      "company": "Mozilla",
+      "location": "Spain",
       "category": "Software Engineering",
       "type": [
         "Full-Time"
       ],
       "salary": "",
-      "url": "https://jobicy.com/jobs/166705-frontend-software-engineer-2",
-      "date": "2026-12-03"
+      "url": "https://jobicy.com/jobs/158995-staff-software-engineer-tools-systems",
+      "date": "2026-12-05"
     },
     {
-      "title": "Offensive Security Lead",
-      "company": "Nebius",
-      "location": "Europe",
-      "category": "Cybersecurity",
+      "title": "Partner Manager, Nordics & Benelux",
+      "company": "Chainguard",
+      "location": "Denmark,  Netherlands,  Norway,  Sweden",
+      "category": "Business Development",
       "type": [
         "Full-Time"
       ],
       "salary": "",
-      "url": "https://jobicy.com/jobs/166704-offensive-security-lead-2",
-      "date": "2026-12-03"
+      "url": "https://jobicy.com/jobs/158990-partner-manager-nordics-benelux",
+      "date": "2026-12-05"
     },
     {
-      "title": "Middle FP&A Analyst",
-      "company": "Belkins",
-      "location": "Europe",
+      "title": "Site Contracts and Budget Manager",
+      "company": "Precision Medicine Group",
+      "location": "Hungary,  Poland,  Romania,  Serbia,  Slovakia",
+      "category": "Legal & Compliance",
+      "type": [
+        "Full-Time"
+      ],
+      "salary": "",
+      "url": "https://jobicy.com/jobs/158989-site-contracts-and-budget-manager",
+      "date": "2026-12-05"
+    },
+    {
+      "title": "Staff Software Engineer, Firefox Enterprise",
+      "company": "Mozilla",
+      "location": "Germany",
+      "category": "Software Engineering",
+      "type": [
+        "Full-Time"
+      ],
+      "salary": "",
+      "url": "https://jobicy.com/jobs/158985-staff-software-engineer-firefox-enterprise",
+      "date": "2026-12-05"
+    },
+    {
+      "title": "English to Maltese Review Lead for UI, Marketing & Product Content",
+      "company": "Welo Global",
+      "location": "Anywhere",
+      "category": "QA & Testing",
+      "type": [
+        "Contract"
+      ],
+      "salary": "",
+      "url": "https://jobicy.com/jobs/158982-english-to-maltese-review-lead-for-ui-marketing-product-content",
+      "date": "2026-12-05"
+    },
+    {
+      "title": "English to Lao Review Lead for UI, Marketing & Product Content",
+      "company": "Welo Global",
+      "location": "Anywhere",
+      "category": "QA & Testing",
+      "type": [
+        "Contract"
+      ],
+      "salary": "",
+      "url": "https://jobicy.com/jobs/158980-english-to-lao-review-lead-for-ui-marketing-product-content",
+      "date": "2026-12-05"
+    },
+    {
+      "title": "Product Manager - Ubuntu",
+      "company": "Canonical",
+      "location": "EMEA",
+      "category": "Product & Operations",
+      "type": [
+        "Full-Time"
+      ],
+      "salary": "",
+      "url": "https://jobicy.com/jobs/158948-product-manager-ubuntu",
+      "date": "2026-12-05"
+    },
+    {
+      "title": "Product Manager - Security",
+      "company": "Canonical",
+      "location": "EMEA",
+      "category": "Product & Operations",
+      "type": [
+        "Full-Time"
+      ],
+      "salary": "",
+      "url": "https://jobicy.com/jobs/158946-product-manager-security-2",
+      "date": "2026-12-05"
+    },
+    {
+      "title": "Product Manager - Data",
+      "company": "Canonical",
+      "location": "EMEA",
+      "category": "Product & Operations",
+      "type": [
+        "Full-Time"
+      ],
+      "salary": "",
+      "url": "https://jobicy.com/jobs/158944-product-manager-data",
+      "date": "2026-12-05"
+    },
+    {
+      "title": "Finance Systems Lead",
+      "company": "Elevenlabs",
+      "location": "Belgium,  France,  Poland,  UK",
       "category": "Finance & Accounting",
       "type": [
         "Full-Time"
       ],
       "salary": "",
-      "url": "https://jobicy.com/jobs/166703-middle-fp-a-analyst",
-      "date": "2026-12-03"
+      "url": "https://jobicy.com/jobs/158955-finance-systems-lead",
+      "date": "2026-12-05"
     },
     {
-      "title": "Engineering Manager",
-      "company": "Amplemarket",
-      "location": "EMEA,  LATAM,  Canada,  USA",
+      "title": "Python Software Engineer - Ubuntu Hardware Certification Team",
+      "company": "Canonical",
+      "location": "EMEA",
+      "category": "QA & Testing",
+      "type": [
+        "Full-Time"
+      ],
+      "salary": "",
+      "url": "https://jobicy.com/jobs/158954-python-software-engineer-ubuntu-hardware-certification-team",
+      "date": "2026-12-05"
+    },
+    {
+      "title": "Equity Administrator",
+      "company": "Elevenlabs",
+      "location": "Europe,  USA",
+      "category": "Finance & Accounting",
+      "type": [
+        "Full-Time"
+      ],
+      "salary": "",
+      "url": "https://jobicy.com/jobs/158953-equity-administrator-2",
+      "date": "2026-12-05"
+    },
+    {
+      "title": "Python Software Engineer, Commercial Systems",
+      "company": "Canonical",
+      "location": "EMEA",
       "category": "Software Engineering",
       "type": [
         "Full-Time"
       ],
       "salary": "",
-      "url": "https://jobicy.com/jobs/166702-engineering-manager-19",
-      "date": "2026-12-03"
+      "url": "https://jobicy.com/jobs/158952-python-software-engineer-commercial-systems",
+      "date": "2026-12-05"
     },
     {
-      "title": "Manager, ML Solutions Architecture - Token Factory",
-      "company": "Nebius",
-      "location": "Europe",
-      "category": "Product & Operations",
-      "type": [
-        "Full-Time"
-      ],
-      "salary": "",
-      "url": "https://jobicy.com/jobs/166701-manager-ml-solutions-architecture-token-factory-2",
-      "date": "2026-12-03"
-    },
-    {
-      "title": "Enterprise Account Executive - Germany",
-      "company": "Kong Inc.",
-      "location": "Germany",
-      "category": "Sales",
-      "type": [
-        "Full-Time"
-      ],
-      "salary": "",
-      "url": "https://jobicy.com/jobs/166700-enterprise-account-executive-germany-2",
-      "date": "2026-12-03"
-    },
-    {
-      "title": "Head of Client Onboarding",
-      "company": "Belkins",
-      "location": "Europe",
-      "category": "Product & Operations",
-      "type": [
-        "Full-Time"
-      ],
-      "salary": "",
-      "url": "https://jobicy.com/jobs/166699-head-of-client-onboarding",
-      "date": "2026-12-03"
-    },
-    {
-      "title": "Account Manager",
-      "company": "Amplemarket",
-      "location": "Europe,  USA",
-      "category": "Sales",
-      "type": [
-        "Full-Time"
-      ],
-      "salary": "",
-      "url": "https://jobicy.com/jobs/166698-account-manager-23",
-      "date": "2026-12-03"
-    },
-    {
-      "title": "AI Science Writer, Nebius Academy (Contract)",
-      "company": "Nebius",
-      "location": "Europe",
-      "category": "Content & Editorial",
-      "type": [
-        "Contract"
-      ],
-      "salary": "",
-      "url": "https://jobicy.com/jobs/166697-ai-science-writer-nebius-academy-contract-3",
-      "date": "2026-12-03"
-    },
-    {
-      "title": "Site Reliability Engineer - SWE",
-      "company": "RevenueCat",
-      "location": "APAC,  EMEA,  LATAM,  Canada,  USA",
-      "category": "DevOps & Infrastructure",
-      "type": [
-        "Full-Time"
-      ],
-      "salary": "",
-      "url": "https://jobicy.com/jobs/166686-site-reliability-engineer-swe",
-      "date": "2026-12-03"
-    },
-    {
-      "title": "Account Executive (Europe)",
-      "company": "Sphere",
-      "location": "Europe",
-      "category": "Sales",
-      "type": [
-        "Full-Time"
-      ],
-      "salary": "",
-      "url": "https://jobicy.com/jobs/166677-account-executive-europe",
-      "date": "2026-12-03"
-    },
-    {
-      "title": "Navan Pro Travel Consultant",
-      "company": "TripActions",
-      "location": "Portugal",
-      "category": "Customer Support & Success",
-      "type": [
-        "Full-Time"
-      ],
-      "salary": "",
-      "url": "https://jobicy.com/jobs/166676-navan-pro-travel-consultant",
-      "date": "2026-12-03"
-    },
-    {
-      "title": "Senior Technical Success Manager - DACH & North",
-      "company": "Amplitude",
-      "location": "Germany,  Netherlands",
-      "category": "Customer Support & Success",
-      "type": [
-        "Full-Time"
-      ],
-      "salary": "",
-      "url": "https://jobicy.com/jobs/166464-senior-technical-success-manager-dach-north",
-      "date": "2026-12-03"
-    },
-    {
-      "title": "Campaign Operations Specialist",
-      "company": "Filigran",
-      "location": "Belgium,  France,  Germany,  Italy,  Spain,  Sweden,  UK",
+      "title": "Product Marketing Lead",
+      "company": "Canonical",
+      "location": "EMEA",
       "category": "Marketing & Sales",
       "type": [
         "Full-Time"
       ],
       "salary": "",
-      "url": "https://jobicy.com/jobs/166454-campaign-operations-specialist-2",
-      "date": "2026-12-03"
+      "url": "https://jobicy.com/jobs/158950-product-marketing-lead-4",
+      "date": "2026-12-05"
     },
     {
-      "title": "Strategic Account Executive, Southern Europe \u2014 Advertising and Video Production",
-      "company": "Higgsfield",
-      "location": "Italy,  Portugal,  Spain",
-      "category": "Sales",
-      "type": [
-        "Contract"
-      ],
-      "salary": "",
-      "url": "https://jobicy.com/jobs/166440-strategic-account-executive-southern-europe-advertising-and-video-production",
-      "date": "2026-12-03"
-    },
-    {
-      "title": "Strategic Account Executive, DACH \u2014 Advertising and Video Production",
-      "company": "Higgsfield",
-      "location": "Austria,  Poland,  Switzerland",
-      "category": "Sales",
+      "title": "Senior Accountant",
+      "company": "Elevenlabs",
+      "location": "Poland",
+      "category": "Finance & Accounting",
       "type": [
         "Full-Time"
       ],
       "salary": "",
-      "url": "https://jobicy.com/jobs/166439-strategic-account-executive-dach-advertising-and-video-production",
-      "date": "2026-12-03"
+      "url": "https://jobicy.com/jobs/158929-senior-accountant-8",
+      "date": "2026-12-05"
     },
     {
-      "title": "Strategic Account Executive, France & Benelux \u2014 Advertising (Brands, Agencies, Platforms)",
-      "company": "Higgsfield",
-      "location": "Belgium,  France,  Netherlands",
-      "category": "Sales",
-      "type": [
-        "Full-Time"
-      ],
-      "salary": "",
-      "url": "https://jobicy.com/jobs/166437-strategic-account-executive-france-benelux-advertising-brands-agencies-platforms",
-      "date": "2026-12-03"
-    },
-    {
-      "title": "Senior GTM Strategy & Ops Program Manager",
-      "company": "Salsify",
-      "location": "Portugal",
-      "category": "Project & Program Management",
-      "type": [
-        "Full-Time"
-      ],
-      "salary": "",
-      "url": "https://jobicy.com/jobs/166436-senior-gtm-strategy-ops-program-manager",
-      "date": "2026-12-03"
-    },
-    {
-      "title": "Tech Lead, Backend - GraphAware Hume",
-      "company": "Neo4j",
-      "location": "Czechia,  Italy,  UK",
-      "category": "Software Engineering",
-      "type": [
-        "Full-Time"
-      ],
-      "salary": "",
-      "url": "https://jobicy.com/jobs/166435-tech-lead-backend-graphaware-hume",
-      "date": "2026-12-03"
-    },
-    {
-      "title": "Managed Services Consultant",
-      "company": "Salsify",
-      "location": "Portugal",
-      "category": "Technical Support",
-      "type": [
-        "Full-Time"
-      ],
-      "salary": "",
-      "url": "https://jobicy.com/jobs/166432-managed-services-consultant",
-      "date": "2026-12-03"
-    },
-    {
-      "title": "Senior Software Engineer - GraphAware Hume",
-      "company": "Neo4j",
-      "location": "Czechia,  Italy,  UK",
-      "category": "Software Engineering",
-      "type": [
-        "Full-Time"
-      ],
-      "salary": "",
-      "url": "https://jobicy.com/jobs/166431-senior-software-engineer-graphaware-hume",
-      "date": "2026-12-03"
-    },
-    {
-      "title": "Implementation Consultant",
-      "company": "Salsify",
-      "location": "Portugal",
-      "category": "Project & Program Management",
-      "type": [
-        "Full-Time"
-      ],
-      "salary": "",
-      "url": "https://jobicy.com/jobs/166428-implementation-consultant-5",
-      "date": "2026-12-03"
-    },
-    {
-      "title": "Product Manager for Graph Intelligence Platform Security",
-      "company": "Neo4j",
-      "location": "Germany,  Italy,  Netherlands,  Sweden,  UK",
+      "title": "Product Manager - Cloud",
+      "company": "Canonical",
+      "location": "EMEA",
       "category": "Product & Operations",
       "type": [
         "Full-Time"
       ],
       "salary": "",
-      "url": "https://jobicy.com/jobs/166427-product-manager-for-graph-intelligence-platform-security",
-      "date": "2026-12-03"
+      "url": "https://jobicy.com/jobs/158942-product-manager-cloud",
+      "date": "2026-12-05"
     },
     {
-      "title": "Manager, Sales Development - EMEA",
-      "company": "Chainguard",
-      "location": "UK",
-      "category": "Sales",
+      "title": "Product Manager - AI",
+      "company": "Canonical",
+      "location": "EMEA",
+      "category": "Product & Operations",
       "type": [
         "Full-Time"
       ],
       "salary": "",
-      "url": "https://jobicy.com/jobs/166421-manager-sales-development-emea-2",
-      "date": "2026-12-03"
+      "url": "https://jobicy.com/jobs/158940-product-manager-ai",
+      "date": "2026-12-05"
     },
     {
-      "title": "Director, GraphAware Engineering",
-      "company": "Neo4j",
-      "location": "Czechia,  Italy,  UK",
+      "title": "Product Manager",
+      "company": "Canonical",
+      "location": "EMEA",
+      "category": "Product & Operations",
+      "type": [
+        "Full-Time"
+      ],
+      "salary": "",
+      "url": "https://jobicy.com/jobs/158938-product-manager-12",
+      "date": "2026-12-05"
+    },
+    {
+      "title": "Organisational Development Associate",
+      "company": "Canonical",
+      "location": "EMEA,  LATAM,  Canada,  USA",
+      "category": "HR & Recruiting",
+      "type": [
+        "Full-Time"
+      ],
+      "salary": "",
+      "url": "https://jobicy.com/jobs/158935-organisational-development-associate",
+      "date": "2026-12-05"
+    },
+    {
+      "title": "Observability Engineering Manager",
+      "company": "Canonical",
+      "location": "EMEA,  Canada,  USA",
       "category": "Software Engineering",
       "type": [
         "Full-Time"
       ],
       "salary": "",
-      "url": "https://jobicy.com/jobs/166420-director-graphaware-engineering",
-      "date": "2026-12-03"
+      "url": "https://jobicy.com/jobs/158930-observability-engineering-manager",
+      "date": "2026-12-05"
     },
     {
-      "title": "Implementation Specialist",
-      "company": "Rithum",
-      "location": "UK",
-      "category": "Technical Support",
+      "title": "AI Application Security Engineer",
+      "company": "Brain Co.",
+      "location": "UK,  USA",
+      "category": "Cybersecurity",
       "type": [
         "Full-Time"
       ],
       "salary": "",
-      "url": "https://jobicy.com/jobs/166419-implementation-specialist-6",
-      "date": "2026-12-03"
+      "url": "https://jobicy.com/jobs/158889-ai-application-security-engineer",
+      "date": "2026-12-05"
     },
     {
-      "title": "Strategic Account Executive, UK & Ireland \u2014 Advertising (Brands, Agencies, Platforms)",
-      "company": "Higgsfield",
-      "location": "Ireland,  UK",
-      "category": "Sales",
+      "title": "Senior Talent Acquisition Manager",
+      "company": "OKX",
+      "location": "EMEA",
+      "category": "HR & Recruiting",
       "type": [
         "Full-Time"
       ],
       "salary": "",
-      "url": "https://jobicy.com/jobs/166413-strategic-account-executive-uk-ireland-advertising-brands-agencies-platforms",
-      "date": "2026-12-03"
+      "url": "https://jobicy.com/jobs/158872-senior-talent-acquisition-manager",
+      "date": "2026-12-05"
     },
     {
-      "title": "Customer Success Manager",
-      "company": "Salsify",
-      "location": "Portugal",
-      "category": "Customer Support & Success",
+      "title": "Accounts Receivable Clerk",
+      "company": "Canonical",
+      "location": "EMEA",
+      "category": "Finance & Accounting",
       "type": [
         "Full-Time"
       ],
       "salary": "",
-      "url": "https://jobicy.com/jobs/166411-customer-success-manager-71",
-      "date": "2026-12-03"
+      "url": "https://jobicy.com/jobs/148113-accounts-receivable-clerk",
+      "date": "2026-12-05"
     },
     {
-      "title": "Relationship Manager - Glasgow",
-      "company": "Allica Bank",
-      "location": "UK",
-      "category": "Sales",
+      "title": "Solutions Architect for Automotive",
+      "company": "Canonical",
+      "location": "Anywhere",
+      "category": "Software Engineering",
       "type": [
         "Full-Time"
       ],
       "salary": "",
-      "url": "https://jobicy.com/jobs/166331-relationship-manager-glasgow",
-      "date": "2026-12-03"
+      "url": "https://jobicy.com/jobs/154514-solutions-architect-for-automotive",
+      "date": "2026-12-05"
     }
   ]
 }
