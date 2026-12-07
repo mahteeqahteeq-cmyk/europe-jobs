@@ -1,365 +1,365 @@
 {
-  "lastUpdated": "2026-12-06T08:20:37.585876Z",
+  "lastUpdated": "2026-12-07T09:08:44.062671Z",
   "jobs": [
     {
-      "title": "English to Serbian Linguist for Life Sciences",
-      "company": "Welo Global",
+      "title": "Actuary, UK",
+      "company": "Lemonade",
+      "location": "UK",
+      "category": "Finance & Accounting",
+      "type": [
+        "Full-Time"
+      ],
+      "salary": "",
+      "url": "https://jobicy.com/jobs/167819-actuary-uk-5",
+      "date": "2026-12-07"
+    },
+    {
+      "title": "Platform Infrastructure Engineer EU/UK remote (m/f/d)",
+      "company": "Pliant",
       "location": "Europe",
-      "category": "Healthcare & Medical",
-      "type": [
-        "Contract"
-      ],
-      "salary": "",
-      "url": "https://jobicy.com/jobs/167677-english-to-serbian-linguist-for-life-sciences",
-      "date": "2026-12-06"
-    },
-    {
-      "title": "English to Bosnian Review Lead for UI, Marketing & Product Content",
-      "company": "Welo Global",
-      "location": "Argentina,  Australia,  Austria,  Belgium,  Brazil,  Bulgaria,  Canada,  China,  Costa Rica,  Croatia,  Czechia,  Denmark,  Finland,  France,  Germany,  Greece,  Hong Kong,  Hungary,  Ireland,  Israel,  Italy,  Japan,  Lithuania,  Malaysia,  Mexico,  Netherlands,  New Zealand,  Norway,  Philippines,  Poland,  Portugal,  Romania,  Singapore,  South Korea,  Spain,  Sweden,  Switzerland,  Thailand,  T\u00fcrkiye,  UAE,  UK,  USA,  Vietnam",
-      "category": "QA & Testing",
-      "type": [
-        "Contract"
-      ],
-      "salary": "",
-      "url": "https://jobicy.com/jobs/167676-english-to-bosnian-review-lead-for-ui-marketing-product-content",
-      "date": "2026-12-06"
-    },
-    {
-      "title": "Senior Rust Engineer",
-      "company": "Polygon Labs",
-      "location": "APAC,  EMEA,  LATAM,  Canada,  USA",
-      "category": "Software Engineering",
-      "type": [
-        "Full-Time"
-      ],
-      "salary": "",
-      "url": "https://jobicy.com/jobs/167675-senior-rust-engineer",
-      "date": "2026-12-06"
-    },
-    {
-      "title": "AI Platform Engineer",
-      "company": "Polygon Labs",
-      "location": "EMEA,  USA",
-      "category": "Software Engineering",
-      "type": [
-        "Full-Time"
-      ],
-      "salary": "",
-      "url": "https://jobicy.com/jobs/167674-ai-platform-engineer-2",
-      "date": "2026-12-06"
-    },
-    {
-      "title": "Sales Engineer - DACH",
-      "company": "Doppel",
-      "location": "Germany",
-      "category": "Sales",
-      "type": [
-        "Full-Time"
-      ],
-      "salary": "",
-      "url": "https://jobicy.com/jobs/167673-sales-engineer-dach",
-      "date": "2026-12-06"
-    },
-    {
-      "title": "Senior Learning Solutions Partner",
-      "company": "Skillsoft",
-      "location": "France",
-      "category": "Education & E-learning",
-      "type": [
-        "Full-Time"
-      ],
-      "salary": "",
-      "url": "https://jobicy.com/jobs/167668-senior-learning-solutions-partner-2",
-      "date": "2026-12-06"
-    },
-    {
-      "title": "Platform Engineer",
-      "company": "Polygon Labs",
-      "location": "EMEA",
       "category": "DevOps & Infrastructure",
       "type": [
         "Full-Time"
       ],
       "salary": "",
-      "url": "https://jobicy.com/jobs/167667-platform-engineer-5",
-      "date": "2026-12-06"
+      "url": "https://jobicy.com/jobs/167818-platform-infrastructure-engineer-eu-uk-remote-m-f-d",
+      "date": "2026-12-07"
     },
     {
-      "title": "Freelance Senior iOS Developer",
-      "company": "Beyond Sports",
-      "location": "Hungary",
-      "category": "Software Engineering",
-      "type": [
-        "Contract"
-      ],
-      "salary": "",
-      "url": "https://jobicy.com/jobs/167637-freelance-senior-ios-developer",
-      "date": "2026-12-06"
-    },
-    {
-      "title": "Senior Freelance Product Designer",
-      "company": "Beyond Sports",
-      "location": "UK",
-      "category": "Web, UI & UX Design",
-      "type": [
-        "Contract"
-      ],
-      "salary": "",
-      "url": "https://jobicy.com/jobs/167631-senior-freelance-product-designer",
-      "date": "2026-12-06"
-    },
-    {
-      "title": "Associate Publisher Support Manager (EMEA or LATAM only)",
-      "company": "Freestar",
-      "location": "EMEA,  LATAM",
-      "category": "Technical Support",
-      "type": [
-        "Full-Time"
-      ],
-      "salary": "",
-      "url": "https://jobicy.com/jobs/167630-associate-publisher-support-manager-emea-or-latam-only",
-      "date": "2026-12-06"
-    },
-    {
-      "title": "Tech Lead",
-      "company": "Amplemarket",
-      "location": "EMEA,  LATAM,  Canada,  USA",
-      "category": "Software Engineering",
-      "type": [
-        "Full-Time"
-      ],
-      "salary": "",
-      "url": "https://jobicy.com/jobs/167626-tech-lead-4",
-      "date": "2026-12-06"
-    },
-    {
-      "title": "Principal Engineer, Privacy",
-      "company": "Anthropic",
-      "location": "UK,  USA",
-      "category": "Cybersecurity",
-      "type": [
-        "Full-Time"
-      ],
-      "salary": "",
-      "url": "https://jobicy.com/jobs/167625-principal-engineer-privacy",
-      "date": "2026-12-06"
-    },
-    {
-      "title": "OTC Sales Development Representative",
-      "company": "BTSE",
-      "location": "APAC,  Europe,  UAE",
-      "category": "Sales",
-      "type": [
-        "Full-Time"
-      ],
-      "salary": "",
-      "url": "https://jobicy.com/jobs/167624-otc-sales-development-representative",
-      "date": "2026-12-06"
-    },
-    {
-      "title": "Technical Recruiter",
-      "company": "Trading 212",
-      "location": "Bulgaria,  Poland,  Spain",
-      "category": "HR & Recruiting",
-      "type": [
-        "Full-Time"
-      ],
-      "salary": "",
-      "url": "https://jobicy.com/jobs/167623-technical-recruiter-4",
-      "date": "2026-12-06"
-    },
-    {
-      "title": "Senior Technical Project Manager",
-      "company": "Fluxon",
-      "location": "Poland",
-      "category": "Project & Program Management",
-      "type": [
-        "Full-Time"
-      ],
-      "salary": "",
-      "url": "https://jobicy.com/jobs/167622-senior-technical-project-manager-2",
-      "date": "2026-12-06"
-    },
-    {
-      "title": "Senior Customer Success Manager",
-      "company": "Amplemarket",
-      "location": "Europe,  USA",
-      "category": "Customer Support & Success",
-      "type": [
-        "Full-Time"
-      ],
-      "salary": "",
-      "url": "https://jobicy.com/jobs/167621-senior-customer-success-manager-27",
-      "date": "2026-12-06"
-    },
-    {
-      "title": "Senior Frontend Engineer",
-      "company": "Trading 212",
-      "location": "Bulgaria,  Germany,  Poland,  Romania,  Spain,  UK",
-      "category": "Software Engineering",
-      "type": [
-        "Full-Time"
-      ],
-      "salary": "",
-      "url": "https://jobicy.com/jobs/167619-senior-frontend-engineer-5",
-      "date": "2026-12-06"
-    },
-    {
-      "title": "Senior Software Engineer",
-      "company": "Fluxon",
-      "location": "Poland",
-      "category": "Software Engineering",
-      "type": [
-        "Full-Time"
-      ],
-      "salary": "",
-      "url": "https://jobicy.com/jobs/167618-senior-software-engineer-35",
-      "date": "2026-12-06"
-    },
-    {
-      "title": "Senior Backend Software Engineer",
-      "company": "Amplemarket",
-      "location": "EMEA,  LATAM,  Canada,  USA",
-      "category": "Software Engineering",
-      "type": [
-        "Full-Time"
-      ],
-      "salary": "",
-      "url": "https://jobicy.com/jobs/167617-senior-backend-software-engineer-2",
-      "date": "2026-12-06"
-    },
-    {
-      "title": "Senior Backend Engineer",
-      "company": "Trading 212",
-      "location": "Bulgaria,  Germany,  Poland,  Romania,  Spain,  UK",
-      "category": "Software Engineering",
-      "type": [
-        "Full-Time"
-      ],
-      "salary": "",
-      "url": "https://jobicy.com/jobs/167613-senior-backend-engineer-19",
-      "date": "2026-12-06"
-    },
-    {
-      "title": "Senior QA Engineer (Manual)",
-      "company": "Fluxon",
-      "location": "Poland,  Portugal",
-      "category": "QA & Testing",
-      "type": [
-        "Full-Time"
-      ],
-      "salary": "",
-      "url": "https://jobicy.com/jobs/167612-senior-qa-engineer-manual",
-      "date": "2026-12-06"
-    },
-    {
-      "title": "Sales Development Representative",
-      "company": "Amplemarket",
-      "location": "Europe,  USA",
-      "category": "Sales",
-      "type": [
-        "Full-Time"
-      ],
-      "salary": "",
-      "url": "https://jobicy.com/jobs/167611-sales-development-representative-27",
-      "date": "2026-12-06"
-    },
-    {
-      "title": "Performance Marketing Expert (London)",
-      "company": "Trading 212",
+      "title": "Field/Partner Marketing Manager - EMEA",
+      "company": "Teleport",
       "location": "UK",
       "category": "Marketing & Sales",
       "type": [
         "Full-Time"
       ],
       "salary": "",
-      "url": "https://jobicy.com/jobs/167607-performance-marketing-expert-london",
-      "date": "2026-12-06"
+      "url": "https://jobicy.com/jobs/167817-field-partner-marketing-manager-emea",
+      "date": "2026-12-07"
     },
     {
-      "title": "Senior Product Designer",
-      "company": "Fluxon",
-      "location": "Lithuania",
-      "category": "Web, UI & UX Design",
+      "title": "Growth Associate (Intern)",
+      "company": "Melotech",
+      "location": "Germany,  UK,  USA",
+      "category": "Marketing & Sales",
       "type": [
-        "Full-Time"
+        "Internship"
       ],
       "salary": "",
-      "url": "https://jobicy.com/jobs/167605-senior-product-designer-22",
-      "date": "2026-12-06"
+      "url": "https://jobicy.com/jobs/167816-growth-associate-intern",
+      "date": "2026-12-07"
     },
     {
-      "title": "Partner Success Manager",
-      "company": "Huntress",
-      "location": "Ireland",
+      "title": "Customer Success Manager - German Speaking",
+      "company": "Sonatype",
+      "location": "UK",
       "category": "Customer Support & Success",
       "type": [
         "Full-Time"
       ],
       "salary": "",
-      "url": "https://jobicy.com/jobs/167603-partner-success-manager-2",
-      "date": "2026-12-06"
+      "url": "https://jobicy.com/jobs/167814-customer-success-manager-german-speaking",
+      "date": "2026-12-07"
     },
     {
-      "title": "Outbound Account Executive, Europe",
-      "company": "Amplemarket",
+      "title": "Lead Software Engineer",
+      "company": "saas.group",
       "location": "Europe",
-      "category": "Sales",
-      "type": [
-        "Full-Time"
-      ],
-      "salary": "",
-      "url": "https://jobicy.com/jobs/167602-outbound-account-executive-europe",
-      "date": "2026-12-06"
-    },
-    {
-      "title": "EDI Product Owner (f/m/d)",
-      "company": "ecosio",
-      "location": "Austria",
-      "category": "Product & Operations",
-      "type": [
-        "Full-Time"
-      ],
-      "salary": "",
-      "url": "https://jobicy.com/jobs/167600-edi-product-owner-f-m-d",
-      "date": "2026-12-06"
-    },
-    {
-      "title": "Senior Sales Development Representative -",
-      "company": "Vendavo",
-      "location": "UK",
-      "category": "Sales",
-      "type": [
-        "Full-Time"
-      ],
-      "salary": "",
-      "url": "https://jobicy.com/jobs/167598-senior-sales-development-representative-3",
-      "date": "2026-12-06"
-    },
-    {
-      "title": "Principal Data Platform Engineer - SC cleared",
-      "company": "Aker Systems",
-      "location": "UK",
       "category": "Software Engineering",
       "type": [
         "Full-Time"
       ],
       "salary": "",
-      "url": "https://jobicy.com/jobs/167595-principal-data-platform-engineer-sc-cleared",
-      "date": "2026-12-06"
+      "url": "https://jobicy.com/jobs/167812-lead-software-engineer-3",
+      "date": "2026-12-07"
     },
     {
-      "title": "Senior Partner Manager - Channels (Central EMEA)",
-      "company": "Datadog",
-      "location": "Germany,  Netherlands,  Poland",
-      "category": "Business Development",
+      "title": "Engineering Manager - Authentication & Authorisation *remote* (m/f/d)",
+      "company": "Pliant",
+      "location": "Europe",
+      "category": "Software Engineering",
       "type": [
         "Full-Time"
       ],
       "salary": "",
-      "url": "https://jobicy.com/jobs/167593-senior-partner-manager-channels-central-emea",
-      "date": "2026-12-06"
+      "url": "https://jobicy.com/jobs/167811-engineering-manager-authentication-authorisation-remote-m-f-d",
+      "date": "2026-12-07"
+    },
+    {
+      "title": "Territory Sales Manager",
+      "company": "SolarWinds",
+      "location": "Spain",
+      "category": "Sales",
+      "type": [
+        "Full-Time"
+      ],
+      "salary": "",
+      "url": "https://jobicy.com/jobs/167808-territory-sales-manager-2",
+      "date": "2026-12-07"
+    },
+    {
+      "title": "Senior Field Sales Account Executive - Rotterdam",
+      "company": "Lightspeed Commerce",
+      "location": "Netherlands",
+      "category": "Sales",
+      "type": [
+        "Full-Time"
+      ],
+      "salary": "",
+      "url": "https://jobicy.com/jobs/167807-senior-field-sales-account-executive-rotterdam",
+      "date": "2026-12-07"
+    },
+    {
+      "title": "Organic Growth Lead",
+      "company": "Melotech",
+      "location": "Germany,  UK,  USA",
+      "category": "Marketing & Sales",
+      "type": [
+        "Full-Time"
+      ],
+      "salary": "",
+      "url": "https://jobicy.com/jobs/167806-organic-growth-lead",
+      "date": "2026-12-07"
+    },
+    {
+      "title": "Regional Sales Manager, Switzerland / Austria Territory (Enterprise)",
+      "company": "Cribl",
+      "location": "Germany",
+      "category": "Sales",
+      "type": [
+        "Full-Time"
+      ],
+      "salary": "",
+      "url": "https://jobicy.com/jobs/167805-regional-sales-manager-switzerland-austria-territory-enterprise",
+      "date": "2026-12-07"
+    },
+    {
+      "title": "Backend Engineer- Infrastructure Team",
+      "company": "Logz.io",
+      "location": "Poland",
+      "category": "DevOps & Infrastructure",
+      "type": [
+        "Contract"
+      ],
+      "salary": "",
+      "url": "https://jobicy.com/jobs/167803-backend-engineer-infrastructure-team",
+      "date": "2026-12-07"
+    },
+    {
+      "title": "Customer Success Manager - French Speaking",
+      "company": "Sonatype",
+      "location": "UK",
+      "category": "Customer Support & Success",
+      "type": [
+        "Full-Time"
+      ],
+      "salary": "",
+      "url": "https://jobicy.com/jobs/167802-customer-success-manager-french-speaking",
+      "date": "2026-12-07"
+    },
+    {
+      "title": "Actuarial Associate, UK",
+      "company": "Lemonade",
+      "location": "UK",
+      "category": "Finance & Accounting",
+      "type": [
+        "Full-Time"
+      ],
+      "salary": "",
+      "url": "https://jobicy.com/jobs/167801-actuarial-associate-uk-6",
+      "date": "2026-12-07"
+    },
+    {
+      "title": "Full-Stack Engineer",
+      "company": "saas.group",
+      "location": "Europe",
+      "category": "Software Engineering",
+      "type": [
+        "Full-Time"
+      ],
+      "salary": "",
+      "url": "https://jobicy.com/jobs/167800-full-stack-engineer-13",
+      "date": "2026-12-07"
+    },
+    {
+      "title": "Security Engineer *EU/UK remote* (m/f/d)",
+      "company": "Pliant",
+      "location": "Europe",
+      "category": "Cybersecurity",
+      "type": [
+        "Full-Time"
+      ],
+      "salary": "",
+      "url": "https://jobicy.com/jobs/167798-security-engineer-eu-uk-remote-m-f-d",
+      "date": "2026-12-07"
+    },
+    {
+      "title": "Senior Full Stack Engineer",
+      "company": "Teleport",
+      "location": "UK,  USA",
+      "category": "Software Engineering",
+      "type": [
+        "Full-Time"
+      ],
+      "salary": "",
+      "url": "https://jobicy.com/jobs/167795-senior-full-stack-engineer-13",
+      "date": "2026-12-07"
+    },
+    {
+      "title": "Solutions Engineering Manager",
+      "company": "SolarWinds",
+      "location": "UK",
+      "category": "Sales",
+      "type": [
+        "Full-Time"
+      ],
+      "salary": "",
+      "url": "https://jobicy.com/jobs/167794-solutions-engineering-manager",
+      "date": "2026-12-07"
+    },
+    {
+      "title": "Backend Engineer",
+      "company": "Melotech",
+      "location": "Germany,  UK,  USA",
+      "category": "Software Engineering",
+      "type": [
+        "Full-Time"
+      ],
+      "salary": "",
+      "url": "https://jobicy.com/jobs/167792-backend-engineer-5",
+      "date": "2026-12-07"
+    },
+    {
+      "title": "Senior Product Marketing Manager",
+      "company": "Canonical",
+      "location": "EMEA",
+      "category": "Marketing & Sales",
+      "type": [
+        "Full-Time"
+      ],
+      "salary": "",
+      "url": "https://jobicy.com/jobs/159446-senior-product-marketing-manager-9",
+      "date": "2026-12-07"
+    },
+    {
+      "title": "Senior Juju Software Engineer (Go)",
+      "company": "Canonical",
+      "location": "EMEA",
+      "category": "Software Engineering",
+      "type": [
+        "Full-Time"
+      ],
+      "salary": "",
+      "url": "https://jobicy.com/jobs/159443-senior-juju-software-engineer-go",
+      "date": "2026-12-07"
+    },
+    {
+      "title": "Senior Jira Administrator",
+      "company": "Canonical",
+      "location": "EMEA",
+      "category": "DevOps & Infrastructure",
+      "type": [
+        "Full-Time"
+      ],
+      "salary": "",
+      "url": "https://jobicy.com/jobs/159440-senior-jira-administrator",
+      "date": "2026-12-07"
+    },
+    {
+      "title": "Senior Full Stack Engineer | Database Observability, Grafana Cloud | Spain | Remote",
+      "company": "Grafana Labs",
+      "location": "Germany,  Ireland,  Spain,  UK",
+      "category": "Software Engineering",
+      "type": [
+        "Full-Time"
+      ],
+      "salary": "",
+      "url": "https://jobicy.com/jobs/159425-senior-full-stack-engineer-database-observability-grafana-cloud-spain-remote",
+      "date": "2026-12-07"
+    },
+    {
+      "title": "Senior Design Researcher - User Science",
+      "company": "Canonical",
+      "location": "EMEA",
+      "category": "Web, UI & UX Design",
+      "type": [
+        "Full-Time"
+      ],
+      "salary": "",
+      "url": "https://jobicy.com/jobs/159436-senior-design-researcher-user-science",
+      "date": "2026-12-07"
+    },
+    {
+      "title": "Senior communications specialist - social media",
+      "company": "Canonical",
+      "location": "EMEA",
+      "category": "Marketing & Sales",
+      "type": [
+        "Full-Time"
+      ],
+      "salary": "",
+      "url": "https://jobicy.com/jobs/159432-senior-communications-specialist-social-media",
+      "date": "2026-12-07"
+    },
+    {
+      "title": "Senior Full Stack Engineer | Database Observability, Grafana Cloud | UK | Remote",
+      "company": "Grafana Labs",
+      "location": "Germany,  Ireland,  Spain,  UK",
+      "category": "Software Engineering",
+      "type": [
+        "Full-Time"
+      ],
+      "salary": "",
+      "url": "https://jobicy.com/jobs/159429-senior-full-stack-engineer-database-observability-grafana-cloud-uk-remote",
+      "date": "2026-12-07"
+    },
+    {
+      "title": "Senior Communications Manager - Analyst Relations",
+      "company": "Canonical",
+      "location": "EMEA",
+      "category": "Marketing & Sales",
+      "type": [
+        "Full-Time"
+      ],
+      "salary": "",
+      "url": "https://jobicy.com/jobs/159428-senior-communications-manager-analyst-relations",
+      "date": "2026-12-07"
+    },
+    {
+      "title": "Senior Full Stack Engineer | Database Observability, Grafana Cloud | Ireland | Remote",
+      "company": "Grafana Labs",
+      "location": "Germany,  Spain,  UK",
+      "category": "Software Engineering",
+      "type": [
+        "Full-Time"
+      ],
+      "salary": "",
+      "url": "https://jobicy.com/jobs/159422-senior-full-stack-engineer-database-observability-grafana-cloud-ireland-remote",
+      "date": "2026-12-07"
+    },
+    {
+      "title": "Senior Full Stack Engineer | Database Observability, Grafana Cloud | Germany | Remote",
+      "company": "Grafana Labs",
+      "location": "Germany,  Ireland,  Spain,  UK",
+      "category": "Software Engineering",
+      "type": [
+        "Full-Time"
+      ],
+      "salary": "",
+      "url": "https://jobicy.com/jobs/159419-senior-full-stack-engineer-database-observability-grafana-cloud-germany-remote",
+      "date": "2026-12-07"
+    },
+    {
+      "title": "Enterprise Sales Director, Benelux",
+      "company": "Sierra",
+      "location": "Netherlands",
+      "category": "Sales",
+      "type": [
+        "Full-Time"
+      ],
+      "salary": "",
+      "url": "https://jobicy.com/jobs/159416-enterprise-sales-director-benelux",
+      "date": "2026-12-07"
     }
   ]
 }
