@@ -1,365 +1,365 @@
 {
-  "lastUpdated": "2026-12-10T14:54:40.111945Z",
+  "lastUpdated": "2026-12-11T15:54:58.456515Z",
   "jobs": [
     {
-      "title": "Backend Engineer - Decision Intelligence",
-      "company": "Pleo",
-      "location": "Denmark,  Netherlands,  Portugal,  Spain,  UK",
+      "title": "Growth Manager, GEO / AEO",
+      "company": "Supabase",
+      "location": "Anywhere",
+      "category": "SEO",
+      "type": [
+        "Full-Time"
+      ],
+      "salary": "",
+      "url": "https://jobicy.com/jobs/168506-growth-manager-geo-aeo",
+      "date": "2026-12-11"
+    },
+    {
+      "title": "Senior Manager, Demand Generation",
+      "company": "Lifted",
+      "location": "Anywhere",
+      "category": "Marketing & Sales",
+      "type": [
+        "Full-Time"
+      ],
+      "salary": "",
+      "url": "https://jobicy.com/jobs/168505-senior-manager-demand-generation",
+      "date": "2026-12-11"
+    },
+    {
+      "title": "Software Engineer",
+      "company": "Carrot",
+      "location": "Anywhere",
       "category": "Software Engineering",
       "type": [
         "Full-Time"
       ],
       "salary": "",
-      "url": "https://jobicy.com/jobs/168330-backend-engineer-decision-intelligence",
-      "date": "2026-12-10"
+      "url": "https://jobicy.com/jobs/168504-software-engineer-19",
+      "date": "2026-12-11"
     },
     {
-      "title": "Staff Analytics Engineer",
-      "company": "Pleo",
-      "location": "Denmark,  Portugal,  Spain,  UK",
-      "category": "Data Science & Analytics",
-      "type": [
-        "Full-Time"
-      ],
-      "salary": "",
-      "url": "https://jobicy.com/jobs/168324-staff-analytics-engineer-4",
-      "date": "2026-12-10"
-    },
-    {
-      "title": "Process & Continuous Improvement Partner",
-      "company": "Monzo",
-      "location": "UK",
-      "category": "Product & Operations",
-      "type": [
-        "Full-Time"
-      ],
-      "salary": "",
-      "url": "https://jobicy.com/jobs/168323-process-continuous-improvement-partner",
-      "date": "2026-12-10"
-    },
-    {
-      "title": "AI Staff Application Security Engineer | UK | Remote",
-      "company": "Grafana Labs",
-      "location": "Germany,  Ireland,  Spain,  Sweden,  UK",
-      "category": "Cybersecurity",
-      "type": [
-        "Full-Time"
-      ],
-      "salary": "",
-      "url": "https://jobicy.com/jobs/168322-ai-staff-application-security-engineer-uk-remote",
-      "date": "2026-12-10"
-    },
-    {
-      "title": "Financial Crime Operations Manager, Anti-Money Laundering",
-      "company": "Monzo",
-      "location": "UK",
+      "title": "Legal Operations Specialist",
+      "company": "Supabase",
+      "location": "Anywhere",
       "category": "Legal & Compliance",
       "type": [
         "Full-Time"
       ],
       "salary": "",
-      "url": "https://jobicy.com/jobs/168320-financial-crime-operations-manager-anti-money-laundering",
-      "date": "2026-12-10"
+      "url": "https://jobicy.com/jobs/168503-legal-operations-specialist",
+      "date": "2026-12-11"
     },
     {
-      "title": "AI Staff Application Security Engineer | Sweden | Remote",
-      "company": "Grafana Labs",
-      "location": "Germany,  Ireland,  Spain,  Sweden,  UK",
-      "category": "Cybersecurity",
+      "title": "Addiction Therapist (LPC or LCSW + LCDC in Pennsylvania)",
+      "company": "Sunflower Sober",
+      "location": "Anywhere",
+      "category": "Healthcare & Medical",
       "type": [
         "Full-Time"
       ],
       "salary": "",
-      "url": "https://jobicy.com/jobs/168319-ai-staff-application-security-engineer-sweden-remote",
-      "date": "2026-12-10"
+      "url": "https://jobicy.com/jobs/168502-addiction-therapist-lpc-or-lcsw-lcdc-in-pennsylvania",
+      "date": "2026-12-11"
     },
     {
-      "title": "Change Partner",
-      "company": "Monzo",
-      "location": "UK",
-      "category": "Project & Program Management",
+      "title": "Senior Manager, Content & Brand",
+      "company": "Lifted",
+      "location": "Anywhere",
+      "category": "Marketing & Sales",
       "type": [
         "Full-Time"
       ],
       "salary": "",
-      "url": "https://jobicy.com/jobs/168317-change-partner",
-      "date": "2026-12-10"
+      "url": "https://jobicy.com/jobs/168500-senior-manager-content-brand",
+      "date": "2026-12-11"
     },
     {
-      "title": "AI Staff Application Security Engineer | Spain | Remote",
-      "company": "Grafana Labs",
-      "location": "Germany,  Ireland,  Spain,  Sweden,  UK",
-      "category": "Cybersecurity",
-      "type": [
-        "Full-Time"
-      ],
-      "salary": "",
-      "url": "https://jobicy.com/jobs/168316-ai-staff-application-security-engineer-spain-remote",
-      "date": "2026-12-10"
-    },
-    {
-      "title": "Change Lead",
-      "company": "Monzo",
-      "location": "UK",
-      "category": "Project & Program Management",
-      "type": [
-        "Full-Time"
-      ],
-      "salary": "",
-      "url": "https://jobicy.com/jobs/168314-change-lead-2",
-      "date": "2026-12-10"
-    },
-    {
-      "title": "AI Staff Application Security Engineer | Ireland | Remote",
-      "company": "Grafana Labs",
-      "location": "Germany,  Ireland,  Spain,  Sweden,  UK",
-      "category": "Cybersecurity",
-      "type": [
-        "Full-Time"
-      ],
-      "salary": "",
-      "url": "https://jobicy.com/jobs/168313-ai-staff-application-security-engineer-ireland-remote",
-      "date": "2026-12-10"
-    },
-    {
-      "title": "Strategic Account Manager, Contract Services - CRO & CDMO (UK Based)",
-      "company": "Sapio Sciences",
-      "location": "UK",
-      "category": "Sales",
-      "type": [
-        "Full-Time"
-      ],
-      "salary": "",
-      "url": "https://jobicy.com/jobs/168310-strategic-account-manager-contract-services-cro-cdmo-uk-based",
-      "date": "2026-12-10"
-    },
-    {
-      "title": "Talent Operations Coordinator",
-      "company": "Supabase",
-      "location": "EMEA",
+      "title": "People Systems & Payroll Analyst",
+      "company": "Carrot",
+      "location": "Anywhere",
       "category": "HR & Recruiting",
       "type": [
         "Full-Time"
       ],
       "salary": "",
-      "url": "https://jobicy.com/jobs/168294-talent-operations-coordinator",
-      "date": "2026-12-10"
+      "url": "https://jobicy.com/jobs/168499-people-systems-payroll-analyst",
+      "date": "2026-12-11"
     },
     {
-      "title": "Solutions Consultant - FP&A (Product Implementation)",
-      "company": "Drivetrain",
-      "location": "Europe",
-      "category": "Finance & Accounting",
+      "title": "Senior Director, Emergency Cash Fundraising and GTM",
+      "company": "GiveDirectly",
+      "location": "Anywhere",
+      "category": "Marketing & Sales",
       "type": [
         "Full-Time"
       ],
       "salary": "",
-      "url": "https://jobicy.com/jobs/168293-solutions-consultant-fp-a-product-implementation",
-      "date": "2026-12-10"
+      "url": "https://jobicy.com/jobs/168498-senior-director-emergency-cash-fundraising-and-gtm",
+      "date": "2026-12-11"
     },
     {
-      "title": "Enterprise Sales Engineer - Benelux",
-      "company": "Datadog",
+      "title": "Financial Data Sales Associate, EMEA",
+      "company": "Databento",
+      "location": "Anywhere",
+      "category": "Sales",
+      "type": [
+        "Full-Time"
+      ],
+      "salary": "",
+      "url": "https://jobicy.com/jobs/168497-financial-data-sales-associate-emea",
+      "date": "2026-12-11"
+    },
+    {
+      "title": "Early Childhood Math Teacher (PT)",
+      "company": "Think Academy US",
+      "location": "Anywhere",
+      "category": "Education & E-learning",
+      "type": [
+        "Contract"
+      ],
+      "salary": "",
+      "url": "https://jobicy.com/jobs/168496-early-childhood-math-teacher-pt",
+      "date": "2026-12-11"
+    },
+    {
+      "title": "Fullstack Data Scientist - freelancer",
+      "company": "Lingaro",
+      "location": "Poland",
+      "category": "Data Science & Analytics",
+      "type": [
+        "Contract"
+      ],
+      "salary": "",
+      "url": "https://jobicy.com/jobs/168495-fullstack-data-scientist-freelancer",
+      "date": "2026-12-11"
+    },
+    {
+      "title": "Internal Developer Experience Engineer",
+      "company": "Elevenlabs",
+      "location": "Croatia,  Czechia,  Hungary,  Ireland,  Poland,  Spain,  Switzerland,  UK",
+      "category": "DevOps & Infrastructure",
+      "type": [
+        "Full-Time"
+      ],
+      "salary": "",
+      "url": "https://jobicy.com/jobs/168493-internal-developer-experience-engineer",
+      "date": "2026-12-11"
+    },
+    {
+      "title": "Customer Incident Response Manager",
+      "company": "Elevenlabs",
+      "location": "UK,  USA",
+      "category": "Customer Support & Success",
+      "type": [
+        "Full-Time"
+      ],
+      "salary": "",
+      "url": "https://jobicy.com/jobs/168492-customer-incident-response-manager",
+      "date": "2026-12-11"
+    },
+    {
+      "title": "Content Operations - Audiobooks",
+      "company": "Elevenlabs",
+      "location": "Brazil,  Canada,  Spain,  UK,  USA",
+      "category": "Project & Program Management",
+      "type": [
+        "Full-Time"
+      ],
+      "salary": "",
+      "url": "https://jobicy.com/jobs/168491-content-operations-audiobooks",
+      "date": "2026-12-11"
+    },
+    {
+      "title": "Strategic Account Executive - Netherlands",
+      "company": "Elevenlabs",
       "location": "Netherlands",
       "category": "Sales",
       "type": [
         "Full-Time"
       ],
       "salary": "",
-      "url": "https://jobicy.com/jobs/168292-enterprise-sales-engineer-benelux",
-      "date": "2026-12-10"
+      "url": "https://jobicy.com/jobs/168490-strategic-account-executive-netherlands-2",
+      "date": "2026-12-11"
     },
     {
-      "title": "AI Staff Application Security Engineer | Germany | Remote",
-      "company": "Grafana Labs",
-      "location": "Germany,  Ireland,  Spain,  Sweden,  UK",
-      "category": "Cybersecurity",
-      "type": [
-        "Full-Time"
-      ],
-      "salary": "",
-      "url": "https://jobicy.com/jobs/168291-ai-staff-application-security-engineer-germany-remote",
-      "date": "2026-12-10"
-    },
-    {
-      "title": "Senior Manager, Global Raw Materials Procurement - Leather",
-      "company": "Quince",
-      "location": "Brazil,  France,  Germany,  Italy,  UK",
-      "category": "Product & Operations",
-      "type": [
-        "Full-Time"
-      ],
-      "salary": "",
-      "url": "https://jobicy.com/jobs/168290-senior-manager-global-raw-materials-procurement-leather",
-      "date": "2026-12-10"
-    },
-    {
-      "title": "US Tax and Accounting Specialist (CPA / EA), Part-time",
-      "company": "Ruby Labs",
-      "location": "Europe",
-      "category": "Finance & Accounting",
-      "type": [
-        "Contract"
-      ],
-      "salary": "",
-      "url": "https://jobicy.com/jobs/168286-us-tax-and-accounting-specialist-cpa-ea-part-time",
-      "date": "2026-12-10"
-    },
-    {
-      "title": "Partnerships Manager - CFO Solutions",
-      "company": "Drivetrain",
-      "location": "Europe",
-      "category": "Business Development",
-      "type": [
-        "Full-Time"
-      ],
-      "salary": "",
-      "url": "https://jobicy.com/jobs/168285-partnerships-manager-cfo-solutions",
-      "date": "2026-12-10"
-    },
-    {
-      "title": "Director, Channels - Global Systems Integrators (EMEA)",
-      "company": "Datadog",
-      "location": "France,  Germany,  Netherlands,  UK",
-      "category": "Business Development",
-      "type": [
-        "Full-Time"
-      ],
-      "salary": "",
-      "url": "https://jobicy.com/jobs/168284-director-channels-global-systems-integrators-emea",
-      "date": "2026-12-10"
-    },
-    {
-      "title": "GTM Engineer",
-      "company": "Tailscale",
-      "location": "UK",
+      "title": "Senior Backend Product Software Engineer",
+      "company": "Dropbox",
+      "location": "Poland",
       "category": "Software Engineering",
       "type": [
         "Full-Time"
       ],
       "salary": "",
-      "url": "https://jobicy.com/jobs/168283-gtm-engineer-7",
-      "date": "2026-12-10"
+      "url": "https://jobicy.com/jobs/168489-senior-backend-product-software-engineer",
+      "date": "2026-12-11"
     },
     {
-      "title": "Supplier Success Professional (B2B Customer Support) - Spanish/English req, Italian preferred",
-      "company": "Avetta, LLC",
-      "location": "UK",
-      "category": "Technical Support",
+      "title": "Production Manager (English Speaking)",
+      "company": "Elevenlabs",
+      "location": "Canada,  Germany,  Netherlands,  Poland,  Spain,  Sweden,  UK,  USA",
+      "category": "Product & Operations",
       "type": [
         "Full-Time"
       ],
       "salary": "",
-      "url": "https://jobicy.com/jobs/168278-supplier-success-professional-b2b-customer-support-spanish-english-req-italian-preferred",
-      "date": "2026-12-10"
+      "url": "https://jobicy.com/jobs/168488-production-manager-english-speaking",
+      "date": "2026-12-11"
     },
     {
-      "title": "Senior Site Contracts Manager - FSP",
-      "company": "Precision Medicine Group",
-      "location": "UK",
-      "category": "Legal & Compliance",
+      "title": "SEO & AI Search Specialist",
+      "company": "saas.group",
+      "location": "Europe",
+      "category": "SEO",
       "type": [
         "Full-Time"
       ],
       "salary": "",
-      "url": "https://jobicy.com/jobs/168277-senior-site-contracts-manager-fsp",
-      "date": "2026-12-10"
+      "url": "https://jobicy.com/jobs/168487-seo-ai-search-specialist",
+      "date": "2026-12-11"
     },
     {
-      "title": "Supplier Readiness Professional (B2B Customer Support) - Multilingual German/English req, Dutch preferred",
-      "company": "Avetta, LLC",
-      "location": "UK",
+      "title": "Global Collections Analyst Intern",
+      "company": "Dropbox",
+      "location": "Ireland",
+      "category": "Finance & Accounting",
+      "type": [
+        "Internship"
+      ],
+      "salary": "",
+      "url": "https://jobicy.com/jobs/168485-global-collections-analyst-intern",
+      "date": "2026-12-11"
+    },
+    {
+      "title": "Business Development Specialist - Nordics (F/M/D)",
+      "company": "NavVis",
+      "location": "Denmark,  Norway,  Sweden",
+      "category": "Business Development",
+      "type": [
+        "Part-Time"
+      ],
+      "salary": "",
+      "url": "https://jobicy.com/jobs/168474-business-development-specialist-nordics-f-m-d",
+      "date": "2026-12-11"
+    },
+    {
+      "title": "Claims Experience Advocate, French Market (Netherlands or France remote)",
+      "company": "Lemonade",
+      "location": "France,  Netherlands",
       "category": "Customer Support & Success",
       "type": [
         "Full-Time"
       ],
       "salary": "",
-      "url": "https://jobicy.com/jobs/168275-supplier-readiness-professional-b2b-customer-support-multilingual-german-english-req-dutch-preferred",
-      "date": "2026-12-10"
+      "url": "https://jobicy.com/jobs/168468-claims-experience-advocate-french-market-netherlands-or-france-remote-2",
+      "date": "2026-12-11"
     },
     {
-      "title": "Senior Medical Writer/Principal Medical Writer",
-      "company": "Precision Medicine Group",
-      "location": "Romania",
-      "category": "Healthcare & Medical",
+      "title": "Mid/Senior Backend Engineer (Banking)",
+      "company": "Solidgate",
+      "location": "Europe",
+      "category": "Software Engineering",
       "type": [
         "Full-Time"
       ],
       "salary": "",
-      "url": "https://jobicy.com/jobs/168274-senior-medical-writer-principal-medical-writer-2",
-      "date": "2026-12-10"
+      "url": "https://jobicy.com/jobs/168467-mid-senior-backend-engineer-banking",
+      "date": "2026-12-11"
     },
     {
-      "title": "UKI Enterprise Sales AE",
-      "company": "Fivetran",
+      "title": "Staff Product Manager, Mobile",
+      "company": "Stripe",
+      "location": "EMEA,  Canada,  USA",
+      "category": "Product & Operations",
+      "type": [
+        "Full-Time"
+      ],
+      "salary": "",
+      "url": "https://jobicy.com/jobs/168466-staff-product-manager-mobile-2",
+      "date": "2026-12-11"
+    },
+    {
+      "title": "Actuary, UK",
+      "company": "Lemonade",
+      "location": "UK",
+      "category": "Finance & Accounting",
+      "type": [
+        "Full-Time"
+      ],
+      "salary": "",
+      "url": "https://jobicy.com/jobs/168464-actuary-uk-6",
+      "date": "2026-12-11"
+    },
+    {
+      "title": "Commercial Renewals Specialist \u2013 EMEA & APAC",
+      "company": "Semperis",
+      "location": "Ireland,  UK",
+      "category": "Sales",
+      "type": [
+        "Full-Time"
+      ],
+      "salary": "",
+      "url": "https://jobicy.com/jobs/168463-commercial-renewals-specialist-emea-apac",
+      "date": "2026-12-11"
+    },
+    {
+      "title": "Global Employer Brand Manager",
+      "company": "Solidgate",
+      "location": "Europe",
+      "category": "HR & Recruiting",
+      "type": [
+        "Full-Time"
+      ],
+      "salary": "",
+      "url": "https://jobicy.com/jobs/168462-global-employer-brand-manager",
+      "date": "2026-12-11"
+    },
+    {
+      "title": "Sales Engineer (Spanish Speaking)",
+      "company": "Sonatype",
       "location": "UK",
       "category": "Sales",
       "type": [
         "Full-Time"
       ],
       "salary": "",
-      "url": "https://jobicy.com/jobs/168272-uki-enterprise-sales-ae-2",
-      "date": "2026-12-10"
+      "url": "https://jobicy.com/jobs/168457-sales-engineer-spanish-speaking",
+      "date": "2026-12-11"
     },
     {
-      "title": "Applied Researcher - Scientific AI",
-      "company": "Prime Intellect",
-      "location": "Germany,  UK,  USA",
-      "category": "Data Science & Analytics",
-      "type": [
-        "Full-Time"
-      ],
-      "salary": "",
-      "url": "https://jobicy.com/jobs/168269-applied-researcher-scientific-ai",
-      "date": "2026-12-10"
-    },
-    {
-      "title": "Software Engineering Manager (Hands-On, Frontend)",
-      "company": "Pigment",
+      "title": "Actuarial Associate, UK",
+      "company": "Lemonade",
       "location": "UK",
-      "category": "Software Engineering",
+      "category": "Finance & Accounting",
       "type": [
         "Full-Time"
       ],
       "salary": "",
-      "url": "https://jobicy.com/jobs/168268-software-engineering-manager-hands-on-frontend",
-      "date": "2026-12-10"
+      "url": "https://jobicy.com/jobs/168456-actuarial-associate-uk-7",
+      "date": "2026-12-11"
     },
     {
-      "title": "Applied Researcher - Continual Learning",
-      "company": "Prime Intellect",
-      "location": "UK,  USA",
-      "category": "Data Science & Analytics",
+      "title": "Senior Startup Marketing Manager, Demand Generation",
+      "company": "Temporal Technologies",
+      "location": "Australia,  Singapore,  UK,  USA",
+      "category": "Marketing & Sales",
       "type": [
         "Full-Time"
       ],
       "salary": "",
-      "url": "https://jobicy.com/jobs/168267-applied-researcher-continual-learning",
-      "date": "2026-12-10"
+      "url": "https://jobicy.com/jobs/168447-senior-startup-marketing-manager-demand-generation",
+      "date": "2026-12-11"
     },
     {
-      "title": "Senior GenAI Engineer (UK)",
-      "company": "Pigment",
-      "location": "UK",
-      "category": "Software Engineering",
+      "title": "Customer Success Manager, Enterprise, Dusseldorf",
+      "company": "Harvey",
+      "location": "Germany",
+      "category": "Customer Support & Success",
       "type": [
         "Full-Time"
       ],
       "salary": "",
-      "url": "https://jobicy.com/jobs/168266-senior-genai-engineer-uk",
-      "date": "2026-12-10"
-    },
-    {
-      "title": "Applied Researcher - Forward-Deployed RL",
-      "company": "Prime Intellect",
-      "location": "UK,  USA",
-      "category": "Data Science & Analytics",
-      "type": [
-        "Full-Time"
-      ],
-      "salary": "",
-      "url": "https://jobicy.com/jobs/168265-applied-researcher-forward-deployed-rl",
-      "date": "2026-12-10"
+      "url": "https://jobicy.com/jobs/168419-customer-success-manager-enterprise-dusseldorf",
+      "date": "2026-12-11"
     }
   ]
 }
