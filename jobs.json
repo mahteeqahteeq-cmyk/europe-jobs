@@ -1,365 +1,365 @@
 {
-  "lastUpdated": "2026-12-13T13:57:14.502553Z",
+  "lastUpdated": "2026-12-14T14:58:47.665397Z",
   "jobs": [
     {
-      "title": "Enterprise Account Executive, DACH",
-      "company": "Algolia",
-      "location": "France",
+      "title": "Senior Financial Crime Investigators, Screening",
+      "company": "Monzo",
+      "location": "UK",
+      "category": "Legal & Compliance",
+      "type": [
+        "Full-Time"
+      ],
+      "salary": "",
+      "url": "https://jobicy.com/jobs/168993-senior-financial-crime-investigators-screening",
+      "date": "2026-12-14"
+    },
+    {
+      "title": "Senior Data Scientist",
+      "company": "Monzo",
+      "location": "UK",
+      "category": "Data Science & Analytics",
+      "type": [
+        "Part-Time"
+      ],
+      "salary": "",
+      "url": "https://jobicy.com/jobs/168991-senior-data-scientist-11",
+      "date": "2026-12-14"
+    },
+    {
+      "title": "Senior Credit Analyst, Flex",
+      "company": "Monzo",
+      "location": "UK",
+      "category": "Finance & Accounting",
+      "type": [
+        "Full-Time"
+      ],
+      "salary": "",
+      "url": "https://jobicy.com/jobs/168989-senior-credit-analyst-flex",
+      "date": "2026-12-14"
+    },
+    {
+      "title": "Senior Credit Analyst, Credit Decisioning Platform",
+      "company": "Monzo",
+      "location": "UK",
+      "category": "Finance & Accounting",
+      "type": [
+        "Full-Time"
+      ],
+      "salary": "",
+      "url": "https://jobicy.com/jobs/168987-senior-credit-analyst-credit-decisioning-platform",
+      "date": "2026-12-14"
+    },
+    {
+      "title": "Process & Continuous Improvement Partner",
+      "company": "Monzo",
+      "location": "UK",
+      "category": "Product & Operations",
+      "type": [
+        "Full-Time"
+      ],
+      "salary": "",
+      "url": "https://jobicy.com/jobs/168981-process-continuous-improvement-partner-2",
+      "date": "2026-12-14"
+    },
+    {
+      "title": "Compliance Oversight Manager",
+      "company": "Monzo",
+      "location": "UK",
+      "category": "Legal & Compliance",
+      "type": [
+        "Full-Time"
+      ],
+      "salary": "",
+      "url": "https://jobicy.com/jobs/168977-compliance-oversight-manager",
+      "date": "2026-12-14"
+    },
+    {
+      "title": "Sr. TMF Associate ( 18 months)",
+      "company": "Alimentiv",
+      "location": "Hungary,  Poland,  Romania,  Serbia",
+      "category": "Healthcare & Medical",
+      "type": [
+        "Full-Time"
+      ],
+      "salary": "",
+      "url": "https://jobicy.com/jobs/168973-sr-tmf-associate-18-months",
+      "date": "2026-12-14"
+    },
+    {
+      "title": "Complaints Specialist, UK",
+      "company": "Lemonade",
+      "location": "UK",
+      "category": "Legal & Compliance",
+      "type": [
+        "Full-Time"
+      ],
+      "salary": "",
+      "url": "https://jobicy.com/jobs/168971-complaints-specialist-uk",
+      "date": "2026-12-14"
+    },
+    {
+      "title": "Event Marketing Associate",
+      "company": "Paddle",
+      "location": "Ireland,  UK",
+      "category": "Marketing & Sales",
+      "type": [
+        "Full-Time"
+      ],
+      "salary": "",
+      "url": "https://jobicy.com/jobs/168923-event-marketing-associate",
+      "date": "2026-12-14"
+    },
+    {
+      "title": "Customer Service Advisor - Nights",
+      "company": "Capital on Tap",
+      "location": "UK",
+      "category": "Customer Support & Success",
+      "type": [
+        "Full-Time"
+      ],
+      "salary": "",
+      "url": "https://jobicy.com/jobs/168910-customer-service-advisor-nights",
+      "date": "2026-12-14"
+    },
+    {
+      "title": "Customer Service Advisor - Midnights Team Fixed",
+      "company": "Capital on Tap",
+      "location": "UK",
+      "category": "Customer Support & Success",
+      "type": [
+        "Full-Time"
+      ],
+      "salary": "",
+      "url": "https://jobicy.com/jobs/168909-customer-service-advisor-midnights-team-fixed-2",
+      "date": "2026-12-14"
+    },
+    {
+      "title": "Head of People AI & Automation",
+      "company": "AlphaSense",
+      "location": "Finland,  UK",
+      "category": "HR & Recruiting",
+      "type": [
+        "Full-Time"
+      ],
+      "salary": "",
+      "url": "https://jobicy.com/jobs/168902-head-of-people-ai-automation",
+      "date": "2026-12-14"
+    },
+    {
+      "title": "Product Manager - Administration & Governance",
+      "company": "Supabase",
+      "location": "Anywhere",
+      "category": "Product & Operations",
+      "type": [
+        "Full-Time"
+      ],
+      "salary": "",
+      "url": "https://jobicy.com/jobs/168900-product-manager-administration-governance",
+      "date": "2026-12-14"
+    },
+    {
+      "title": "Software Engineer - AI Tooling Infrastructure",
+      "company": "Supabase",
+      "location": "Anywhere",
+      "category": "DevOps & Infrastructure",
+      "type": [
+        "Full-Time"
+      ],
+      "salary": "",
+      "url": "https://jobicy.com/jobs/168891-software-engineer-ai-tooling-infrastructure",
+      "date": "2026-12-14"
+    },
+    {
+      "title": "Software Engineer - Turso",
+      "company": "Supabase",
+      "location": "Anywhere",
+      "category": "Software Engineering",
+      "type": [
+        "Full-Time"
+      ],
+      "salary": "",
+      "url": "https://jobicy.com/jobs/168883-software-engineer-turso",
+      "date": "2026-12-14"
+    },
+    {
+      "title": "Head of New Media",
+      "company": "Supabase",
+      "location": "Anywhere",
+      "category": "Marketing & Sales",
+      "type": [
+        "Full-Time"
+      ],
+      "salary": "",
+      "url": "https://jobicy.com/jobs/168872-head-of-new-media",
+      "date": "2026-12-14"
+    },
+    {
+      "title": "Field Technical Lead \u2013 Data Center Deployments",
+      "company": "Nebius",
+      "location": "Europe",
+      "category": "DevOps & Infrastructure",
+      "type": [
+        "Full-Time"
+      ],
+      "salary": "",
+      "url": "https://jobicy.com/jobs/168868-field-technical-lead-data-center-deployments-3",
+      "date": "2026-12-14"
+    },
+    {
+      "title": "Director, Enterprise Sales (Public Sector)",
+      "company": "Datadog",
+      "location": "UK",
       "category": "Sales",
       "type": [
         "Full-Time"
       ],
       "salary": "",
-      "url": "https://jobicy.com/jobs/168773-enterprise-account-executive-dach-10",
-      "date": "2026-12-13"
+      "url": "https://jobicy.com/jobs/168867-director-enterprise-sales-public-sector",
+      "date": "2026-12-14"
     },
     {
-      "title": "Presales Engineer (French speaker)",
-      "company": "Twilio",
-      "location": "Ireland,  Spain,  UK",
+      "title": "Manager of Implementations, High Touch - EMEA",
+      "company": "Ashby",
+      "location": "Europe",
+      "category": "Project & Program Management",
+      "type": [
+        "Full-Time"
+      ],
+      "salary": "",
+      "url": "https://jobicy.com/jobs/168866-manager-of-implementations-high-touch-emea-2",
+      "date": "2026-12-14"
+    },
+    {
+      "title": "Detection & Response Engineer",
+      "company": "Nebius",
+      "location": "Europe",
+      "category": "Cybersecurity",
+      "type": [
+        "Full-Time"
+      ],
+      "salary": "",
+      "url": "https://jobicy.com/jobs/168865-detection-response-engineer-3",
+      "date": "2026-12-14"
+    },
+    {
+      "title": "Director, Enterprise Sales (Italy)",
+      "company": "Datadog",
+      "location": "Italy",
       "category": "Sales",
       "type": [
         "Full-Time"
       ],
       "salary": "",
-      "url": "https://jobicy.com/jobs/168770-presales-engineer-french-speaker",
-      "date": "2026-12-13"
+      "url": "https://jobicy.com/jobs/168863-director-enterprise-sales-italy",
+      "date": "2026-12-14"
     },
     {
-      "title": "Enterprise Sales Engineer - DACH",
-      "company": "Chainguard",
+      "title": "Community Manager",
+      "company": "OKX",
+      "location": "Netherlands",
+      "category": "Marketing & Sales",
+      "type": [
+        "Full-Time"
+      ],
+      "salary": "",
+      "url": "https://jobicy.com/jobs/168861-community-manager-2",
+      "date": "2026-12-14"
+    },
+    {
+      "title": "Data Center - Supply Chain Manager (EMEA)",
+      "company": "Nebius",
+      "location": "Europe",
+      "category": "Product & Operations",
+      "type": [
+        "Full-Time"
+      ],
+      "salary": "",
+      "url": "https://jobicy.com/jobs/168860-data-center-supply-chain-manager-emea-3",
+      "date": "2026-12-14"
+    },
+    {
+      "title": "Director, Enterprise Sales (Germany)",
+      "company": "Datadog",
       "location": "Germany",
       "category": "Sales",
       "type": [
         "Full-Time"
       ],
       "salary": "",
-      "url": "https://jobicy.com/jobs/168768-enterprise-sales-engineer-dach-2",
-      "date": "2026-12-13"
+      "url": "https://jobicy.com/jobs/168858-director-enterprise-sales-germany",
+      "date": "2026-12-14"
     },
     {
-      "title": "Presales Engineer",
-      "company": "Twilio",
+      "title": "Marketing Demand Generation Manager, Europe",
+      "company": "Loadsmart",
+      "location": "Poland,  UK",
+      "category": "Marketing & Sales",
+      "type": [
+        "Contract"
+      ],
+      "salary": "",
+      "url": "https://jobicy.com/jobs/168857-marketing-demand-generation-manager-europe",
+      "date": "2026-12-14"
+    },
+    {
+      "title": "Head of Risk",
+      "company": "Keyrock",
+      "location": "Belgium,  France,  Germany,  Netherlands,  Poland,  Portugal,  Spain,  Switzerland,  UK",
+      "category": "Finance & Accounting",
+      "type": [
+        "Full-Time"
+      ],
+      "salary": "",
+      "url": "https://jobicy.com/jobs/162076-head-of-risk",
+      "date": "2026-12-14"
+    },
+    {
+      "title": "Compliance Officer / MLRO Switzerland & Liechtenstein",
+      "company": "Keyrock",
+      "location": "Switzerland",
+      "category": "Legal & Compliance",
+      "type": [
+        "Full-Time"
+      ],
+      "salary": "",
+      "url": "https://jobicy.com/jobs/162071-compliance-officer-mlro-switzerland-liechtenstein",
+      "date": "2026-12-14"
+    },
+    {
+      "title": "Frontend Software Engineer",
+      "company": "Wayflyer",
+      "location": "Europe",
+      "category": "Software Engineering",
+      "type": [
+        "Full-Time"
+      ],
+      "salary": "",
+      "url": "https://jobicy.com/jobs/161933-frontend-software-engineer",
+      "date": "2026-12-14"
+    },
+    {
+      "title": "Full Stack Software Engineer",
+      "company": "Wayflyer",
+      "location": "Europe",
+      "category": "Software Engineering",
+      "type": [
+        "Full-Time"
+      ],
+      "salary": "",
+      "url": "https://jobicy.com/jobs/161930-full-stack-software-engineer-3",
+      "date": "2026-12-14"
+    },
+    {
+      "title": "Mid-Market Account Executive, UK & Ireland",
+      "company": "Customer.io",
       "location": "Ireland,  UK",
       "category": "Sales",
       "type": [
         "Full-Time"
       ],
       "salary": "",
-      "url": "https://jobicy.com/jobs/168765-presales-engineer-4",
-      "date": "2026-12-13"
-    },
-    {
-      "title": "Commercial Account Executive - UKI",
-      "company": "Chainguard",
-      "location": "UK",
-      "category": "Sales",
-      "type": [
-        "Full-Time"
-      ],
-      "salary": "",
-      "url": "https://jobicy.com/jobs/168763-commercial-account-executive-uki-2",
-      "date": "2026-12-13"
-    },
-    {
-      "title": "Lead Recruiter",
-      "company": "Solidgate",
-      "location": "Poland,  Ukraine",
-      "category": "HR & Recruiting",
-      "type": [
-        "Full-Time"
-      ],
-      "salary": "",
-      "url": "https://jobicy.com/jobs/168751-lead-recruiter",
-      "date": "2026-12-13"
-    },
-    {
-      "title": "Staff Software Engineer, Tools & Systems",
-      "company": "Mozilla",
-      "location": "UK",
-      "category": "Software Engineering",
-      "type": [
-        "Full-Time"
-      ],
-      "salary": "",
-      "url": "https://jobicy.com/jobs/168750-staff-software-engineer-tools-systems-2",
-      "date": "2026-12-13"
-    },
-    {
-      "title": "Financial Reporting Specialist",
-      "company": "Solidgate",
-      "location": "Poland,  Ukraine",
-      "category": "Finance & Accounting",
-      "type": [
-        "Full-Time"
-      ],
-      "salary": "",
-      "url": "https://jobicy.com/jobs/168747-financial-reporting-specialist",
-      "date": "2026-12-13"
-    },
-    {
-      "title": "Staff Product Manager \u2013 Firefox Enterprise",
-      "company": "Mozilla",
-      "location": "France",
-      "category": "Product & Operations",
-      "type": [
-        "Full-Time"
-      ],
-      "salary": "",
-      "url": "https://jobicy.com/jobs/168746-staff-product-manager-firefox-enterprise-2",
-      "date": "2026-12-13"
-    },
-    {
-      "title": "Field Account Executive",
-      "company": "Lightspeed Commerce",
-      "location": "France",
-      "category": "Sales",
-      "type": [
-        "Full-Time"
-      ],
-      "salary": "",
-      "url": "https://jobicy.com/jobs/168744-field-account-executive",
-      "date": "2026-12-13"
-    },
-    {
-      "title": "Head of Security Engineering",
-      "company": "Solidgate",
-      "location": "Europe",
-      "category": "Cybersecurity",
-      "type": [
-        "Full-Time"
-      ],
-      "salary": "",
-      "url": "https://jobicy.com/jobs/168742-head-of-security-engineering-2",
-      "date": "2026-12-13"
-    },
-    {
-      "title": "Staff Compensation Analyst",
-      "company": "Mozilla",
-      "location": "UK",
-      "category": "HR & Recruiting",
-      "type": [
-        "Full-Time"
-      ],
-      "salary": "",
-      "url": "https://jobicy.com/jobs/168741-staff-compensation-analyst",
-      "date": "2026-12-13"
-    },
-    {
-      "title": "Global Recruiter",
-      "company": "Solidgate",
-      "location": "Europe",
-      "category": "HR & Recruiting",
-      "type": [
-        "Full-Time"
-      ],
-      "salary": "",
-      "url": "https://jobicy.com/jobs/168738-global-recruiter-2",
-      "date": "2026-12-13"
-    },
-    {
-      "title": "Senior Infrastructure Engineer",
-      "company": "Mozilla",
-      "location": "Germany",
-      "category": "DevOps & Infrastructure",
-      "type": [
-        "Full-Time"
-      ],
-      "salary": "",
-      "url": "https://jobicy.com/jobs/168737-senior-infrastructure-engineer",
-      "date": "2026-12-13"
-    },
-    {
-      "title": "Middle/Senior Recruiter",
-      "company": "Solidgate",
-      "location": "Europe",
-      "category": "HR & Recruiting",
-      "type": [
-        "Full-Time"
-      ],
-      "salary": "",
-      "url": "https://jobicy.com/jobs/168734-middle-senior-recruiter",
-      "date": "2026-12-13"
-    },
-    {
-      "title": "Principal Security Architect",
-      "company": "Mozilla",
-      "location": "UK",
-      "category": "Cybersecurity",
-      "type": [
-        "Full-Time"
-      ],
-      "salary": "",
-      "url": "https://jobicy.com/jobs/168733-principal-security-architect",
-      "date": "2026-12-13"
-    },
-    {
-      "title": "Junior Business Operations Manager",
-      "company": "Solidgate",
-      "location": "Ukraine",
-      "category": "Product & Operations",
-      "type": [
-        "Full-Time"
-      ],
-      "salary": "",
-      "url": "https://jobicy.com/jobs/168730-junior-business-operations-manager",
-      "date": "2026-12-13"
-    },
-    {
-      "title": "Firefox Enterprise Partnership Lead (DACH)",
-      "company": "Mozilla",
-      "location": "Germany",
-      "category": "Business Development",
-      "type": [
-        "Full-Time"
-      ],
-      "salary": "",
-      "url": "https://jobicy.com/jobs/168729-firefox-enterprise-partnership-lead-dach-2",
-      "date": "2026-12-13"
-    },
-    {
-      "title": "Senior Channel Manager - Spain",
-      "company": "Lightspeed Commerce",
-      "location": "Spain",
-      "category": "Business Development",
-      "type": [
-        "Full-Time"
-      ],
-      "salary": "",
-      "url": "https://jobicy.com/jobs/168727-senior-channel-manager-spain",
-      "date": "2026-12-13"
-    },
-    {
-      "title": "Account Executive - International (French Speaking)",
-      "company": "Varicent",
-      "location": "UK",
-      "category": "Sales",
-      "type": [
-        "Full-Time"
-      ],
-      "salary": "",
-      "url": "https://jobicy.com/jobs/168726-account-executive-international-french-speaking",
-      "date": "2026-12-13"
-    },
-    {
-      "title": "Brand Designer",
-      "company": "Solidgate",
-      "location": "Poland,  Ukraine",
-      "category": "Creative & Design",
-      "type": [
-        "Full-Time"
-      ],
-      "salary": "",
-      "url": "https://jobicy.com/jobs/168722-brand-designer-2",
-      "date": "2026-12-13"
-    },
-    {
-      "title": "Contract Staff Software Engineer-Bug Burndown, Firefox",
-      "company": "Mozilla",
-      "location": "UK",
-      "category": "Software Engineering",
-      "type": [
-        "Contract"
-      ],
-      "salary": "",
-      "url": "https://jobicy.com/jobs/168720-contract-staff-software-engineer-bug-burndown-firefox",
-      "date": "2026-12-13"
-    },
-    {
-      "title": "Dutch speaking Support Specialist",
-      "company": "Lightspeed Commerce",
-      "location": "Belgium,  Germany,  Netherlands,  UK",
-      "category": "Technical Support",
-      "type": [
-        "Full-Time"
-      ],
-      "salary": "",
-      "url": "https://jobicy.com/jobs/168717-dutch-speaking-support-specialist-3",
-      "date": "2026-12-13"
-    },
-    {
-      "title": "Account Executive - International",
-      "company": "Varicent",
-      "location": "UK",
-      "category": "Sales",
-      "type": [
-        "Full-Time"
-      ],
-      "salary": "",
-      "url": "https://jobicy.com/jobs/168715-account-executive-international",
-      "date": "2026-12-13"
-    },
-    {
-      "title": "Applied Researcher - Ecosystem & Product",
-      "company": "Prime Intellect",
-      "location": "UK,  USA",
-      "category": "Software Engineering",
-      "type": [
-        "Full-Time"
-      ],
-      "salary": "",
-      "url": "https://jobicy.com/jobs/168711-applied-researcher-ecosystem-product",
-      "date": "2026-12-13"
-    },
-    {
-      "title": "Regional BDR Team Manager",
-      "company": "Canonical",
-      "location": "Anywhere",
-      "category": "Business Development",
-      "type": [
-        "Full-Time"
-      ],
-      "salary": "",
-      "url": "https://jobicy.com/jobs/161694-regional-bdr-team-manager",
-      "date": "2026-12-13"
-    },
-    {
-      "title": "FinOps Data Engineer",
-      "company": "Supabase",
-      "location": "Anywhere",
-      "category": "Data Science & Analytics",
-      "type": [
-        "Full-Time"
-      ],
-      "salary": "",
-      "url": "https://jobicy.com/jobs/161693-finops-data-engineer",
-      "date": "2026-12-13"
-    },
-    {
-      "title": "Partner Sales Manager - IHV Alliances",
-      "company": "Canonical",
-      "location": "Anywhere",
-      "category": "Sales",
-      "type": [
-        "Full-Time"
-      ],
-      "salary": "",
-      "url": "https://jobicy.com/jobs/161692-partner-sales-manager-ihv-alliances",
-      "date": "2026-12-13"
-    },
-    {
-      "title": "Product Manager - Auth",
-      "company": "Supabase",
-      "location": "Anywhere",
-      "category": "Product & Operations",
-      "type": [
-        "Full-Time"
-      ],
-      "salary": "",
-      "url": "https://jobicy.com/jobs/161691-product-manager-auth",
-      "date": "2026-12-13"
-    },
-    {
-      "title": "Partner Sales Director - IHV Alliances",
-      "company": "Canonical",
-      "location": "Anywhere",
-      "category": "Business Development",
-      "type": [
-        "Full-Time"
-      ],
-      "salary": "",
-      "url": "https://jobicy.com/jobs/161689-partner-sales-director-ihv-alliances",
-      "date": "2026-12-13"
+      "url": "https://jobicy.com/jobs/161928-mid-market-account-executive-uk-ireland",
+      "date": "2026-12-14"
     }
   ]
 }
