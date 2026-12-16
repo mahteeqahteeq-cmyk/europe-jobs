@@ -1,221 +1,29 @@
 {
-  "lastUpdated": "2026-12-15T19:53:21.145982Z",
+  "lastUpdated": "2026-12-16T11:57:33.932030Z",
   "jobs": [
     {
-      "title": "Senior PR Manager, Europe (m/w/d)",
-      "company": "Wellhub",
-      "location": "Germany",
-      "category": "Marketing & Sales",
-      "type": [
-        "Part-Time"
-      ],
-      "salary": "",
-      "url": "https://jobicy.com/jobs/169235-senior-pr-manager-europe-m-w-d",
-      "date": "2026-12-15"
-    },
-    {
-      "title": "Senior PR Manager, Europe",
-      "company": "Wellhub",
-      "location": "UK",
-      "category": "Marketing & Sales",
-      "type": [
-        "Part-Time"
-      ],
-      "salary": "",
-      "url": "https://jobicy.com/jobs/169233-senior-pr-manager-europe",
-      "date": "2026-12-15"
-    },
-    {
-      "title": "Senior Engineering Manager \u2013 Payments (100% Remote within Spain)",
-      "company": "Docplanner",
-      "location": "Spain",
+      "title": "Developer Advocate",
+      "company": "Elevenlabs",
+      "location": "Europe,  USA",
       "category": "Software Engineering",
       "type": [
         "Full-Time"
       ],
       "salary": "",
-      "url": "https://jobicy.com/jobs/169232-senior-engineering-manager-payments-100-remote-within-spain",
-      "date": "2026-12-15"
+      "url": "https://jobicy.com/jobs/164670-developer-advocate-3",
+      "date": "2026-12-16"
     },
     {
-      "title": "Site Reliability Engineer (f/m/d)",
-      "company": "ecosio",
-      "location": "Austria,  Croatia,  Germany,  Hungary,  Italy,  Poland,  UK",
-      "category": "DevOps & Infrastructure",
-      "type": [
-        "Full-Time"
-      ],
-      "salary": "",
-      "url": "https://jobicy.com/jobs/169231-site-reliability-engineer-f-m-d-2",
-      "date": "2026-12-15"
-    },
-    {
-      "title": "Senior Engineering Manager \u2013 Payments (100% Remote within Poland)",
-      "company": "Docplanner",
-      "location": "Poland",
-      "category": "Software Engineering",
-      "type": [
-        "Full-Time"
-      ],
-      "salary": "",
-      "url": "https://jobicy.com/jobs/169226-senior-engineering-manager-payments-100-remote-within-poland",
-      "date": "2026-12-15"
-    },
-    {
-      "title": "Project Consultant (f/m/d)",
-      "company": "ecosio",
-      "location": "Austria,  Croatia,  France,  Germany,  Hungary,  Italy,  Poland,  Portugal,  Spain,  UK",
-      "category": "Project & Program Management",
-      "type": [
-        "Full-Time"
-      ],
-      "salary": "",
-      "url": "https://jobicy.com/jobs/169225-project-consultant-f-m-d-2",
-      "date": "2026-12-15"
-    },
-    {
-      "title": "Legal Counsel- (German-Speaking)",
-      "company": "Wellhub",
-      "location": "Italy",
+      "title": "Compliance Engineer Intern",
+      "company": "CertiK",
+      "location": "APAC,  Europe",
       "category": "Legal & Compliance",
       "type": [
-        "Part-Time"
+        "Internship"
       ],
       "salary": "",
-      "url": "https://jobicy.com/jobs/169224-legal-counsel-german-speaking-2",
-      "date": "2026-12-15"
-    },
-    {
-      "title": "Director Partnerships, Europe",
-      "company": "Cloudbeds",
-      "location": "Austria,  Germany,  Netherlands,  Switzerland,  UK",
-      "category": "Business Development",
-      "type": [
-        "Full-Time"
-      ],
-      "salary": "",
-      "url": "https://jobicy.com/jobs/169219-director-partnerships-europe",
-      "date": "2026-12-15"
-    },
-    {
-      "title": "Pre-sales Technical EDI Solutions Engineer (f/m/d) - with German or Spanish",
-      "company": "ecosio",
-      "location": "Austria,  Croatia,  France,  Germany,  Hungary,  Italy,  Portugal,  Spain,  UK",
-      "category": "Sales",
-      "type": [
-        "Full-Time"
-      ],
-      "salary": "",
-      "url": "https://jobicy.com/jobs/169218-pre-sales-technical-edi-solutions-engineer-f-m-d-with-german-or-spanish",
-      "date": "2026-12-15"
-    },
-    {
-      "title": "Associate General Counsel, B2B Enterprise",
-      "company": "Higgsfield",
-      "location": "UK",
-      "category": "Legal & Compliance",
-      "type": [
-        "Full-Time"
-      ],
-      "salary": "",
-      "url": "https://jobicy.com/jobs/169217-associate-general-counsel-b2b-enterprise",
-      "date": "2026-12-15"
-    },
-    {
-      "title": "Legal Counsel (German-Speaking)",
-      "company": "Wellhub",
-      "location": "Spain",
-      "category": "Legal & Compliance",
-      "type": [
-        "Part-Time"
-      ],
-      "salary": "",
-      "url": "https://jobicy.com/jobs/169216-legal-counsel-german-speaking",
-      "date": "2026-12-15"
-    },
-    {
-      "title": "Salesforce Administrator",
-      "company": "Dataiku",
-      "location": "France",
-      "category": "Product & Operations",
-      "type": [
-        "Full-Time"
-      ],
-      "salary": "",
-      "url": "https://jobicy.com/jobs/169211-salesforce-administrator-2",
-      "date": "2026-12-15"
-    },
-    {
-      "title": "Enterprise Account Executive, EU",
-      "company": "Workera AI",
-      "location": "UK",
-      "category": "Sales",
-      "type": [
-        "Full-Time"
-      ],
-      "salary": "",
-      "url": "https://jobicy.com/jobs/169207-enterprise-account-executive-eu-3",
-      "date": "2026-12-15"
-    },
-    {
-      "title": "Lead Energy Market Analyst",
-      "company": "Energy Exemplar",
-      "location": "Germany,  UK",
-      "category": "Data Science & Analytics",
-      "type": [
-        "Full-Time"
-      ],
-      "salary": "",
-      "url": "https://jobicy.com/jobs/169206-lead-energy-market-analyst",
-      "date": "2026-12-15"
-    },
-    {
-      "title": "Account Director, Large Enterprise",
-      "company": "OpenAI",
-      "location": "Spain",
-      "category": "Sales",
-      "type": [
-        "Full-Time"
-      ],
-      "salary": "",
-      "url": "https://jobicy.com/jobs/169205-account-director-large-enterprise",
-      "date": "2026-12-15"
-    },
-    {
-      "title": "Junior Sales Representative - German Speaker (f/m/d)",
-      "company": "ecosio",
-      "location": "Austria,  Croatia,  Germany,  Hungary,  Italy,  Portugal,  Spain,  UK",
-      "category": "Sales",
-      "type": [
-        "Full-Time"
-      ],
-      "salary": "",
-      "url": "https://jobicy.com/jobs/169204-junior-sales-representative-german-speaker-f-m-d",
-      "date": "2026-12-15"
-    },
-    {
-      "title": "Senior Fullstack Data Analyst (Commercial Analytics)",
-      "company": "Pleo",
-      "location": "Denmark,  Portugal,  Spain,  UK",
-      "category": "Data Science & Analytics",
-      "type": [
-        "Full-Time"
-      ],
-      "salary": "",
-      "url": "https://jobicy.com/jobs/169202-senior-fullstack-data-analyst-commercial-analytics-2",
-      "date": "2026-12-15"
-    },
-    {
-      "title": "Acquisition Account Executive",
-      "company": "Skillsoft",
-      "location": "UK",
-      "category": "Sales",
-      "type": [
-        "Full-Time"
-      ],
-      "salary": "",
-      "url": "https://jobicy.com/jobs/169201-acquisition-account-executive-3",
-      "date": "2026-12-15"
+      "url": "https://jobicy.com/jobs/153136-compliance-engineer-intern",
+      "date": "2026-12-16"
     },
     {
       "title": "Senior Solutions Engineer EMEA, GraphAware",
@@ -226,140 +34,332 @@
         "Full-Time"
       ],
       "salary": "",
-      "url": "https://jobicy.com/jobs/169200-senior-solutions-engineer-emea-graphaware-2",
-      "date": "2026-12-15"
+      "url": "https://jobicy.com/jobs/168363-senior-solutions-engineer-emea-graphaware",
+      "date": "2026-12-16"
     },
     {
-      "title": "Customer Success Account Manager, Mid-Market",
-      "company": "Samsara",
-      "location": "France",
-      "category": "Customer Support & Success",
-      "type": [
-        "Full-Time"
-      ],
-      "salary": "",
-      "url": "https://jobicy.com/jobs/169130-customer-success-account-manager-mid-market-2",
-      "date": "2026-12-15"
-    },
-    {
-      "title": "Customer Success Account Manager, Digital - German",
-      "company": "Samsara",
-      "location": "UK",
-      "category": "Sales",
-      "type": [
-        "Full-Time"
-      ],
-      "salary": "",
-      "url": "https://jobicy.com/jobs/169129-customer-success-account-manager-digital-german-2",
-      "date": "2026-12-15"
-    },
-    {
-      "title": "Azure Data Architect - freelance",
-      "company": "Lingaro",
-      "location": "Poland",
-      "category": "Data Science & Analytics",
-      "type": [
-        "Contract"
-      ],
-      "salary": "",
-      "url": "https://jobicy.com/jobs/169128-azure-data-architect-freelance",
-      "date": "2026-12-15"
-    },
-    {
-      "title": "Senior Technical Director",
-      "company": "Nearform",
-      "location": "Ireland",
-      "category": "Product & Operations",
-      "type": [
-        "Full-Time"
-      ],
-      "salary": "",
-      "url": "https://jobicy.com/jobs/169127-senior-technical-director",
-      "date": "2026-12-15"
-    },
-    {
-      "title": "Manager, Channel Sales - United Kingdom",
-      "company": "JumpCloud",
+      "title": "Commercial Account Executive - UKI",
+      "company": "Chainguard",
       "location": "Ireland,  UK",
       "category": "Sales",
       "type": [
         "Full-Time"
       ],
       "salary": "",
-      "url": "https://jobicy.com/jobs/169126-manager-channel-sales-united-kingdom",
-      "date": "2026-12-15"
+      "url": "https://jobicy.com/jobs/168763-commercial-account-executive-uki-2",
+      "date": "2026-12-16"
     },
     {
-      "title": "Sr Clinical Operations Lead ( EU)",
-      "company": "Alimentiv",
-      "location": "Bulgaria,  Hungary,  Poland,  Portugal,  Romania",
-      "category": "Healthcare & Medical",
+      "title": "Staff Developer Advocate, Enterprise - EMEA",
+      "company": "Temporal Technologies",
+      "location": "Germany",
+      "category": "Software Engineering",
       "type": [
         "Full-Time"
       ],
       "salary": "",
-      "url": "https://jobicy.com/jobs/169125-sr-clinical-operations-lead-eu",
-      "date": "2026-12-15"
+      "url": "https://jobicy.com/jobs/162481-staff-developer-advocate-enterprise-emea",
+      "date": "2026-12-16"
     },
     {
-      "title": "Ontologist [gn] | Actian Ontology Lab",
-      "company": "Actian",
+      "title": "Senior Account Executive, New Logo",
+      "company": "Temporal Technologies",
+      "location": "Germany",
+      "category": "Sales",
+      "type": [
+        "Full-Time"
+      ],
+      "salary": "",
+      "url": "https://jobicy.com/jobs/162479-senior-account-executive-new-logo",
+      "date": "2026-12-16"
+    },
+    {
+      "title": "Senior Account Executive, New Logo (France)",
+      "company": "Temporal Technologies",
+      "location": "France,  UK",
+      "category": "Sales",
+      "type": [
+        "Full-Time"
+      ],
+      "salary": "",
+      "url": "https://jobicy.com/jobs/162477-senior-account-executive-new-logo-france",
+      "date": "2026-12-16"
+    },
+    {
+      "title": "Business Development Representative, EMEA",
+      "company": "Temporal Technologies",
+      "location": "UK",
+      "category": "Business Development",
+      "type": [
+        "Full-Time"
+      ],
+      "salary": "",
+      "url": "https://jobicy.com/jobs/162485-business-development-representative-emea-2",
+      "date": "2026-12-16"
+    },
+    {
+      "title": "Commercial Account Executive",
+      "company": "Zscaler",
+      "location": "Norway",
+      "category": "Sales",
+      "type": [
+        "Full-Time"
+      ],
+      "salary": "",
+      "url": "https://jobicy.com/jobs/162480-commercial-account-executive-9",
+      "date": "2026-12-16"
+    },
+    {
+      "title": "Account Executive, Enterprise",
+      "company": "Zscaler",
+      "location": "Austria",
+      "category": "Sales",
+      "type": [
+        "Full-Time"
+      ],
+      "salary": "",
+      "url": "https://jobicy.com/jobs/162478-account-executive-enterprise-5",
+      "date": "2026-12-16"
+    },
+    {
+      "title": "Senior Sales Engineer, Nordics",
+      "company": "Horizon3.ai",
+      "location": "Sweden",
+      "category": "Sales",
+      "type": [
+        "Full-Time"
+      ],
+      "salary": "",
+      "url": "https://jobicy.com/jobs/162441-senior-sales-engineer-nordics",
+      "date": "2026-12-16"
+    },
+    {
+      "title": "Strategic Account Executive (Spain)",
+      "company": "Ping Identity",
+      "location": "Spain",
+      "category": "Sales",
+      "type": [
+        "Full-Time"
+      ],
+      "salary": "",
+      "url": "https://jobicy.com/jobs/162408-strategic-account-executive-spain-2",
+      "date": "2026-12-16"
+    },
+    {
+      "title": "Customer Success Architect, France",
+      "company": "GitLab",
+      "location": "France",
+      "category": "Customer Support & Success",
+      "type": [
+        "Full-Time"
+      ],
+      "salary": "",
+      "url": "https://jobicy.com/jobs/162407-customer-success-architect-france",
+      "date": "2026-12-16"
+    },
+    {
+      "title": "Senior Marketing Manager",
+      "company": "Enode",
       "location": "Europe",
+      "category": "Marketing & Sales",
+      "type": [
+        "Full-Time"
+      ],
+      "salary": "",
+      "url": "https://jobicy.com/jobs/162416-senior-marketing-manager-2",
+      "date": "2026-12-16"
+    },
+    {
+      "title": "Staff Data Scientist, Pricing",
+      "company": "Airalo",
+      "location": "Austria,  Bulgaria,  Czechia,  Denmark,  Estonia,  Finland,  France,  Germany,  Greece,  Hungary,  Italy,  Lithuania,  Norway,  Poland,  Portugal,  Romania,  Serbia,  Spain,  Sweden,  UK",
       "category": "Data Science & Analytics",
       "type": [
         "Full-Time"
       ],
       "salary": "",
-      "url": "https://jobicy.com/jobs/169123-ontologist-gn-actian-ontology-lab",
-      "date": "2026-12-15"
+      "url": "https://jobicy.com/jobs/162414-staff-data-scientist-pricing",
+      "date": "2026-12-16"
     },
     {
-      "title": "Head of People",
-      "company": "Nearform",
+      "title": "Senior Director, Brand",
+      "company": "Airalo",
       "location": "UK",
-      "category": "HR & Recruiting",
+      "category": "Marketing & Sales",
       "type": [
         "Full-Time"
       ],
       "salary": "",
-      "url": "https://jobicy.com/jobs/169121-head-of-people",
-      "date": "2026-12-15"
+      "url": "https://jobicy.com/jobs/162413-senior-director-brand",
+      "date": "2026-12-16"
     },
     {
-      "title": "Affiliate Manager (Remote - Serbia)",
-      "company": "EverAI",
-      "location": "Serbia",
-      "category": "Business Development",
+      "title": "Senior Data Analyst, Marketing Measurement",
+      "company": "Airalo",
+      "location": "Germany,  Spain,  UK",
+      "category": "Data Science & Analytics",
       "type": [
         "Full-Time"
       ],
       "salary": "",
-      "url": "https://jobicy.com/jobs/169107-affiliate-manager-remote-serbia-2",
-      "date": "2026-12-15"
+      "url": "https://jobicy.com/jobs/162412-senior-data-analyst-marketing-measurement",
+      "date": "2026-12-16"
     },
     {
-      "title": "Affiliate Manager (Remote - Poland)",
-      "company": "EverAI",
+      "title": "Senior Engagement Manager - Professional Services Sales, EMEA",
+      "company": "GitLab",
+      "location": "France,  Germany,  Ireland,  Spain,  UK",
+      "category": "Sales",
+      "type": [
+        "Full-Time"
+      ],
+      "salary": "",
+      "url": "https://jobicy.com/jobs/162411-senior-engagement-manager-professional-services-sales-emea",
+      "date": "2026-12-16"
+    },
+    {
+      "title": "Regional Sales Director, Central & Eastern Europe",
+      "company": "Keyfactor, Inc.",
+      "location": "Austria,  Czechia,  Poland",
+      "category": "Sales",
+      "type": [
+        "Full-Time"
+      ],
+      "salary": "",
+      "url": "https://jobicy.com/jobs/162341-regional-sales-director-central-eastern-europe",
+      "date": "2026-12-16"
+    },
+    {
+      "title": "Senior Product Designer - Remote Europe",
+      "company": "Reedsy",
+      "location": "Belgium,  France,  Germany,  Ireland,  Italy,  Netherlands,  Poland,  Portugal,  Spain,  UK",
+      "category": "Web, UI & UX Design",
+      "type": [
+        "Full-Time"
+      ],
+      "salary": "",
+      "url": "https://jobicy.com/jobs/162305-senior-product-designer-remote-europe",
+      "date": "2026-12-16"
+    },
+    {
+      "title": "Sr. Clinical Research Associate (Hungary)",
+      "company": "Alimentiv",
+      "location": "Hungary",
+      "category": "Healthcare & Medical",
+      "type": [
+        "Full-Time"
+      ],
+      "salary": "",
+      "url": "https://jobicy.com/jobs/162304-sr-clinical-research-associate-hungary",
+      "date": "2026-12-16"
+    },
+    {
+      "title": "Senior Security Platform Engineer - Secure Delivery",
+      "company": "Ashby",
+      "location": "Europe",
+      "category": "Cybersecurity",
+      "type": [
+        "Full-Time"
+      ],
+      "salary": "",
+      "url": "https://jobicy.com/jobs/162303-senior-security-platform-engineer-secure-delivery",
+      "date": "2026-12-16"
+    },
+    {
+      "title": "Account Executive",
+      "company": "SiteMinder",
+      "location": "Germany",
+      "category": "Sales",
+      "type": [
+        "Full-Time"
+      ],
+      "salary": "",
+      "url": "https://jobicy.com/jobs/162322-account-executive-36",
+      "date": "2026-12-16"
+    },
+    {
+      "title": "Social Media Manager",
+      "company": "Reedsy",
+      "location": "Canada,  UK,  USA",
+      "category": "Marketing & Sales",
+      "type": [
+        "Full-Time"
+      ],
+      "salary": "",
+      "url": "https://jobicy.com/jobs/162308-social-media-manager-3",
+      "date": "2026-12-16"
+    },
+    {
+      "title": "Technical Account Manager (EMEA)",
+      "company": "Socket",
+      "location": "Denmark,  UK",
+      "category": "Customer Support & Success",
+      "type": [
+        "Full-Time"
+      ],
+      "salary": "",
+      "url": "https://jobicy.com/jobs/162292-technical-account-manager-emea",
+      "date": "2026-12-16"
+    },
+    {
+      "title": "Growth Marketing Intern (Discovery)",
+      "company": "Reedsy",
+      "location": "Canada,  France,  Netherlands,  Portugal,  Spain,  UK,  USA",
+      "category": "Marketing & Sales",
+      "type": [
+        "Internship"
+      ],
+      "salary": "",
+      "url": "https://jobicy.com/jobs/162288-growth-marketing-intern-discovery",
+      "date": "2026-12-16"
+    },
+    {
+      "title": "Manager, Monitoring & Site Management (CRA Team)",
+      "company": "Alimentiv",
+      "location": "Germany,  Hungary,  Ireland,  Poland,  Romania,  UK",
+      "category": "Healthcare & Medical",
+      "type": [
+        "Full-Time"
+      ],
+      "salary": "",
+      "url": "https://jobicy.com/jobs/162286-manager-monitoring-site-management-cra-team",
+      "date": "2026-12-16"
+    },
+    {
+      "title": "Senior Copywriter",
+      "company": "Reedsy",
+      "location": "Canada,  UK,  USA",
+      "category": "Content & Editorial",
+      "type": [
+        "Full-Time"
+      ],
+      "salary": "",
+      "url": "https://jobicy.com/jobs/162301-senior-copywriter-2",
+      "date": "2026-12-16"
+    },
+    {
+      "title": "Site Contract Specialist",
+      "company": "Alimentiv",
       "location": "Poland",
-      "category": "Business Development",
+      "category": "Legal & Compliance",
       "type": [
         "Full-Time"
       ],
       "salary": "",
-      "url": "https://jobicy.com/jobs/169106-affiliate-manager-remote-poland-2",
-      "date": "2026-12-15"
+      "url": "https://jobicy.com/jobs/162300-site-contract-specialist",
+      "date": "2026-12-16"
     },
     {
-      "title": "Affiliate Manager (Remote - Greece)",
-      "company": "EverAI",
-      "location": "Greece",
-      "category": "Business Development",
+      "title": "Senior DevSecOps Engineer",
+      "company": "Ashby",
+      "location": "Europe",
+      "category": "Cybersecurity",
       "type": [
-        "Contract"
+        "Full-Time"
       ],
       "salary": "",
-      "url": "https://jobicy.com/jobs/169105-affiliate-manager-remote-greece-2",
-      "date": "2026-12-15"
+      "url": "https://jobicy.com/jobs/162299-senior-devsecops-engineer",
+      "date": "2026-12-16"
     }
   ]
 }
