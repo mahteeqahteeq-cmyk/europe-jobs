@@ -1,188 +1,344 @@
 {
-  "lastUpdated": "2026-12-24T06:52:20.570058Z",
+  "lastUpdated": "2026-12-25T07:09:25.981446Z",
   "jobs": [
     {
-      "title": "Full Stack Developer - Java & React (f/m/d)",
-      "company": "ecosio",
-      "location": "Austria,  Croatia,  Germany,  Hungary,  Italy,  Portugal,  Spain,  UK",
-      "category": "Software Engineering",
+      "title": "Growth Manager (Contract)",
+      "company": "Reddit",
+      "location": "UK,  USA",
+      "category": "Product & Operations",
       "type": [
-        "Full-Time"
+        "Contract"
       ],
       "salary": "",
-      "url": "https://jobicy.com/jobs/170993-full-stack-developer-java-react-f-m-d-5",
-      "date": "2026-12-24"
+      "url": "https://jobicy.com/jobs/171372-growth-manager-contract",
+      "date": "2026-12-25"
     },
     {
-      "title": "Solutions Engineer",
-      "company": "Amplemarket",
-      "location": "Europe,  USA",
+      "title": "Large Enterprise Sales Director, France",
+      "company": "Semperis",
+      "location": "France",
       "category": "Sales",
       "type": [
         "Full-Time"
       ],
       "salary": "",
-      "url": "https://jobicy.com/jobs/170985-solutions-engineer-8",
-      "date": "2026-12-23"
+      "url": "https://jobicy.com/jobs/171365-large-enterprise-sales-director-france-2",
+      "date": "2026-12-25"
     },
     {
-      "title": "Inside Sales Representative - Nordics",
-      "company": "OpenSpace",
+      "title": "Support Engineer - EMEA - FTC",
+      "company": "Kinsta",
+      "location": "Czechia",
+      "category": "Technical Support",
+      "type": [
+        "Contract"
+      ],
+      "salary": "",
+      "url": "https://jobicy.com/jobs/171364-support-engineer-emea-ftc",
+      "date": "2026-12-25"
+    },
+    {
+      "title": "Talent Acquisition Partner",
+      "company": "Keyfactor, Inc.",
+      "location": "UK",
+      "category": "HR & Recruiting",
+      "type": [
+        "Full-Time"
+      ],
+      "salary": "",
+      "url": "https://jobicy.com/jobs/171361-talent-acquisition-partner-3",
+      "date": "2026-12-25"
+    },
+    {
+      "title": "Enterprise Sales Director, Germany",
+      "company": "Semperis",
+      "location": "Germany",
+      "category": "Sales",
+      "type": [
+        "Full-Time"
+      ],
+      "salary": "",
+      "url": "https://jobicy.com/jobs/171360-enterprise-sales-director-germany-2",
+      "date": "2026-12-25"
+    },
+    {
+      "title": "Paid Media Specialist",
+      "company": "Kinsta",
+      "location": "UK",
+      "category": "Marketing & Sales",
+      "type": [
+        "Full-Time"
+      ],
+      "salary": "",
+      "url": "https://jobicy.com/jobs/171359-paid-media-specialist-2",
+      "date": "2026-12-25"
+    },
+    {
+      "title": "Account Executive - Outbound Partnership Integrations",
+      "company": "saas.group",
+      "location": "EMEA",
+      "category": "Sales",
+      "type": [
+        "Contract"
+      ],
+      "salary": "",
+      "url": "https://jobicy.com/jobs/171352-account-executive-outbound-partnership-integrations",
+      "date": "2026-12-25"
+    },
+    {
+      "title": "Pre-Sales Engineer (Baltic States)",
+      "company": "Ajax Systems",
+      "location": "Estonia,  Latvia,  Lithuania",
+      "category": "Sales",
+      "type": [
+        "Full-Time"
+      ],
+      "salary": "",
+      "url": "https://jobicy.com/jobs/171343-pre-sales-engineer-baltic-states-2",
+      "date": "2026-12-25"
+    },
+    {
+      "title": "Strategic Account Manager - UK",
+      "company": "SeatGeek",
       "location": "UK",
       "category": "Sales",
       "type": [
         "Full-Time"
       ],
       "salary": "",
-      "url": "https://jobicy.com/jobs/170937-inside-sales-representative-nordics",
-      "date": "2026-12-23"
+      "url": "https://jobicy.com/jobs/171341-strategic-account-manager-uk-2",
+      "date": "2026-12-25"
     },
     {
-      "title": "Associate Publisher Support Manager (EMEA or LATAM only)",
-      "company": "Freestar",
-      "location": "EMEA,  LATAM",
+      "title": "VP, Sales",
+      "company": "Five9",
+      "location": "UK",
+      "category": "Sales",
+      "type": [
+        "Full-Time"
+      ],
+      "salary": "",
+      "url": "https://jobicy.com/jobs/171338-vp-sales-2",
+      "date": "2026-12-25"
+    },
+    {
+      "title": "Account Manager - UK",
+      "company": "SeatGeek",
+      "location": "UK",
+      "category": "Sales",
+      "type": [
+        "Full-Time"
+      ],
+      "salary": "",
+      "url": "https://jobicy.com/jobs/171337-account-manager-uk-2",
+      "date": "2026-12-25"
+    },
+    {
+      "title": "Senior Sales Development Representative -",
+      "company": "Vendavo",
+      "location": "UK",
+      "category": "Sales",
+      "type": [
+        "Full-Time"
+      ],
+      "salary": "",
+      "url": "https://jobicy.com/jobs/171335-senior-sales-development-representative-4",
+      "date": "2026-12-25"
+    },
+    {
+      "title": "Technical Onboarding Specialist (Night Shift)",
+      "company": "Nextiva",
+      "location": "Ukraine",
       "category": "Technical Support",
       "type": [
         "Full-Time"
       ],
       "salary": "",
-      "url": "https://jobicy.com/jobs/170935-associate-publisher-support-manager-emea-or-latam-only-2",
-      "date": "2026-12-23"
+      "url": "https://jobicy.com/jobs/171334-technical-onboarding-specialist-night-shift-3",
+      "date": "2026-12-25"
     },
     {
-      "title": "Meteorologist (Wed-Sun 6am-2pm GMT) Remote",
-      "company": "AlertMedia",
-      "location": "Ireland",
-      "category": "Product & Operations",
-      "type": [
-        "Full-Time"
-      ],
-      "salary": "",
-      "url": "https://jobicy.com/jobs/170923-meteorologist-wed-sun-6am-2pm-gmt-remote",
-      "date": "2026-12-23"
-    },
-    {
-      "title": "206840 - Data Architect-Snr",
-      "company": "Orion Innovation",
-      "location": "Anywhere",
-      "category": "Data Science & Analytics",
-      "type": [
-        "Contract"
-      ],
-      "salary": "",
-      "url": "https://jobicy.com/jobs/170902-206840-data-architect-snr",
-      "date": "2026-12-23"
-    },
-    {
-      "title": "Application Security Engineer (m/f/d)",
-      "company": "SoSafe",
-      "location": "Germany,  UK",
-      "category": "Cybersecurity",
-      "type": [
-        "Full-Time"
-      ],
-      "salary": "",
-      "url": "https://jobicy.com/jobs/170890-application-security-engineer-m-f-d",
-      "date": "2026-12-23"
-    },
-    {
-      "title": "Senior Detection & Response Engineer (SecOps) (100% Remote within Spain)",
-      "company": "Docplanner",
+      "title": "Marketing Manager, Spain",
+      "company": "Sierra",
       "location": "Spain",
-      "category": "Cybersecurity",
-      "type": [
-        "Full-Time"
-      ],
-      "salary": "",
-      "url": "https://jobicy.com/jobs/170878-senior-detection-response-engineer-secops-100-remote-within-spain",
-      "date": "2026-12-23"
-    },
-    {
-      "title": "Sr Account Manager, AMER",
-      "company": "Customer.io",
-      "location": "Ireland,  UK",
-      "category": "Sales",
-      "type": [
-        "Full-Time"
-      ],
-      "salary": "",
-      "url": "https://jobicy.com/jobs/170874-sr-account-manager-amer-2",
-      "date": "2026-12-23"
-    },
-    {
-      "title": "Regional Sales Manager - DACH",
-      "company": "ExtraHop",
-      "location": "Germany",
-      "category": "Sales",
-      "type": [
-        "Full-Time"
-      ],
-      "salary": "",
-      "url": "https://jobicy.com/jobs/170872-regional-sales-manager-dach",
-      "date": "2026-12-23"
-    },
-    {
-      "title": "Senior Detection & Response Engineer (SecOps) (100% Remote within Poland)",
-      "company": "Docplanner",
-      "location": "Poland",
-      "category": "Cybersecurity",
-      "type": [
-        "Full-Time"
-      ],
-      "salary": "",
-      "url": "https://jobicy.com/jobs/170868-senior-detection-response-engineer-secops-100-remote-within-poland",
-      "date": "2026-12-23"
-    },
-    {
-      "title": "Head of Marketing Compliance",
-      "company": "OKX",
-      "location": "EMEA",
-      "category": "Legal & Compliance",
-      "type": [
-        "Full-Time"
-      ],
-      "salary": "",
-      "url": "https://jobicy.com/jobs/170862-head-of-marketing-compliance-3",
-      "date": "2026-12-23"
-    },
-    {
-      "title": "Solutions Engineer",
-      "company": "Dune",
-      "location": "Europe,  USA",
-      "category": "Sales",
-      "type": [
-        "Full-Time"
-      ],
-      "salary": "",
-      "url": "https://jobicy.com/jobs/170850-solutions-engineer-7",
-      "date": "2026-12-23"
-    },
-    {
-      "title": "Majors Account Executive, DACH",
-      "company": "Vercel",
-      "location": "Germany",
-      "category": "Sales",
-      "type": [
-        "Full-Time"
-      ],
-      "salary": "",
-      "url": "https://jobicy.com/jobs/170838-majors-account-executive-dach",
-      "date": "2026-12-23"
-    },
-    {
-      "title": "Demand Gen Associate",
-      "company": "Dune",
-      "location": "Europe,  USA",
       "category": "Marketing & Sales",
       "type": [
         "Full-Time"
       ],
       "salary": "",
-      "url": "https://jobicy.com/jobs/170833-demand-gen-associate",
-      "date": "2026-12-23"
+      "url": "https://jobicy.com/jobs/171329-marketing-manager-spain",
+      "date": "2026-12-25"
     },
     {
-      "title": "Principal, Business Borrowing & Underwriting",
+      "title": "Product Manager, Procure-to-Pay",
+      "company": "Zone &#038; Co",
+      "location": "Spain",
+      "category": "Product & Operations",
+      "type": [
+        "Contract"
+      ],
+      "salary": "",
+      "url": "https://jobicy.com/jobs/171328-product-manager-procure-to-pay-2",
+      "date": "2026-12-25"
+    },
+    {
+      "title": "Senior Growth Engineer, Acquisitions",
+      "company": "Sanity",
+      "location": "Canada,  Ireland,  Norway,  UK,  USA",
+      "category": "Software Engineering",
+      "type": [
+        "Full-Time"
+      ],
+      "salary": "",
+      "url": "https://jobicy.com/jobs/171326-senior-growth-engineer-acquisitions",
+      "date": "2026-12-25"
+    },
+    {
+      "title": "Marketing Manager, Germany",
+      "company": "Sierra",
+      "location": "Germany",
+      "category": "Marketing & Sales",
+      "type": [
+        "Full-Time"
+      ],
+      "salary": "",
+      "url": "https://jobicy.com/jobs/171324-marketing-manager-germany",
+      "date": "2026-12-25"
+    },
+    {
+      "title": "Senior Solutions Analyst - Performance",
+      "company": "StackAdapt",
+      "location": "UK",
+      "category": "Data Science & Analytics",
+      "type": [
+        "Full-Time"
+      ],
+      "salary": "",
+      "url": "https://jobicy.com/jobs/171323-senior-solutions-analyst-performance",
+      "date": "2026-12-25"
+    },
+    {
+      "title": "Product Director",
+      "company": "Zone &#038; Co",
+      "location": "Czechia",
+      "category": "Product & Operations",
+      "type": [
+        "Contract"
+      ],
+      "salary": "",
+      "url": "https://jobicy.com/jobs/171322-product-director-2",
+      "date": "2026-12-25"
+    },
+    {
+      "title": "Director of Cloud Infrastructure",
+      "company": "Synthesia",
+      "location": "UK",
+      "category": "DevOps & Infrastructure",
+      "type": [
+        "Full-Time"
+      ],
+      "salary": "",
+      "url": "https://jobicy.com/jobs/171320-director-of-cloud-infrastructure-2",
+      "date": "2026-12-25"
+    },
+    {
+      "title": "Senior Sales Systems Engineer",
+      "company": "Veeam Software",
+      "location": "Italy",
+      "category": "Sales",
+      "type": [
+        "Full-Time"
+      ],
+      "salary": "",
+      "url": "https://jobicy.com/jobs/171306-senior-sales-systems-engineer-2",
+      "date": "2026-12-24"
+    },
+    {
+      "title": "Engineering Director - Commercial Systems",
+      "company": "Canonical",
+      "location": "EMEA",
+      "category": "Software Engineering",
+      "type": [
+        "Full-Time"
+      ],
+      "salary": "",
+      "url": "https://jobicy.com/jobs/171305-engineering-director-commercial-systems-2",
+      "date": "2026-12-24"
+    },
+    {
+      "title": "Model Validation Senior Manager",
+      "company": "Monzo",
+      "location": "UK",
+      "category": "Legal & Compliance",
+      "type": [
+        "Full-Time"
+      ],
+      "salary": "",
+      "url": "https://jobicy.com/jobs/171304-model-validation-senior-manager-2",
+      "date": "2026-12-24"
+    },
+    {
+      "title": "Staff Android Engineer",
+      "company": "AlphaSense",
+      "location": "Europe",
+      "category": "Software Engineering",
+      "type": [
+        "Full-Time"
+      ],
+      "salary": "",
+      "url": "https://jobicy.com/jobs/171303-staff-android-engineer-2",
+      "date": "2026-12-24"
+    },
+    {
+      "title": "Engineering Director - Business Data",
+      "company": "Canonical",
+      "location": "EMEA",
+      "category": "Software Engineering",
+      "type": [
+        "Full-Time"
+      ],
+      "salary": "",
+      "url": "https://jobicy.com/jobs/171301-engineering-director-business-data-2",
+      "date": "2026-12-24"
+    },
+    {
+      "title": "Lead Product Designer, Growth",
+      "company": "Monzo",
+      "location": "UK",
+      "category": "Web, UI & UX Design",
+      "type": [
+        "Full-Time"
+      ],
+      "salary": "",
+      "url": "https://jobicy.com/jobs/171300-lead-product-designer-growth-3",
+      "date": "2026-12-24"
+    },
+    {
+      "title": "Senior Staff Engineer, iOS",
+      "company": "AlphaSense",
+      "location": "UK",
+      "category": "Software Engineering",
+      "type": [
+        "Full-Time"
+      ],
+      "salary": "",
+      "url": "https://jobicy.com/jobs/171299-senior-staff-engineer-ios-2",
+      "date": "2026-12-24"
+    },
+    {
+      "title": "MuleSoft Development Engineer",
+      "company": "Veeam Software",
+      "location": "Czechia",
+      "category": "Software Engineering",
+      "type": [
+        "Full-Time"
+      ],
+      "salary": "",
+      "url": "https://jobicy.com/jobs/171298-mulesoft-development-engineer-2",
+      "date": "2026-12-24"
+    },
+    {
+      "title": "Disputes Expert",
       "company": "Monzo",
       "location": "UK",
       "category": "Finance & Accounting",
@@ -190,176 +346,20 @@
         "Full-Time"
       ],
       "salary": "",
-      "url": "https://jobicy.com/jobs/170824-principal-business-borrowing-underwriting",
-      "date": "2026-12-23"
+      "url": "https://jobicy.com/jobs/171296-disputes-expert",
+      "date": "2026-12-24"
     },
     {
-      "title": "Process Automation Specialist",
-      "company": "Nebius",
-      "location": "Europe",
-      "category": "Product & Operations",
-      "type": [
-        "Full-Time"
-      ],
-      "salary": "",
-      "url": "https://jobicy.com/jobs/170812-process-automation-specialist",
-      "date": "2026-12-23"
-    },
-    {
-      "title": "Senior Manager, Professional Services - EMEA",
-      "company": "Chainguard",
+      "title": "Senior Staff Engineer, Android",
+      "company": "AlphaSense",
       "location": "UK",
-      "category": "Product & Operations",
-      "type": [
-        "Full-Time"
-      ],
-      "salary": "",
-      "url": "https://jobicy.com/jobs/170809-senior-manager-professional-services-emea-2",
-      "date": "2026-12-23"
-    },
-    {
-      "title": "Microsoft 365 Engineer",
-      "company": "Nebius",
-      "location": "Europe",
-      "category": "Cybersecurity",
-      "type": [
-        "Full-Time"
-      ],
-      "salary": "",
-      "url": "https://jobicy.com/jobs/170808-microsoft-365-engineer-3",
-      "date": "2026-12-23"
-    },
-    {
-      "title": "Senior Manager, Customer Success Management - EMEA/APJ",
-      "company": "Chainguard",
-      "location": "UK",
-      "category": "Customer Support & Success",
-      "type": [
-        "Full-Time"
-      ],
-      "salary": "",
-      "url": "https://jobicy.com/jobs/170805-senior-manager-customer-success-management-emea-apj-2",
-      "date": "2026-12-23"
-    },
-    {
-      "title": "Lead Software Engineer (YDB Team)",
-      "company": "Nebius",
-      "location": "Europe",
       "category": "Software Engineering",
       "type": [
         "Full-Time"
       ],
       "salary": "",
-      "url": "https://jobicy.com/jobs/170804-lead-software-engineer-ydb-team",
-      "date": "2026-12-23"
-    },
-    {
-      "title": "Senior Customer Success Manager - Germany",
-      "company": "Chainguard",
-      "location": "Germany",
-      "category": "Customer Support & Success",
-      "type": [
-        "Full-Time"
-      ],
-      "salary": "",
-      "url": "https://jobicy.com/jobs/170801-senior-customer-success-manager-germany-2",
-      "date": "2026-12-23"
-    },
-    {
-      "title": "Head of Mechanical Engineering EMEA",
-      "company": "Nebius",
-      "location": "Europe",
-      "category": "DevOps & Infrastructure",
-      "type": [
-        "Full-Time"
-      ],
-      "salary": "",
-      "url": "https://jobicy.com/jobs/170800-head-of-mechanical-engineering-emea",
-      "date": "2026-12-23"
-    },
-    {
-      "title": "Partner Sales Engineer",
-      "company": "Chainguard",
-      "location": "Germany",
-      "category": "Sales",
-      "type": [
-        "Full-Time"
-      ],
-      "salary": "",
-      "url": "https://jobicy.com/jobs/170797-partner-sales-engineer-2",
-      "date": "2026-12-23"
-    },
-    {
-      "title": "Head of Electrical Engineering EMEA",
-      "company": "Nebius",
-      "location": "Europe",
-      "category": "DevOps & Infrastructure",
-      "type": [
-        "Full-Time"
-      ],
-      "salary": "",
-      "url": "https://jobicy.com/jobs/170796-head-of-electrical-engineering-emea",
-      "date": "2026-12-23"
-    },
-    {
-      "title": "Head of DC Facility Operations North Europe",
-      "company": "Nebius",
-      "location": "Denmark,  Finland,  Israel,  Norway,  Sweden,  UK",
-      "category": "DevOps & Infrastructure",
-      "type": [
-        "Full-Time"
-      ],
-      "salary": "",
-      "url": "https://jobicy.com/jobs/170792-head-of-dc-facility-operations-north-europe",
-      "date": "2026-12-23"
-    },
-    {
-      "title": "Field Service Engineer - UK Remote",
-      "company": "Formlabs",
-      "location": "UK",
-      "category": "Technical Support",
-      "type": [
-        "Full-Time"
-      ],
-      "salary": "",
-      "url": "https://jobicy.com/jobs/170791-field-service-engineer-uk-remote-2",
-      "date": "2026-12-23"
-    },
-    {
-      "title": "Field Account Executive | Italian Market (Roma)",
-      "company": "Lexroom",
-      "location": "Italy",
-      "category": "Sales",
-      "type": [
-        "Full-Time"
-      ],
-      "salary": "",
-      "url": "https://jobicy.com/jobs/170789-field-account-executive-italian-market-roma",
-      "date": "2026-12-23"
-    },
-    {
-      "title": "Enterprise Account Executive, UK",
-      "company": "Chainguard",
-      "location": "UK",
-      "category": "Sales",
-      "type": [
-        "Full-Time"
-      ],
-      "salary": "",
-      "url": "https://jobicy.com/jobs/170787-enterprise-account-executive-uk-5",
-      "date": "2026-12-23"
-    },
-    {
-      "title": "Application Integration Developer",
-      "company": "Nebius",
-      "location": "Europe",
-      "category": "Software Engineering",
-      "type": [
-        "Full-Time"
-      ],
-      "salary": "",
-      "url": "https://jobicy.com/jobs/170786-application-integration-developer-3",
-      "date": "2026-12-23"
+      "url": "https://jobicy.com/jobs/171294-senior-staff-engineer-android-2",
+      "date": "2026-12-24"
     }
   ]
 }
