@@ -1,365 +1,365 @@
 {
-  "lastUpdated": "2026-12-28T07:32:45.981280Z",
+  "lastUpdated": "2026-12-29T07:47:00.650712Z",
   "jobs": [
     {
-      "title": "Engineering Manager - Ubuntu Core",
-      "company": "Canonical",
-      "location": "EMEA,  LATAM,  Canada,  USA",
-      "category": "Software Engineering",
-      "type": [
-        "Full-Time"
-      ],
-      "salary": "",
-      "url": "https://jobicy.com/jobs/172371-engineering-manager-ubuntu-core-2",
-      "date": "2026-12-28"
-    },
-    {
-      "title": "AppSec Engineer",
-      "company": "Fever",
-      "location": "Spain",
-      "category": "Cybersecurity",
-      "type": [
-        "Full-Time"
-      ],
-      "salary": "",
-      "url": "https://jobicy.com/jobs/172370-appsec-engineer-3",
-      "date": "2026-12-28"
-    },
-    {
-      "title": "Enterprise Sales Engineer - Germany",
-      "company": "Datadog",
-      "location": "Germany",
-      "category": "Sales",
-      "type": [
-        "Full-Time"
-      ],
-      "salary": "",
-      "url": "https://jobicy.com/jobs/172369-enterprise-sales-engineer-germany-2",
-      "date": "2026-12-28"
-    },
-    {
-      "title": "Account Executive",
-      "company": "Enode",
-      "location": "Europe",
-      "category": "Sales",
-      "type": [
-        "Full-Time"
-      ],
-      "salary": "",
-      "url": "https://jobicy.com/jobs/172365-account-executive-53",
-      "date": "2026-12-28"
-    },
-    {
-      "title": "Enterprise Account Executive - DACH",
-      "company": "Ashby",
-      "location": "Austria,  Belgium,  Czechia,  France,  Germany,  Hungary,  Ireland,  Netherlands,  Poland,  Spain,  UK",
-      "category": "Sales",
-      "type": [
-        "Full-Time"
-      ],
-      "salary": "",
-      "url": "https://jobicy.com/jobs/172363-enterprise-account-executive-dach-13",
-      "date": "2026-12-28"
-    },
-    {
-      "title": "Senior Machine Learning Manager, Borrowing",
-      "company": "Monzo",
+      "title": "Data Scientist, Enterprise Analytics",
+      "company": "GitLab",
       "location": "UK",
       "category": "Data Science & Analytics",
       "type": [
         "Full-Time"
       ],
       "salary": "",
-      "url": "https://jobicy.com/jobs/172362-senior-machine-learning-manager-borrowing-2",
-      "date": "2026-12-28"
+      "url": "https://jobicy.com/jobs/172975-data-scientist-enterprise-analytics",
+      "date": "2026-12-29"
     },
     {
-      "title": "Senior Customer Success Manager",
-      "company": "Energy Exemplar",
-      "location": "Germany",
-      "category": "Customer Support & Success",
-      "type": [
-        "Full-Time"
-      ],
-      "salary": "",
-      "url": "https://jobicy.com/jobs/172361-senior-customer-success-manager-23",
-      "date": "2026-12-28"
-    },
-    {
-      "title": "Engineering Leader - UK",
-      "company": "Ashby",
-      "location": "UK",
-      "category": "Software Engineering",
-      "type": [
-        "Full-Time"
-      ],
-      "salary": "",
-      "url": "https://jobicy.com/jobs/172360-engineering-leader-uk",
-      "date": "2026-12-28"
-    },
-    {
-      "title": "Inside Sales Representative, Germany (m/f/d)",
-      "company": "Plasmidsaurus",
-      "location": "Germany",
-      "category": "Sales",
-      "type": [
-        "Full-Time"
-      ],
-      "salary": "",
-      "url": "https://jobicy.com/jobs/172345-inside-sales-representative-germany-m-f-d-2",
-      "date": "2026-12-28"
-    },
-    {
-      "title": "Senior Customer Success Manager - EMEA",
-      "company": "Chainguard",
-      "location": "UK",
-      "category": "Customer Support & Success",
-      "type": [
-        "Full-Time"
-      ],
-      "salary": "",
-      "url": "https://jobicy.com/jobs/172344-senior-customer-success-manager-emea-3",
-      "date": "2026-12-28"
-    },
-    {
-      "title": "Principal Product Security Engineer",
-      "company": "Chainguard",
-      "location": "UK",
-      "category": "Cybersecurity",
-      "type": [
-        "Full-Time"
-      ],
-      "salary": "",
-      "url": "https://jobicy.com/jobs/172343-principal-product-security-engineer-3",
-      "date": "2026-12-28"
-    },
-    {
-      "title": "Enterprise Sales Engineer - UK",
-      "company": "Chainguard",
-      "location": "UK",
-      "category": "Sales",
-      "type": [
-        "Full-Time"
-      ],
-      "salary": "",
-      "url": "https://jobicy.com/jobs/172342-enterprise-sales-engineer-uk-4",
-      "date": "2026-12-28"
-    },
-    {
-      "title": "Field Marketing and Events Manager",
-      "company": "Rithum",
-      "location": "UK",
-      "category": "Marketing & Sales",
-      "type": [
-        "Full-Time"
-      ],
-      "salary": "",
-      "url": "https://jobicy.com/jobs/172340-field-marketing-and-events-manager-2",
-      "date": "2026-12-28"
-    },
-    {
-      "title": "Senior Clinical Product Lead | 100% Remote within Europe",
-      "company": "Docplanner",
-      "location": "Poland,  Spain,  UK",
-      "category": "Product & Operations",
-      "type": [
-        "Full-Time"
-      ],
-      "salary": "",
-      "url": "https://jobicy.com/jobs/172338-senior-clinical-product-lead-100-remote-within-europe-3",
-      "date": "2026-12-28"
-    },
-    {
-      "title": "Sales Engineer (French) SMB",
-      "company": "1Password",
-      "location": "UK",
-      "category": "Sales",
-      "type": [
-        "Full-Time"
-      ],
-      "salary": "",
-      "url": "https://jobicy.com/jobs/172336-sales-engineer-french-smb-2",
-      "date": "2026-12-28"
-    },
-    {
-      "title": "Senior Hypervisor Engineer",
-      "company": "Nebius",
-      "location": "Europe",
-      "category": "Software Engineering",
-      "type": [
-        "Full-Time"
-      ],
-      "salary": "",
-      "url": "https://jobicy.com/jobs/172172-senior-hypervisor-engineer-3",
-      "date": "2026-12-27"
-    },
-    {
-      "title": "Technical Sales Specialist (Electrical Market)",
-      "company": "Ajax Systems",
+      "title": "Enterprise Core Sales Engineer - France",
+      "company": "Samsara",
       "location": "France",
       "category": "Sales",
       "type": [
         "Full-Time"
       ],
       "salary": "",
-      "url": "https://jobicy.com/jobs/172170-technical-sales-specialist-electrical-market-3",
-      "date": "2026-12-27"
+      "url": "https://jobicy.com/jobs/172973-enterprise-core-sales-engineer-france-2",
+      "date": "2026-12-29"
     },
     {
-      "title": "Technical Pre-Sales Engineer (Athens)",
-      "company": "Ajax Systems",
-      "location": "Greece",
+      "title": "Enterprise Core Sales Engineer - DACH",
+      "company": "Samsara",
+      "location": "Germany",
       "category": "Sales",
       "type": [
         "Full-Time"
       ],
       "salary": "",
-      "url": "https://jobicy.com/jobs/172169-technical-pre-sales-engineer-athens",
-      "date": "2026-12-27"
+      "url": "https://jobicy.com/jobs/172970-enterprise-core-sales-engineer-dach-2",
+      "date": "2026-12-29"
     },
     {
-      "title": "Technical Manager (North)",
-      "company": "Ajax Systems",
+      "title": "Manager, Business Development - Poland",
+      "company": "Banyan Software",
+      "location": "Poland",
+      "category": "Business Development",
+      "type": [
+        "Full-Time"
+      ],
+      "salary": "",
+      "url": "https://jobicy.com/jobs/172969-manager-business-development-poland-2",
+      "date": "2026-12-29"
+    },
+    {
+      "title": "Sr. Customer Success Manager",
+      "company": "Firework",
+      "location": "Bulgaria,  Romania",
+      "category": "Customer Support & Success",
+      "type": [
+        "Full-Time"
+      ],
+      "salary": "",
+      "url": "https://jobicy.com/jobs/172967-sr-customer-success-manager",
+      "date": "2026-12-29"
+    },
+    {
+      "title": "Enterprise Account Executive, CEE",
+      "company": "Horizon3.ai",
+      "location": "Poland",
+      "category": "Sales",
+      "type": [
+        "Full-Time"
+      ],
+      "salary": "",
+      "url": "https://jobicy.com/jobs/172964-enterprise-account-executive-cee-2",
+      "date": "2026-12-29"
+    },
+    {
+      "title": "Senior Software Engineer, Fullstack (Repayments UX)",
+      "company": "Affirm",
+      "location": "Poland",
+      "category": "Software Engineering",
+      "type": [
+        "Full-Time"
+      ],
+      "salary": "",
+      "url": "https://jobicy.com/jobs/172943-senior-software-engineer-fullstack-repayments-ux",
+      "date": "2026-12-29"
+    },
+    {
+      "title": "Senior Software Engineer, Fullstack (International Accelerator)",
+      "company": "Affirm",
+      "location": "Poland",
+      "category": "Software Engineering",
+      "type": [
+        "Full-Time"
+      ],
+      "salary": "",
+      "url": "https://jobicy.com/jobs/172942-senior-software-engineer-fullstack-international-accelerator",
+      "date": "2026-12-29"
+    },
+    {
+      "title": "Senior Software Engineer, Backend (International Payments)",
+      "company": "Affirm",
       "location": "UK",
-      "category": "Technical Support",
+      "category": "Software Engineering",
       "type": [
         "Full-Time"
       ],
       "salary": "",
-      "url": "https://jobicy.com/jobs/172168-technical-manager-north-2",
-      "date": "2026-12-27"
+      "url": "https://jobicy.com/jobs/172940-senior-software-engineer-backend-international-payments",
+      "date": "2026-12-29"
     },
     {
-      "title": "Business Travel Consultant - Hebrew - Portugal",
-      "company": "TripActions",
-      "location": "Portugal",
-      "category": "Customer Support & Success",
+      "title": "Senior Software Engineer, Backend (Identity International)",
+      "company": "Affirm",
+      "location": "UK",
+      "category": "Software Engineering",
       "type": [
         "Full-Time"
       ],
       "salary": "",
-      "url": "https://jobicy.com/jobs/172167-business-travel-consultant-hebrew-portugal-2",
-      "date": "2026-12-27"
+      "url": "https://jobicy.com/jobs/172938-senior-software-engineer-backend-identity-international",
+      "date": "2026-12-29"
     },
     {
-      "title": "Business Travel Consultant - English - Remote Portugal",
-      "company": "TripActions",
-      "location": "Portugal",
-      "category": "Customer Support & Success",
+      "title": "Senior Software Engineer, Back-end, (Fraud)",
+      "company": "Affirm",
+      "location": "Spain",
+      "category": "Software Engineering",
       "type": [
         "Full-Time"
       ],
       "salary": "",
-      "url": "https://jobicy.com/jobs/172166-business-travel-consultant-english-remote-portugal-2",
-      "date": "2026-12-27"
+      "url": "https://jobicy.com/jobs/172936-senior-software-engineer-back-end-fraud",
+      "date": "2026-12-29"
     },
     {
-      "title": "Senior Insurance Product Manager, UK Market",
-      "company": "Lemonade",
+      "title": "Senior Software Engineer, Back-end (Fraud)",
+      "company": "Affirm",
+      "location": "Poland",
+      "category": "Software Engineering",
+      "type": [
+        "Full-Time"
+      ],
+      "salary": "",
+      "url": "https://jobicy.com/jobs/172934-senior-software-engineer-back-end-fraud-2",
+      "date": "2026-12-29"
+    },
+    {
+      "title": "Senior Software Engineer, Backend (Card Integrations and Payments Experience)",
+      "company": "Affirm",
+      "location": "Poland",
+      "category": "Software Engineering",
+      "type": [
+        "Full-Time"
+      ],
+      "salary": "",
+      "url": "https://jobicy.com/jobs/172932-senior-software-engineer-backend-card-integrations-and-payments-experience",
+      "date": "2026-12-29"
+    },
+    {
+      "title": "Senior Software Engineer, Backend (Analytics Engineering EU)",
+      "company": "Affirm",
+      "location": "Poland",
+      "category": "Software Engineering",
+      "type": [
+        "Full-Time"
+      ],
+      "salary": "",
+      "url": "https://jobicy.com/jobs/172930-senior-software-engineer-backend-analytics-engineering-eu",
+      "date": "2026-12-29"
+    },
+    {
+      "title": "Senior Site Reliability Engineer (SRE & Platform Reliability)",
+      "company": "Affirm",
+      "location": "Poland",
+      "category": "DevOps & Infrastructure",
+      "type": [
+        "Full-Time"
+      ],
+      "salary": "",
+      "url": "https://jobicy.com/jobs/172928-senior-site-reliability-engineer-sre-platform-reliability",
+      "date": "2026-12-29"
+    },
+    {
+      "title": "Senior Product Manager",
+      "company": "Affirm",
       "location": "UK",
       "category": "Product & Operations",
       "type": [
         "Full-Time"
       ],
       "salary": "",
-      "url": "https://jobicy.com/jobs/172165-senior-insurance-product-manager-uk-market-4",
-      "date": "2026-12-27"
+      "url": "https://jobicy.com/jobs/172926-senior-product-manager",
+      "date": "2026-12-29"
     },
     {
-      "title": "Complaints Specialist, UK",
-      "company": "Lemonade",
-      "location": "UK",
-      "category": "Legal & Compliance",
-      "type": [
-        "Full-Time"
-      ],
-      "salary": "",
-      "url": "https://jobicy.com/jobs/172164-complaints-specialist-uk-4",
-      "date": "2026-12-27"
-    },
-    {
-      "title": "Staff Software Engineer - Revenue Intelligence",
-      "company": "Cloudbeds",
-      "location": "Europe",
+      "title": "Senior Manager, Software Engineering (Card)",
+      "company": "Affirm",
+      "location": "Spain",
       "category": "Software Engineering",
       "type": [
         "Full-Time"
       ],
       "salary": "",
-      "url": "https://jobicy.com/jobs/172163-staff-software-engineer-revenue-intelligence-2",
-      "date": "2026-12-27"
+      "url": "https://jobicy.com/jobs/172924-senior-manager-software-engineering-card",
+      "date": "2026-12-29"
     },
     {
-      "title": "Technical Director UK&I",
-      "company": "Ajax Systems",
-      "location": "Ireland,  UK",
-      "category": "Technical Support",
+      "title": "Senior Manager, Programs - Global Expansion and New Initiatives",
+      "company": "Affirm",
+      "location": "UK",
+      "category": "Project & Program Management",
       "type": [
         "Full-Time"
       ],
       "salary": "",
-      "url": "https://jobicy.com/jobs/172148-technical-director-uk-i",
-      "date": "2026-12-27"
+      "url": "https://jobicy.com/jobs/172905-senior-manager-programs-global-expansion-and-new-initiatives",
+      "date": "2026-12-28"
     },
     {
-      "title": "Analyst - FRENCH speaking",
-      "company": "Cision",
+      "title": "Senior Accountant",
+      "company": "Affirm",
+      "location": "Poland",
+      "category": "Finance & Accounting",
+      "type": [
+        "Full-Time"
+      ],
+      "salary": "",
+      "url": "https://jobicy.com/jobs/172904-senior-accountant",
+      "date": "2026-12-28"
+    },
+    {
+      "title": "Manager, Software Engineering",
+      "company": "Affirm",
+      "location": "UK",
+      "category": "Software Engineering",
+      "type": [
+        "Full-Time"
+      ],
+      "salary": "",
+      "url": "https://jobicy.com/jobs/172903-manager-software-engineering",
+      "date": "2026-12-28"
+    },
+    {
+      "title": "Manager, Machine Learning Engineering, Checkout",
+      "company": "Affirm",
       "location": "UK",
       "category": "Data Science & Analytics",
       "type": [
         "Full-Time"
       ],
       "salary": "",
-      "url": "https://jobicy.com/jobs/172145-analyst-french-speaking-2",
-      "date": "2026-12-27"
+      "url": "https://jobicy.com/jobs/172902-manager-machine-learning-engineering-checkout",
+      "date": "2026-12-28"
     },
     {
-      "title": "Strategic Sales Director, EMEA",
-      "company": "Cresta",
+      "title": "Internal Controls Specialist II",
+      "company": "Affirm",
+      "location": "Poland",
+      "category": "Finance & Accounting",
+      "type": [
+        "Full-Time"
+      ],
+      "salary": "",
+      "url": "https://jobicy.com/jobs/172901-internal-controls-specialist-ii",
+      "date": "2026-12-28"
+    },
+    {
+      "title": "Director, Strategy & Development",
+      "company": "Affirm",
+      "location": "UK",
+      "category": "Product & Operations",
+      "type": [
+        "Full-Time"
+      ],
+      "salary": "",
+      "url": "https://jobicy.com/jobs/172900-director-strategy-development",
+      "date": "2026-12-28"
+    },
+    {
+      "title": "Supplier Success Professional (B2B Customer Support) - Bilingual Norwegian/English",
+      "company": "Avetta, LLC",
+      "location": "UK",
+      "category": "Customer Support & Success",
+      "type": [
+        "Full-Time"
+      ],
+      "salary": "",
+      "url": "https://jobicy.com/jobs/172898-supplier-success-professional-b2b-customer-support-bilingual-norwegian-english",
+      "date": "2026-12-28"
+    },
+    {
+      "title": "Sales Strategy & Operations Analyst",
+      "company": "Ashby",
+      "location": "Canada,  Ireland,  UK,  USA",
+      "category": "Product & Operations",
+      "type": [
+        "Full-Time"
+      ],
+      "salary": "",
+      "url": "https://jobicy.com/jobs/172894-sales-strategy-operations-analyst",
+      "date": "2026-12-28"
+    },
+    {
+      "title": "Staff Engineer (100% Remote within Spain)",
+      "company": "Docplanner",
+      "location": "Spain",
+      "category": "Software Engineering",
+      "type": [
+        "Full-Time"
+      ],
+      "salary": "",
+      "url": "https://jobicy.com/jobs/169220-staff-engineer-100-remote-within-spain",
+      "date": "2026-12-28"
+    },
+    {
+      "title": "Partnerships Operations Associate",
+      "company": "TRM Labs",
+      "location": "Ireland,  UK,  USA",
+      "category": "Business Development",
+      "type": [
+        "Full-Time"
+      ],
+      "salary": "",
+      "url": "https://jobicy.com/jobs/172837-partnerships-operations-associate",
+      "date": "2026-12-28"
+    },
+    {
+      "title": "Regulatory Governance Manager",
+      "company": "Binance",
+      "location": "Brazil,  Mexico,  UAE,  UK,  USA",
+      "category": "Legal & Compliance",
+      "type": [
+        "Full-Time"
+      ],
+      "salary": "",
+      "url": "https://jobicy.com/jobs/172820-regulatory-governance-manager",
+      "date": "2026-12-28"
+    },
+    {
+      "title": "Data Protection & Quality Management Officer",
+      "company": "Orcrist Technologies",
+      "location": "Germany",
+      "category": "Legal & Compliance",
+      "type": [
+        "Full-Time"
+      ],
+      "salary": "",
+      "url": "https://jobicy.com/jobs/172725-data-protection-quality-management-officer",
+      "date": "2026-12-28"
+    },
+    {
+      "title": "Senior Solutions Engineer | UK | Remote",
+      "company": "Grafana Labs",
       "location": "UK",
       "category": "Sales",
       "type": [
         "Full-Time"
       ],
       "salary": "",
-      "url": "https://jobicy.com/jobs/172144-strategic-sales-director-emea-2",
-      "date": "2026-12-27"
-    },
-    {
-      "title": "Strategic Account Executive, Iberia",
-      "company": "Cresta",
-      "location": "Spain",
-      "category": "Sales",
-      "type": [
-        "Full-Time"
-      ],
-      "salary": "",
-      "url": "https://jobicy.com/jobs/172143-strategic-account-executive-iberia-2",
-      "date": "2026-12-27"
-    },
-    {
-      "title": "EMEA Marketing Manager",
-      "company": "Cresta",
-      "location": "Spain,  UK",
-      "category": "Marketing & Sales",
-      "type": [
-        "Full-Time"
-      ],
-      "salary": "",
-      "url": "https://jobicy.com/jobs/172142-emea-marketing-manager-2",
-      "date": "2026-12-27"
-    },
-    {
-      "title": "Senior Technical Account Manager (EMEA)",
-      "company": "ClickUp",
-      "location": "Ireland,  UK",
-      "category": "Customer Support & Success",
-      "type": [
-        "Full-Time"
-      ],
-      "salary": "",
-      "url": "https://jobicy.com/jobs/172125-senior-technical-account-manager-emea-2",
-      "date": "2026-12-27"
+      "url": "https://jobicy.com/jobs/172714-senior-solutions-engineer-uk-remote",
+      "date": "2026-12-28"
     }
   ]
 }
